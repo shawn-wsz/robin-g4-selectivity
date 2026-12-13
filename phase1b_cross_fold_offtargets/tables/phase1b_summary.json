@@ -1,0 +1,94 @@
+{
+  "n_compounds": 24572,
+  "n_quadruplex_binders": 996,
+  "binder_nong4": {
+    "mean_frac_nong4": 0.04833834083199967,
+    "median_frac_nong4": 0.0,
+    "frac_with_zero_nong4_hits": 0.6234939759036144,
+    "mean_frac_nong4_nonbinders": 0.0036706118877104536
+  },
+  "fold_sel": {
+    "mean": 0.09212531198105071,
+    "median": 0.07142857142857142,
+    "frac_positive": 0.9016064257028112,
+    "q05_q95": [
+      -0.02857142857142858,
+      0.28665413533834583
+    ]
+  },
+  "gini": {
+    "mean": 0.6817169823034754,
+    "median": 0.6905259543660001,
+    "q05_q95": [
+      0.41811145282209194,
+      0.91619023274762
+    ],
+    "mean_nonbinders": 0.621512580812546
+  },
+  "spearman_fold_vs_within": -0.2629807324612666,
+  "known_ligands": {
+    "BRACO-19": {
+      "max_tanimoto": 0.3582089552238806,
+      "nearest_library_id": "6544961",
+      "in_library_exact": false,
+      "passes_AD_gate_0p4": false,
+      "nearest_n_g4_hits": 1.0,
+      "nearest_fold_sel": 0.021428571428571422,
+      "nearest_gini": 0.5710245179744059
+    },
+    "pyridostatin": {
+      "max_tanimoto": 0.32786885245901637,
+      "nearest_library_id": "8019-7812",
+      "in_library_exact": false,
+      "passes_AD_gate_0p4": false,
+      "nearest_n_g4_hits": 0.0,
+      "nearest_fold_sel": 0.0,
+      "nearest_gini": 0.8496744242120254
+    },
+    "TMPyP4": {
+      "max_tanimoto": 0.23809523809523808,
+      "nearest_library_id": "8019-6426",
+      "in_library_exact": false,
+      "passes_AD_gate_0p4": false,
+      "nearest_n_g4_hits": 0.0,
+      "nearest_fold_sel": 0.0,
+      "nearest_gini": 0.40524553560965443
+    },
+    "RHPS4": {
+      "max_tanimoto": 0.4,
+      "nearest_library_id": "71795",
+      "in_library_exact": false,
+      "passes_AD_gate_0p4": true,
+      "nearest_n_g4_hits": 0.0,
+      "nearest_fold_sel": 0.0,
+      "nearest_gini": 0.6363024600573116
+    },
+    "mitoxantrone": {
+      "max_tanimoto": 1.0,
+      "nearest_library_id": "NCGC00015693-08",
+      "in_library_exact": true,
+      "passes_AD_gate_0p4": true,
+      "nearest_n_g4_hits": 0.0,
+      "nearest_fold_sel": -0.1,
+      "nearest_gini": 0.909090909090909
+    },
+    "berberine": {
+      "max_tanimoto": 0.6346153846153846,
+      "nearest_library_id": "NCGC00015225-03",
+      "in_library_exact": false,
+      "passes_AD_gate_0p4": true,
+      "nearest_n_g4_hits": 0.0,
+      "nearest_fold_sel": 0.0,
+      "nearest_gini": 0.337923590603551
+    },
+    "quarfloxin": {
+      "max_tanimoto": 0.32,
+      "nearest_library_id": "158959",
+      "in_library_exact": false,
+      "passes_AD_gate_0p4": false,
+      "nearest_n_g4_hits": 0.0,
+      "nearest_fold_sel": 0.0,
+      "nearest_gini": 0.8389731816325456
+    }
+  }
+}

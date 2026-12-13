@@ -1,0 +1,61 @@
+{
+  "null": "curveball, both margins preserved, 1000 draws, burn-in 20000, gap 2000",
+  "median_cb_oe": 0.9319664492078286,
+  "cb_oe_range": [
+    0.10899776554580631,
+    3.2082369618742073
+  ],
+  "n_pairs_p05": 58,
+  "n_pairs_q05": 54,
+  "n_pairs_above_null": 36,
+  "strata": {
+    "DNA-DNA": {
+      "n": 28,
+      "mean_cb_oe": 1.5011209902231795,
+      "median_cb_oe": 1.629438227363417,
+      "n_sig_q05": 15
+    },
+    "RNA-RNA": {
+      "n": 15,
+      "mean_cb_oe": 0.8636176374221011,
+      "median_cb_oe": 0.7682933290944736,
+      "n_sig_q05": 7
+    },
+    "DNA-RNA": {
+      "n": 48,
+      "mean_cb_oe": 0.9369516319167447,
+      "median_cb_oe": 0.71741264323123,
+      "n_sig_q05": 32
+    }
+  },
+  "backbone_observed": {
+    "only_dna": 155,
+    "only_rna": 441,
+    "both": 163
+  },
+  "backbone_cb_null": {
+    "only_dna": [
+      185.048,
+      170.0,
+      199.0
+    ],
+    "only_rna": [
+      370.054,
+      357.0,
+      385.0
+    ],
+    "both": [
+      203.898,
+      191.0,
+      216.0
+    ]
+  },
+  "sufficiency": {
+    "floor": 50,
+    "n_pairs_xor_ge50": 91,
+    "n_pairs_both_directions_ge25": 91,
+    "median_min_direction": 55.0,
+    "min_min_direction": 25,
+    "pooled": 759
+  }
+}

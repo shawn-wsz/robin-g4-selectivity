@@ -1,0 +1,97 @@
+{
+  "n_compounds_in_file": 24572,
+  "n_full_calls_15": 5756,
+  "marginal_hit_rate": {
+    "BCL2": 0.003822098679638638,
+    "CKIT": 0.0034746351633078527,
+    "KRAS": 0.007817929117442668,
+    "MTOR": 0.0031271716469770676,
+    "MYB": 0.005211952744961779,
+    "MYCN": 0.008512856150104239,
+    "MYC_Pu22": 0.005038220986796386,
+    "RB1": 0.00590687977762335,
+    "VEGF": 0.00590687977762335,
+    "AKTIP": 0.012161223071577484,
+    "EWSR1": 0.018068102849200834,
+    "NRAS": 0.010076441973592773,
+    "TERRA": 0.008339124391938846,
+    "Zika3PrimeUTR": 0.007991660875608061,
+    "Zika_NS5": 0.007123002084781098
+  },
+  "marginal_hit_count": {
+    "BCL2": 22,
+    "CKIT": 20,
+    "KRAS": 45,
+    "MTOR": 18,
+    "MYB": 30,
+    "MYCN": 49,
+    "MYC_Pu22": 29,
+    "RB1": 34,
+    "VEGF": 34,
+    "AKTIP": 70,
+    "EWSR1": 104,
+    "NRAS": 58,
+    "TERRA": 48,
+    "Zika3PrimeUTR": 46,
+    "Zika_NS5": 41
+  },
+  "n_compounds_with_any_g4_hit": 329,
+  "n_strict_subset": 329,
+  "frac_strict_subset_of_positives": 1.0,
+  "max_hits_per_compound": 14,
+  "mean_hits_given_positive": 1.9696048632218845,
+  "median_jaccard": 0.11235955056179775,
+  "jaccard_range": [
+    0.011235955056179775,
+    0.4482758620689655
+  ],
+  "median_oe": 28.438735177865613,
+  "oe_range": [
+    2.865107018417123,
+    170.06363636363636
+  ],
+  "n_pairs_p05": 39,
+  "n_pairs_q05": 31,
+  "n_pairs_above_null": 41,
+  "strata": {
+    "DNA-DNA": {
+      "n_pairs": 36,
+      "mean_oe": 55.394107250599205,
+      "median_oe": 60.62097445038622,
+      "mean_jaccard": 0.16538887072889477,
+      "median_jaccard": 0.14893617021276595,
+      "median_n_disc": 40.0
+    },
+    "RNA-RNA": {
+      "n_pairs": 15,
+      "mean_oe": 24.580009313555497,
+      "median_oe": 22.061324041811847,
+      "mean_jaccard": 0.14024694283656028,
+      "median_jaccard": 0.11235955056179775,
+      "median_n_disc": 90.0
+    },
+    "DNA-RNA": {
+      "n_pairs": 54,
+      "mean_oe": 28.016696550959768,
+      "median_oe": 22.74010770798245,
+      "mean_jaccard": 0.1041414293023995,
+      "median_jaccard": 0.08546228710462286,
+      "median_n_disc": 66.5
+    }
+  },
+  "backbone_observed": {
+    "only_dna": 96,
+    "only_rna": 172,
+    "both": 61
+  },
+  "backbone_null_mean": {
+    "only_dna": 151.1,
+    "only_rna": 93.23,
+    "both": 84.67
+  },
+  "sufficiency_floor": 50,
+  "n_pairs_clearing_floor": 73,
+  "min_n_discriminating": 16,
+  "median_n_discriminating": 64.0,
+  "pooled_discriminating_compounds": 329
+}
