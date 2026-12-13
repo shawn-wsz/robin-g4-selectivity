@@ -9,15 +9,29 @@ information in a ligand that says *which* quadruplex it binds, and can a model l
 [github.com/ky66/ROBIN](https://github.com/ky66/ROBIN)), 15 G-quadruplex targets — 9 DNA, 6 RNA.
 The raw data is cloned, never committed: see [`data/README.md`](data/README.md).
 
-Before writing anything into a results file, read
-[`docs/conventions.md`](docs/conventions.md) — provenance tags, pre-registration, and the
-language rules that govern every number committed here.
+## Where the project stands
+
+Phases 1 and 1b are done. Three findings shape everything downstream, all `[VERIFIED]`:
+
+1. **The gate passed.** All 91 target pairs clear the floor of 50 discriminating compounds with
+   at least 25 in each direction, so the prediction arm is powered.
+2. **Pairwise co-binding enrichment is promiscuity, not shared recognition.** Median pairwise
+   observed/expected overlap is 32.6 against marginal independence but **0.93** against a null
+   that preserves both margins. The naive enrichment is a compound-level effect, so 32.6 never
+   appears without 0.93 beside it.
+3. **The DNA/RNA backbone separates binders more than any target pair does.** Dual-backbone
+   binders come out at O/E 0.80, p = 0.002. Fold-level structure does survive with the backbone
+   held fixed — 17 of 43 within-backbone pairs at q < 0.05.
+
+Two data facts to know before touching the screen: **MYCN was screened on only 5,756
+compounds** against 21k–24.5k for the others, so it alone caps the complete-case set and the
+14-target run is the powered primary analysis; and the library holds **no validated G4 ligand**
+above the project's 0.4 Tanimoto applicability threshold (BRACO-19 0.358, pyridostatin 0.328,
+TMPyP4 0.238).
 
 ## Phases
 
-One directory per phase. Each holds `prereg.md` (written before the run), `scripts/`,
-`tables/`, `panels/`, and `results.md` (written after). A phase marked **gate** decides whether
-later phases run.
+One directory per phase. A phase marked **gate** decides whether later phases run at all.
 
 | phase | directory | what it settles | status |
 |---|---|---|---|
@@ -35,35 +49,52 @@ later phases run.
 | 6 | [`phase6_linker_series`](phase6_linker_series) | a designed linker series | not started |
 | 7 | [`phase7_prereg_and_benchmark`](phase7_prereg_and_benchmark) | frozen pre-registration, splits, benchmark deposit | not started |
 
-Shared, reusable code goes in [`common/`](common); project-wide notes in [`docs/`](docs).
-
-## Where the project stands
-
-Phase 1 and 1b are complete — full write-up in
-[`phase1_discrimination_gate/results.md`](phase1_discrimination_gate/results.md). The three
-findings that shape everything downstream, all `[VERIFIED]` in that file:
-
-1. **The gate passed.** All 91 target pairs clear the floor of 50 discriminating compounds with
-   at least 25 in each direction, so the prediction arm is powered.
-2. **Pairwise co-binding enrichment is promiscuity, not shared recognition.** Median pairwise
-   observed/expected overlap is 32.6 against marginal independence but **0.93** against a
-   null that preserves both margins. The naive enrichment is a compound-level effect.
-3. **The DNA/RNA backbone separates binders more than any target pair does.** Dual-backbone
-   binders come out at O/E 0.80, p = 0.002. Fold-level structure does survive with the
-   backbone held fixed — 17 of 43 within-backbone pairs at q < 0.05.
-
-Two data facts worth knowing before touching the screen: **MYCN was screened on only 5,756
-compounds** while the others were screened on 21k–24.5k, so it alone caps the complete-case
-set and the 14-target run is the powered primary analysis; and the library contains **no
-validated G4 ligand** above the project's 0.4 Tanimoto applicability threshold (BRACO-19
-0.358, pyridostatin 0.328, TMPyP4 0.238).
-
-## Running anything
+## Working on a phase
 
 ```bash
-git clone https://github.com/ky66/ROBIN.git data/ROBIN
-python3 -I <phase>/scripts/<script>.py data/ROBIN <phase>/tables
+git clone https://github.com/ky66/ROBIN.git data/ROBIN          # once
+python3 -I <phase>/<script>.py data/ROBIN <phase>               # scripts take repo path + out dir
 ```
 
-Needs Python 3 with numpy, pandas, scipy and matplotlib. Per-phase commands are in each
-phase's README.
+Needs Python 3 with numpy, pandas, scipy and matplotlib.
+
+Each phase folder holds, at a minimum, a `README.md` saying what the phase settles, a
+`prereg.md` written **before** anything is run, and a `results.md` written after. Put scripts,
+tables and figures straight in the phase folder; split them into `scripts/`, `tables/` and
+`panels/` only once there are too many to scan, as Phase 1 did. Scripts take the raw repo path
+as an argument and never hard-code a path.
+
+## Rules for anything committed here
+
+These are the project's standing rules, not suggestions. They govern what may be written in any
+`results.md`, table, or figure caption.
+
+**1. Provenance tags. Every number in every results file carries one of three tags**, including
+numbers inside tables and captions:
+
+| tag | meaning |
+|---|---|
+| `[VERIFIED]` | computed in this repository from the raw ROBIN data, by a committed script, and reproducible by re-running it |
+| `[INHERITED]` | taken from a publication, from the ROBIN authors' own files, or from a derived file this repository cannot rebuild |
+| `[INFERRED]` | reasoned to, not computed — an estimate, an assumption, or a figure carried over without re-checking |
+
+An untagged number is a bug. A `[VERIFIED]` number must be verified *here*: a figure from a
+chat message, an earlier session, or a derived file not in this repository is `[INHERITED]` or
+`[INFERRED]`, however confident its source was. If you cannot establish a number's tag, remove
+the number rather than guess.
+
+**2. Pre-register before running.** A phase's `prereg.md` states the expected outcomes and the
+pass/fail threshold and is committed before the first run. A threshold invented or moved after
+seeing a result is not a threshold. Both outcomes of a gate get the same write-up — a failed
+gate is a result.
+
+**3. Language.** Never "proves", never "first". No causal claim from an attribution or a
+correlation. A prediction is labelled a prediction; nothing computational here is a validated
+compound. Results files say what was run, what came out, and what it bounds — no essays, no
+glossaries, no restating the background.
+
+**4. Scope lock.** A phase does what its `prereg.md` says and stops. Work that occurs to you
+mid-phase goes in the next phase's README as a question, not into the current run.
+
+**5. Reproducibility.** Seeds fixed in the script (`numpy.random.default_rng(0)`), permutation
+counts stated in the results file, nothing in `data/` committed.

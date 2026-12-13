@@ -15,7 +15,7 @@ Every script in this repository reads the raw repository through a path argument
 `data/ROBIN` is a convention, not a hard-coded location:
 
 ```bash
-python3 -I <phase>/scripts/<script>.py data/ROBIN <out_dir>
+python3 -I <phase>/<script>.py data/ROBIN <out_dir>
 ```
 
 The files used so far all live in `data/ROBIN/SMM_full_results/`:
@@ -29,6 +29,5 @@ The files used so far all live in `data/ROBIN/SMM_full_results/`:
 ## Derived files
 
 Derived files (`all_compounds_full.csv`, `labels_v1.csv`, the `.npy` matrices, `common.py`)
-live on the project owner's own Linux machine and are **not** in this repository and not
-reachable from cloud sessions. Any result that depends on them must say so and must be
+live on the project owner's own machine and are **not** in this repository. Any result that depends on them must say so and must be
 tagged `[INHERITED]`. Phase 1 and 1b were done from the raw repository alone.

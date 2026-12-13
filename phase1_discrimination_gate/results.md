@@ -1,24 +1,27 @@
-# Phase 1 + 1b results — ROBIN G-quadruplex discrimination
+# Phase 1 results — ROBIN G-quadruplex discrimination gate
 
-All numbers below are `[VERIFIED]` — computed in this session from the raw ROBIN repository
-(`github.com/ky66/ROBIN`, cloned fresh) — unless tagged otherwise. No derived file from
-`~/robin` was available to this session and none was used.
+Run 2026-12-13. All numbers below are `[VERIFIED]` — computed from the raw ROBIN repository
+(`github.com/ky66/ROBIN`, cloned fresh) — unless tagged otherwise. No derived file from the
+project owner's own machine was available and none was used.
+
+Phase 1b was run alongside this phase; its results are in
+[`../phase1b_cross_fold_offtargets/results.md`](../phase1b_cross_fold_offtargets/results.md).
 
 ## 1. What was run
 
-Phase 1 steps 1–6 and Phase 1b steps 1–4 of section 9, on raw `SMM_Target_Hits.csv`,
-`SMM_Zscore_CV.csv` and `SMM_Sequence_Table_hit_rates.csv`. Expected outcomes and the
-measurability threshold were written to `scripts/phase1_prereg.md` before the first run.
+Phase 1 steps 1–6, on raw `SMM_Target_Hits.csv`, `SMM_Zscore_CV.csv` and
+`SMM_Sequence_Table_hit_rates.csv`. Expected outcomes and the measurability threshold were
+written to `prereg.md` before the first run.
 
 ## 2. Columns and row counts confirmed
 
-The session context flags the 15-target list as `[INFERRED]` and asks for confirmation against
-`all_compounds_full.csv`. **That file is derived and lives only on the user's machine, so it was
-not available.** Confirmation was made instead against the raw
+The project plan carries the 15-target list as `[INFERRED]` and asks for it to be confirmed
+against `all_compounds_full.csv`. **That file is derived, is not in this repository and was not
+available** (see `../data/README.md`). Confirmation was made instead against the raw
 `SMM_Sequence_Table_hit_rates.csv`, filtering `Structure Type == "G-quadruplex"`, and
 cross-checked against the per-column hit rates in `SMM_Target_Hits.csv`.
 
-The 15 names in section 4 are **correct**, with the two Zika targets named `Zika_NS5` and
+The 15 names in the plan are **correct**, with the two Zika targets named `Zika_NS5` and
 `Zika3PrimeUTR`. Column suffix is `_hit`; values are `{0.0, 1.0, NaN}`.
 
 Every per-target hit rate recomputed from `SMM_Target_Hits.csv` reproduces the published rate
@@ -43,7 +46,7 @@ MYCN 0.85%).
 | Zika_NS5 | 24,572 | 170 | 0.69% |
 | Zika3PrimeUTR | 22,652 | 185 | 0.82% |
 
-**New data quirk, not in section 4.** MYCN was screened against only **5,756** compounds. It
+**New data quirk, not in the project plan.** MYCN was screened against only **5,756** compounds. It
 alone sets the complete-case set: requiring non-null calls on all 15 leaves **5,756** compounds
 (329 with ≥1 G4 hit). Dropping MYCN raises the complete-case set to **19,190** compounds
 (759 with ≥1 G4 hit) — a 3.3× gain in positives. Every analysis was therefore run twice. The
@@ -114,30 +117,7 @@ Floor: 50 compounds per pair that hit one member and not the other.
 form criterion 1 fails on the majority clause (30% of pairs), which is a power effect of MYCN's
 5,756-compound screening depth, not a different biological answer.
 
-### 3.5 Phase 1b — the two axes
-
-996 quadruplex binders (≥1 G4 hit over screened targets; rates computed over screened targets
-only, never counts across rows).
-
-- Off-target rate on the 21 non-G4 targets: mean **4.83%** for quadruplex binders against
-  **0.37%** for non-binders — a **13×** elevation. But **62.3%** of quadruplex binders hit
-  **zero** non-G4 targets.
-- Fold selectivity index (G4 hit fraction − non-G4 hit fraction): median **+0.071**, positive
-  for **90.2%** of binders, 5th–95th percentile −0.029 to +0.287.
-- Within-fold selectivity (Gini over the 15 `_Z_final`, clipped at zero): median **0.691** for
-  binders against 0.622 for non-binders.
-- Spearman correlation between the two axes: **−0.263**.
-
-**Known quadruplex ligands in the library — maximum Tanimoto to any library compound
-(desalted, Morgan r=2, 2048 bits):** BRACO-19 **0.358**, pyridostatin 0.328, TMPyP4 0.238,
-quarfloxin 0.320, RHPS4 0.400, berberine 0.635, mitoxantrone **1.000** (library ID
-NCGC00015693-08, zero G4 hits, fold selectivity −0.10). BRACO-19, pyridostatin, TMPyP4 and
-quarfloxin all **fail the ≥0.4 applicability-domain gate** (standing rule 4), so none can be
-marked on the Phase 1b axes plot and no model prediction for them would be admissible.
-Panel 3 therefore carries no annotated reference ligand. (Telomestatin and phen-DC3 were not
-tested — no reliable SMILES on hand; worth adding.)
-
-## 4. What these mean for section 2
+## 4. What these mean for the project's claim
 
 - **Discrimination between quadruplexes exists and is measurable.** 759 compounds hit at least
   one of 14 quadruplexes and 758 of them hit a strict subset; median pairwise Jaccard is 0.107,
@@ -148,17 +128,12 @@ tested — no reliable SMILES on hand; worth adding.)
   does.** Compounds that bind both a DNA and an RNA quadruplex are 20% rarer than a
   both-margins-preserving null allows (163 against 203.8, p=0.002), and the single largest
   block in the overlap matrix is DNA–DNA enrichment (median O/E 1.63) against DNA–RNA depletion
-  (0.72). This is section 9's outcome 3 and it reshapes section 2: the loop-and-groove
-  hypothesis now has to be stated against a backbone effect that is larger than it.
+  (0.72). This is the plan's outcome 3 and it reshapes the central hypothesis: the loop-and-groove
+  account now has to be stated against a backbone effect that is larger than it.
 - **Fold-level discrimination is not merely the backbone effect.** With backbone and all margins
   held fixed, 17 of 43 within-backbone pairs still deviate from the null. Something
   quadruplex-specific remains for Phase 2 onward to predict.
-- **Core stacking buys partial, not complete, fold selectivity.** 90% of quadruplex binders have
-  a positive fold selectivity index and 62% hit no hairpin, pseudoknot, junction or triple
-  helix at all; but as a population their non-G4 hit rate is 13× that of non-binders. This is
-  between section 9's two Phase 1b outcomes, closer to the first.
-
-## 5. Contradicting section 2 — reported unsoftened
+## 5. Contradicting the plan — reported unsoftened
 
 1. **The large observed/expected overlap enrichment is an artifact of compound-level
    promiscuity, not of shared quadruplex recognition.** Against marginal independence the
@@ -168,44 +143,45 @@ tested — no reliable SMILES on hand; worth adding.)
    framed: the excess is entirely explained by a small promiscuous subpopulation (14 compounds
    hit 9 or more of 14). The number 32.6 should not appear in the write-up without the 0.93
    beside it.
-2. **The two selectivity axes are not independent.** Section 9's Phase 1b outcome 1 posits
-   independence; the measured Spearman correlation is −0.263, so compounds that are more
-   fold-selective are modestly *less* able to tell one quadruplex from another. Weak, but in the
-   direction that argues against the clean two-axis separation.
-3. **MYCN behaves unlike every other quadruplex and the reason may be technical.** In the
+2. **MYCN behaves unlike every other quadruplex and the reason may be technical.** In the
    15-target run MYCN is depleted against essentially every partner (CKIT–MYCN O/E 0.12,
    MYCN–VEGF 0.17, MYCN–NRAS 0.15; all q<0.05) and supplies 8 of the 10 most depleted pairs.
    MYCN is also the only target screened on a 5,756-compound subset. An apparently unique
    target that is also the only one from a distinct screening batch is a confound; MYCN's
    selectivity should not be reported as a biological finding until the batch explanation is
    excluded.
-4. **The library contains essentially no validated G-quadruplex ligand.** BRACO-19,
-   pyridostatin, TMPyP4 and quarfloxin all fall below the project's own 0.4 applicability-domain
-   threshold. Phase 1b step 4 asks for these to be marked on the plot; they cannot be, and
-   Phase 5b's external validation cannot lean on in-library reference ligands.
+## 6. Scripts and how to re-run
 
-## 6. Scripts (re-runnable)
-
-Written to `/mnt/project-files/phase1/scripts/`; also at `~/robin_scripts/` on the session
-machine. Raw repo cloned to a directory of its own; all scripts run with `python3 -I` and take
-the repo path as an argument.
+All scripts read the raw ROBIN repository through a path argument and run under `python3 -I`.
+Permutation nulls use 1,000 draws with `numpy.random.default_rng(0)`, so these numbers
+reproduce exactly.
 
 ```
-phase1_prereg.md              pre-registration, written before any run
-phase1_overlap.py             steps 1-6: Jaccard, O/E, spec row-shuffle null, hits/compound,
-                              strata, sufficiency
-phase1_curveball_panels.py    curveball (both-margins) null + panels 1 and 2
-phase1_backbone_null.py       step 5: backbone segregation p-values, block-restricted null
-phase1b_axes.py               Phase 1b: both axes, known-ligand Tanimoto search, panel 3
+prereg.md                            pre-registration, written before any run
+scripts/phase1_overlap.py            steps 1-6: Jaccard, O/E, row-shuffle null,
+                                     hits/compound, strata, sufficiency
+scripts/phase1_curveball_panels.py   curveball (both-margins) null + panels 1 and 2
+scripts/phase1_backbone_null.py      step 5: backbone segregation p-values,
+                                     block-restricted null
 ```
 
-Invocation (third and fourth arguments optional — exclude list and filename suffix):
+From the repository root, after `git clone https://github.com/ky66/ROBIN.git data/ROBIN`
+(arguments 3 and 4 are an exclude list and a filename suffix):
 
-```
-OMP_NUM_THREADS=8 python3 -I phase1_overlap.py          <repo> <out>
-OMP_NUM_THREADS=8 python3 -I phase1_curveball_panels.py <repo> <out> MYCN _noMYCN
-OMP_NUM_THREADS=8 python3 -I phase1_backbone_null.py    <repo> <out> MYCN _noMYCN
-OMP_NUM_THREADS=8 python3 -I phase1b_axes.py            <repo> <out>
+```bash
+D=data/ROBIN; O=phase1_discrimination_gate
+
+# 14-target primary (MYCN dropped; complete-case set 19,190 compounds)
+OMP_NUM_THREADS=8 python3 -I $O/scripts/phase1_overlap.py          $D $O/tables MYCN _noMYCN
+OMP_NUM_THREADS=8 python3 -I $O/scripts/phase1_curveball_panels.py $D $O/tables MYCN _noMYCN
+OMP_NUM_THREADS=8 python3 -I $O/scripts/phase1_backbone_null.py    $D $O/tables MYCN _noMYCN
+
+# 15-target sensitivity check (MYCN included; complete-case set 5,756 compounds)
+OMP_NUM_THREADS=8 python3 -I $O/scripts/phase1_overlap.py          $D $O/tables
+OMP_NUM_THREADS=8 python3 -I $O/scripts/phase1_curveball_panels.py $D $O/tables
+OMP_NUM_THREADS=8 python3 -I $O/scripts/phase1_backbone_null.py    $D $O/tables
 ```
 
-Outputs in `tables/` and `panels/`; `_noMYCN` files are the 14-target primary analysis.
+`phase1_curveball_panels.py` writes its PNGs to the out-dir it is given; pass `$O/panels` on a
+figures-only re-run, or move them afterwards. `_noMYCN` files in `tables/` and `panels/` are
+the 14-target primary analysis.
