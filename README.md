@@ -11,7 +11,7 @@ The raw data is cloned, never committed: see [`data/README.md`](data/README.md).
 
 ## Where the project stands
 
-Phases 1 and 1b are done. Three findings shape everything downstream, all `[VERIFIED]`:
+Phases 1, 1b and 2 are done. Four findings shape everything downstream, all `[VERIFIED]`:
 
 1. **The gate passed.** All 91 target pairs clear the floor of 50 discriminating compounds with
    at least 25 in each direction, so the prediction arm is powered.
@@ -22,6 +22,10 @@ Phases 1 and 1b are done. Three findings shape everything downstream, all `[VERI
 3. **The DNA/RNA backbone separates binders more than any target pair does.** Dual-backbone
    binders come out at O/E 0.80, p = 0.002. Fold-level structure does survive with the backbone
    held fixed — 17 of 43 within-backbone pairs at q < 0.05.
+4. **Ligand structure alone answers the fold question and not the within-fold one.** 0.672 AUROC
+   for "does this compound bind any quadruplex", 0.522 median across the 91 pairs for "which
+   one" — a gap of 0.150, and the floor Phase 4b has to beat. What little within-fold signal the
+   ligand carries is cross-backbone: DNA–DNA pairs sit at 0.461, at or below chance.
 
 Two data facts to know before touching the screen: **MYCN was screened on only 5,756
 compounds** against 21k–24.5k for the others, so it alone caps the complete-case set and the
@@ -38,7 +42,7 @@ One directory per phase. A phase marked **gate** decides whether later phases ru
 | 0 | [`phase0_foundation`](phase0_foundation) | raw data is what the project assumes | not started |
 | **1** | [`phase1_discrimination_gate`](phase1_discrimination_gate) | **gate** — is there discrimination to model, and enough compounds to model it | **complete** |
 | **1b** | [`phase1b_cross_fold_offtargets`](phase1b_cross_fold_offtargets) | promiscuity and cross-fold off-target axes | **complete** |
-| 2 | [`phase2_ligand_only_baselines`](phase2_ligand_only_baselines) | how far ligand structure alone gets you | not started |
+| **2** | [`phase2_ligand_only_baselines`](phase2_ligand_only_baselines) | how far ligand structure alone gets you | **complete** |
 | A | [`phaseA_published_method_comparison`](phaseA_published_method_comparison) | published methods on the same splits | not started |
 | 3 | [`phase3_structures_docking`](phase3_structures_docking) | **gate** — do structures and docking add signal | not started |
 | 4 | [`phase4_mechanism`](phase4_mechanism) | which interactions distinguish the targets | not started |
@@ -56,7 +60,8 @@ git clone https://github.com/ky66/ROBIN.git data/ROBIN          # once
 python3 -I <phase>/<script>.py data/ROBIN <phase>               # scripts take repo path + out dir
 ```
 
-Needs Python 3 with numpy, pandas, scipy and matplotlib.
+Needs Python 3 with numpy, pandas, scipy and matplotlib; Phase 2 also needs rdkit and
+scikit-learn, and its GNN leg needs torch and torch_geometric.
 
 Each phase folder holds, at a minimum, a `README.md` saying what the phase settles, a
 `prereg.md` written **before** anything is run, and a `results.md` written after. Put scripts,

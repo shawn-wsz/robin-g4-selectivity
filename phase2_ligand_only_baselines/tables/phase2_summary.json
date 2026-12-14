@@ -1,0 +1,95 @@
+{
+  "cells_total": 442,
+  "cells_ok": 439,
+  "cells_skipped": 3,
+  "seeds": 10,
+  "folds": 5,
+  "split": "GroupKFold on Bemis-Murcko scaffold",
+  "taskF": {
+    "ecfp": {
+      "auroc": 0.6723,
+      "auroc_seed_min": 0.6584,
+      "auroc_seed_max": 0.6836,
+      "auprc": 0.1101,
+      "auprc_lift": 2.7847,
+      "ef10": 3.1292,
+      "screen_for_10": 28.1,
+      "auroc_permuted": 0.501
+    },
+    "desc": {
+      "auroc": 0.661,
+      "auroc_seed_min": 0.648,
+      "auroc_seed_max": 0.6731,
+      "auprc": 0.0938,
+      "auprc_lift": 2.3702,
+      "ef10": 2.7904,
+      "screen_for_10": 37.0,
+      "auroc_permuted": 0.4982
+    },
+    "geom3d": {
+      "auroc": 0.5554,
+      "auroc_seed_min": 0.548,
+      "auroc_seed_max": 0.5622,
+      "auprc": 0.0484,
+      "auprc_lift": 1.2244,
+      "ef10": 1.3752,
+      "screen_for_10": 161.2,
+      "auroc_permuted": 0.4901
+    }
+  },
+  "taskF_random_split": {
+    "ecfp": 0.6915,
+    "desc": 0.6873
+  },
+  "W_target_median_auroc": {
+    "ecfp": 0.5327500000000001,
+    "desc": 0.52305,
+    "geom3d": 0.5059,
+    "gnn2d": null
+  },
+  "W_target_permuted_median_auroc": 0.48985,
+  "W_target_mono_median_auroc": 0.4927,
+  "W_pair_median_auroc": {
+    "ecfp": 0.522,
+    "desc": 0.5409,
+    "geom3d": 0.4903,
+    "gnn2d": null
+  },
+  "W_pair_permuted_median_auroc": 0.4864,
+  "W_pair_pairs_clearing_null": {
+    "n": 15,
+    "of": 91
+  },
+  "W_pair_pairs_auroc_ge_0.60": 18,
+  "W_pair_by_stratum": {
+    "DNA-DNA": {
+      "pairs": 28,
+      "median_auroc": 0.4607,
+      "mean_auroc": 0.4694,
+      "max_auroc": 0.6225,
+      "n_clearing_null": 1
+    },
+    "DNA-RNA": {
+      "pairs": 48,
+      "median_auroc": 0.5466,
+      "mean_auroc": 0.5522,
+      "max_auroc": 0.7086,
+      "n_clearing_null": 9
+    },
+    "RNA-RNA": {
+      "pairs": 15,
+      "median_auroc": 0.5674,
+      "mean_auroc": 0.5555,
+      "max_auroc": 0.6357,
+      "n_clearing_null": 5
+    }
+  },
+  "gap_F_minus_Wpair_ecfp": 0.1503,
+  "gap_F_minus_Wtarget_ecfp": 0.1395,
+  "W_pair_DNADNA_vs_rest_mannwhitney": {
+    "U": 330.0,
+    "p_one_sided_less": 1.0561072499322522e-06,
+    "n_DNA_DNA": 28,
+    "n_other": 63
+  }
+}
