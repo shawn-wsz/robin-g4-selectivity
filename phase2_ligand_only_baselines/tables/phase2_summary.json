@@ -1,6 +1,6 @@
 {
-  "cells_total": 442,
-  "cells_ok": 439,
+  "cells_total": 548,
+  "cells_ok": 545,
   "cells_skipped": 3,
   "seeds": 10,
   "folds": 5,
@@ -35,6 +35,16 @@
       "ef10": 1.3752,
       "screen_for_10": 161.2,
       "auroc_permuted": 0.4901
+    },
+    "gnn2d": {
+      "auroc": 0.6673,
+      "auroc_seed_min": 0.6499,
+      "auroc_seed_max": 0.6767,
+      "auprc": 0.101,
+      "auprc_lift": 2.5536,
+      "ef10": 2.9829,
+      "screen_for_10": 42.1,
+      "auroc_permuted": null
     }
   },
   "taskF_random_split": {
@@ -45,7 +55,7 @@
     "ecfp": 0.5327500000000001,
     "desc": 0.52305,
     "geom3d": 0.5059,
-    "gnn2d": null
+    "gnn2d": 0.53575
   },
   "W_target_permuted_median_auroc": 0.48985,
   "W_target_mono_median_auroc": 0.4927,
@@ -53,7 +63,7 @@
     "ecfp": 0.522,
     "desc": 0.5409,
     "geom3d": 0.4903,
-    "gnn2d": null
+    "gnn2d": 0.5382
   },
   "W_pair_permuted_median_auroc": 0.4864,
   "W_pair_pairs_clearing_null": {

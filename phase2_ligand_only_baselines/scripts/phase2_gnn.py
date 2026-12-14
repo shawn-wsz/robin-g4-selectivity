@@ -160,6 +160,7 @@ def job(spec):
 
 
 if __name__ == "__main__":
+    import csv
     t0 = time.time()
     GRAPHS = build_graphs()
     print(f"graphs built: {sum(g is not None for g in GRAPHS)} ({time.time()-t0:.0f}s)", flush=True)
@@ -174,34 +175,50 @@ if __name__ == "__main__":
         for i, j in itertools.combinations(range(len(TGT)), 2):
             xor = (H[:, i] + H[:, j]) == 1
             cells.append(("W-pair", f"{TGT[i]}|{TGT[j]}", xor, H[:, i].astype(int)))
-    jobs = [c + (EPOCHS[c[0]], s) for c in cells for s in SEEDS]
 
-    print(f"{len(cells)} GNN cells x {len(SEEDS)} seeds = {len(jobs)} fits-of-5-folds "
+    # per-seed rows are checkpointed as they finish, so an interrupted run resumes
+    FIELDS = ["task", "unit", "seed", "n", "n_pos", "base_rate", "auroc", "auprc",
+              "auprc_lift", "ef10", "screen_for_10"]
+    seedfile = os.path.join(OUT, "phase2_gnn_seedrows.csv")
+    done = set()
+    if os.path.exists(seedfile):
+        with open(seedfile) as f:
+            for r in csv.DictReader(f):
+                done.add((r["task"], r["unit"], int(r["seed"])))
+        print(f"resuming: {len(done)} (cell, seed) rows already on disk", flush=True)
+    else:
+        with open(seedfile, "w", newline="") as f:
+            csv.DictWriter(f, FIELDS).writeheader()
+
+    jobs = [c + (EPOCHS[c[0]], s) for c in cells for s in SEEDS
+            if (c[0], c[1], s) not in done]
+    print(f"{len(cells)} GNN cells x {len(SEEDS)} seeds, {len(jobs)} still to run "
           f"on {NJOBS} workers, epochs {EPOCHS}", flush=True)
-    per_seed = {}
-    with Pool(NJOBS) as pool:
+
+    with Pool(NJOBS) as pool, open(seedfile, "a", newline="") as fh:
+        w = csv.DictWriter(fh, FIELDS)
         for n, (kind, key, seed, r) in enumerate(pool.imap_unordered(job, jobs, chunksize=1), 1):
-            per_seed.setdefault((kind, key), []).append(r)
+            if r is not None:
+                w.writerow({"task": kind, "unit": key, "seed": seed, **r})
+                fh.flush()
             if n % 10 == 0:
                 print(f"  {n}/{len(jobs)}  {time.time()-t0:.0f}s", flush=True)
 
-    rows = []
-    for (kind, key), lst in per_seed.items():
-        got = [p for p in lst if p is not None]
-        row = {"task": kind, "representation": "gnn2d", "unit": key,
-               "labels": "real", "split": "scaffold",
-               "status": "ok" if got else "skipped_underpowered"}
-        if got:
-            row.update({"n": got[0]["n"], "n_pos": got[0]["n_pos"],
-                        "base_rate": round(got[0]["base_rate"], 6), "n_seeds": len(got)})
-            for k2 in ("auroc", "auprc", "auprc_lift", "ef10", "screen_for_10"):
-                v = [p[k2] for p in got if p[k2] is not None]
-                if v:
-                    row[k2] = round(float(np.mean(v)), 4)
-                    row[k2 + "_min"] = round(float(np.min(v)), 4)
-                    row[k2 + "_max"] = round(float(np.max(v)), 4)
-        rows.append(row)
     import pandas as pd
+    sr = pd.read_csv(seedfile)
+    rows = []
+    for (kind, key), g in sr.groupby(["task", "unit"]):
+        row = {"task": kind, "representation": "gnn2d", "unit": key, "labels": "real",
+               "split": "scaffold", "status": "ok", "n": int(g.n.iloc[0]),
+               "n_pos": int(g.n_pos.iloc[0]), "base_rate": round(float(g.base_rate.iloc[0]), 6),
+               "n_seeds": int(len(g))}
+        for k2 in ("auroc", "auprc", "auprc_lift", "ef10", "screen_for_10"):
+            v = g[k2].dropna()
+            if len(v):
+                row[k2] = round(float(v.mean()), 4)
+                row[k2 + "_min"] = round(float(v.min()), 4)
+                row[k2 + "_max"] = round(float(v.max()), 4)
+        rows.append(row)
     suf = "_" + "_".join(TASKS)
     pd.DataFrame(rows).to_csv(os.path.join(OUT, f"phase2_gnn_cells{suf}.csv"), index=False)
-    print(f"done in {time.time()-t0:.0f}s")
+    print(f"done in {time.time()-t0:.0f}s, {len(rows)} cells")

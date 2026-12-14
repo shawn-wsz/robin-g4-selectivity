@@ -58,7 +58,7 @@ screener would have to take off the top of the ranked list to recover 10 actives
 | ECFP4 | **0.672** (0.658–0.684) | 0.110 | 2.78× | 3.13× | 28 | 0.501 |
 | RDKit 2D descriptors | 0.661 (0.648–0.673) | 0.094 | 2.37× | 2.79× | 37 | 0.498 |
 | 3D geometry (12 terms) | 0.555 (0.548–0.562) | 0.048 | 1.22× | 1.38× | 161 | 0.490 |
-| 2D GNN (GINE) | GNN_F | — | GNN_F_LIFT | GNN_F_EF | GNN_F_SCREEN | — |
+| 2D GNN (GINE, 31,809 params) | 0.667 (0.650–0.677) | 0.101 | 2.55× | 2.98× | 42 | not run |
 
 **Scaffold versus random split**, same features, same 10 seeds: ECFP4 0.672 scaffold against
 **0.692** random; descriptors 0.661 against 0.687. The scaffold penalty is **0.019 and 0.026
@@ -70,8 +70,8 @@ AUROC** — small.
 
 | | ECFP4 | 2D descriptors | 3D geometry | 2D GNN | permuted |
 |---|---|---|---|---|---|
-| median AUROC over the 14 targets | **0.533** | 0.523 | 0.506 | GNN_WT | 0.490 |
-| range over targets | 0.436–0.601 | 0.429–0.574 | 0.433–0.591 | GNN_WT_RANGE | 0.458–0.508 |
+| median AUROC over the 14 targets | **0.533** | 0.523 | 0.506 | 0.536 | 0.490 |
+| range over targets | 0.436–0.601 | 0.429–0.574 | 0.433–0.591 | 0.466–0.578 | 0.458–0.508 |
 | median EF10 | 1.23× | 1.26× | 0.95× | — | — |
 | median screen for 10 | 61 | 55 | 72 | — | — |
 
@@ -93,8 +93,8 @@ Per pair, the compounds that hit one member and not the other (median 167 compou
 
 | | ECFP4 | 2D descriptors | 3D geometry | 2D GNN | permuted |
 |---|---|---|---|---|---|
-| median AUROC over 91 pairs | **0.522** | 0.541 | 0.490 | GNN_WP | 0.486 |
-| range over pairs | 0.330–0.709 | 0.364–0.712 | 0.269–0.641 | GNN_WP_RANGE | 0.426–0.524 |
+| median AUROC over 91 pairs | **0.522** | 0.541 | 0.490 | 0.538 | 0.486 |
+| range over pairs | 0.330–0.709 | 0.364–0.712 | 0.269–0.641 | 0.373–0.713 | 0.426–0.524 |
 | median EF10 | 1.03× | 1.13× | 0.87× | — | — |
 
 **Pairs clearing the permuted-label null** (seed-range minimum above the null's seed-range
@@ -132,7 +132,7 @@ and Zika3PrimeUTR|Zika_NS5 0.636.
 | E2 | median W-pair AUROC 0.50–0.60 | 0.522 | held |
 | E3 | mean W-target AUROC 0.55–0.65, EF10 < 2× | 0.534 mean, EF10 1.23× | **failed low** on AUROC, held on EF10 |
 | E4 | F − W-pair ≥ 0.15, F − W-target ≥ 0.10 | 0.150, 0.140 | held |
-| E5 | representations within 0.03 AUROC | ECFP vs descriptors ≤ 0.02 everywhere; 3D geometry 0.117 **below** ECFP on Task F | partly failed, in the direction of the rule |
+| E5 | representations within 0.03 AUROC | ECFP4, descriptors and the GNN agree within 0.02 on all three tasks; 3D geometry 0.117 **below** ECFP on Task F | held for 1, 2 and 4; failed for the 3D leg, downward |
 
 **Decision threshold** (median W-pair AUROC ≥ 0.60 and a majority of pairs clearing the null):
 median 0.522, 15 of 91 pairs. **Ligand-only within-fold discrimination is called absent or
@@ -184,22 +184,31 @@ between a strong number and a near-chance one, and the write-up must say so.
    correction to the overlap statistics (O/E 32.6 against 0.93 under a both-margins null); this
    is the modelling counterpart of that correction and it was found by the control, not despite
    it.
-2. **3D ligand geometry is not merely a tie — it is worse.** The 12 conformer-derived shape terms
+2. **The GNN ties, exactly as §3 predicts, and that is worth stating as a result rather than a
+   non-result.** A 31,809-parameter GINE on the molecular graph reaches 0.667 on Task F against
+   ECFP4's 0.672, 0.536 median on W-target against 0.533, and 0.538 median on W-pair against
+   0.522 — every comparison inside 0.02 AUROC. Session-context §3 bans scaling ligand-only
+   models on the same molecular information on the grounds that they see the same graph; this
+   phase tested that with a different model class and it held. Its training budget was cut for
+   time (20 epochs on Task F, 25 on W-target, 40 on W-pair, batch 256/64, Adam 10⁻³, no
+   per-task tuning), so it is a probe and not a ceiling: a tuned GNN could move these by some
+   amount, and nothing here bounds how much.
+3. **3D ligand geometry is not merely a tie — it is worse.** The 12 conformer-derived shape terms
    reach 0.555 on Task F against ECFP4's 0.672, and 0.490 on W-pair, at or below the null.
    Session-context §3 predicts that representations of the same molecular graph tie; the 3D leg
    does not tie, it loses, and E5 is scored as partly failed for that reason. The honest reading
    is that a single ETKDG conformer of a flexible drug-like molecule carries less usable
    information than its topology, not that 3D structure is uninformative in principle — Phase 3
    is where 3D information enters properly, as a complex rather than a free ligand.
-3. **Task F came in below its pre-stated range.** E1 said 0.70–0.85; ECFP4 gives 0.672. The
+4. **Task F came in below its pre-stated range.** E1 said 0.70–0.85; ECFP4 gives 0.672. The
    project's expectation of how readable quadruplex binding is off the ligand was too high.
-4. **35 of the 91 per-pair AUROCs (38%) fall below 0.5**, some as low as 0.330, and the DNA–DNA
+5. **35 of the 91 per-pair AUROCs (38%) fall below 0.5**, some as low as 0.330, and the DNA–DNA
    stratum's median is 0.461. Values below chance under a scaffold split are not evidence of
    inverted chemistry; they are what a near-zero-signal task looks like when whole scaffold
    families are held out together, and they are reported rather than clipped. But they also mean
    the DNA–DNA within-fold task carries no usable ligand-only signal at all, which is a stronger
    negative than "near chance".
-5. **The 0.150 margin on E4 is 0.0003 above the pre-registered threshold.** It is reported as
+6. **The 0.150 margin on E4 is 0.0003 above the pre-registered threshold.** It is reported as
    held because the threshold was fixed in advance, and it should be treated as a boundary case,
    not a comfortable pass.
 
