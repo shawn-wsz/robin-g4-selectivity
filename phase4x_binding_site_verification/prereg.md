@@ -100,6 +100,8 @@ mutant** of the same sequence, which is a stronger control than any grade: it en
   promoter quadruplexes have been solved for twenty years and most RNA quadruplexes have not.
   If that inversion holds it is a result, and an awkward one: the scope decision of 2026-12-16
   (Amendment 1 to the Phase 2 prereg) put the primary set where the structures are not.
+  Amendment 2, written the same day, makes the gene the unit of scope, so a well-covered DNA
+  promoter set is no longer an embarrassment: it is KRAS and MYC, which the board opens on.
 - **E2 (threshold).** Fewer than six targets at E2 → Phase 4 is reported as a **case study** on
   the covered targets, never as a general claim about quadruplex discrimination. This threshold
   is inherited from the project plan and is not moved after the count is known.

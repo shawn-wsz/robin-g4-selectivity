@@ -12,11 +12,14 @@ targets have no structure to dock into that is not a prediction of the thing bei
 [`../phase4x_binding_site_verification/prereg.md`](../phase4x_binding_site_verification/prereg.md)
 first.
 
-**Scope (Amendment 1, 2026-12-16).** The primary set for this phase and every later one is the
-**6 RNA quadruplexes** — AKTIP, EWSR1, NRAS, TERRA, Zika3PrimeUTR, Zika_NS5. Structure search
-and docking are powered and judged on those. The **8 DNA quadruplexes** are a secondary stratum:
-run them, report them separately as a generalisation test, and never pool them into a headline.
-See [`../phase2_ligand_only_baselines/prereg.md`](../phase2_ligand_only_baselines/prereg.md).
+**Scope (Amendments 1 and 2, 2026-12-16).** For *within-fold preference* statistics the primary
+set is the **6 RNA quadruplexes** — AKTIP, EWSR1, NRAS, TERRA, Zika3PrimeUTR, Zika_NS5 — and the
+**8 DNA quadruplexes** are a secondary stratum, reported separately and never pooled into a
+headline (Amendment 1). **Structure search and docking are not restricted to that set**
+(Amendment 2): the target list here is every target at grade E1 or better, and **KRAS and MYC
+appear by name in this phase's primary table whatever the grades turn out to be**. Where a DNA
+quadruplex's fold number is reported, the backbone confound is named in the caption. See
+[`../phase2_ligand_only_baselines/prereg.md`](../phase2_ligand_only_baselines/prereg.md).
 
 **External targets (Amendment 2, 2026-12-16).** The three KRAS 5′ UTR quadruplexes are in this
 phase's target list. **No experimentally determined 3D structure of a KRAS RNA quadruplex

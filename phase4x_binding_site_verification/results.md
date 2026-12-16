@@ -113,6 +113,12 @@ Sequence distinctness does not make the labels independent.
 4. The fold axis (quadruplex versus everything else) survives every check in this phase; the
    within-fold axis is the one with the structural problem. That is the opposite of the
    project's original expectation and it is reported as such.
+5. **Amendment 2 (2026-12-16) is partly a response to point 1.** With the gene as the unit of
+   scope rather than the ROBIN construct, the case study can draw on the best-solved
+   quadruplexes — the promoter DNA set, KRAS and MYC_Pu22 among them — instead of being confined
+   to a primary set where the structures are not. Three external KRAS 5′ UTR quadruplexes join
+   the A2 table at the same evidence bar, currently E1. This widens the pool of usable targets;
+   it does not change a single number in this file, and it lowers no grade threshold.
 
 ## 6. Contradictions with section 2 of the project's claim
 
