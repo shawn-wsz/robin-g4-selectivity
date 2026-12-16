@@ -1,0 +1,140 @@
+{
+ "n_targets": 36,
+ "g4hunter_threshold": 1.2,
+ "max_loop_allowed": 7,
+ "g4_label": {
+  "n": 15,
+  "intramolecular_4x_G3": [
+   "AKTIP",
+   "BCL2",
+   "CKIT",
+   "KRAS",
+   "MTOR",
+   "MYC_Pu22",
+   "NRAS",
+   "VEGF"
+  ],
+  "not_intramolecular_4x_G3": [
+   "EWSR1",
+   "MYB",
+   "MYCN",
+   "RB1",
+   "TERRA",
+   "Zika3PrimeUTR",
+   "Zika_NS5"
+  ],
+  "below_g4hunter_threshold": [
+   "MYB",
+   "Zika_NS5"
+  ],
+  "hit_rate_pct_median": 0.497
+ },
+ "non_g4_label": {
+  "n": 21,
+  "above_g4hunter_threshold": [],
+  "intramolecular_4x_G3": [],
+  "intramolecular_4x_G2": [
+   "BCL_XL",
+   "BCL_XL_SS",
+   "Glutamine_RS",
+   "HBV"
+  ],
+  "max_g4hunter": 0.444,
+  "hit_rate_pct_median": 0.45
+ },
+ "label_overlap": {
+  "k": 6,
+  "max_jaccard": 0.2857,
+  "max_pair": [
+   "EWSR1",
+   "MTOR"
+  ],
+  "median_jaccard": 0.0294
+ },
+ "hitrate_confound": [
+  {
+   "set": "all_36",
+   "variable": "length",
+   "n": 36,
+   "spearman_rho": 0.072,
+   "p_two_sided": 0.6728
+  },
+  {
+   "set": "all_36",
+   "variable": "pct_G",
+   "n": 36,
+   "spearman_rho": -0.03,
+   "p_two_sided": 0.8617
+  },
+  {
+   "set": "all_36",
+   "variable": "pct_GC",
+   "n": 36,
+   "spearman_rho": -0.154,
+   "p_two_sided": 0.365
+  },
+  {
+   "set": "all_36",
+   "variable": "g4hunter",
+   "n": 36,
+   "spearman_rho": 0.149,
+   "p_two_sided": 0.382
+  },
+  {
+   "set": "all_36",
+   "variable": "n_tracts_G3",
+   "n": 36,
+   "spearman_rho": 0.063,
+   "p_two_sided": 0.7138
+  },
+  {
+   "set": "all_36",
+   "variable": "is_g4_label",
+   "n": 36,
+   "spearman_rho": 0.035,
+   "p_two_sided": 0.837
+  },
+  {
+   "set": "g4_15",
+   "variable": "length",
+   "n": 15,
+   "spearman_rho": -0.13,
+   "p_two_sided": 0.6373
+  },
+  {
+   "set": "g4_15",
+   "variable": "pct_G",
+   "n": 15,
+   "spearman_rho": -0.17,
+   "p_two_sided": 0.5356
+  },
+  {
+   "set": "g4_15",
+   "variable": "pct_GC",
+   "n": 15,
+   "spearman_rho": -0.052,
+   "p_two_sided": 0.8515
+  },
+  {
+   "set": "g4_15",
+   "variable": "g4hunter",
+   "n": 15,
+   "spearman_rho": 0.029,
+   "p_two_sided": 0.9179
+  },
+  {
+   "set": "g4_15",
+   "variable": "n_tracts_G3",
+   "n": 15,
+   "spearman_rho": -0.24,
+   "p_two_sided": 0.3765
+  },
+  {
+   "set": "g4_15",
+   "variable": "n_screened",
+   "n": 15,
+   "spearman_rho": -0.169,
+   "p_two_sided": 0.538
+  }
+ ]
+}
