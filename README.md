@@ -44,14 +44,24 @@ One directory per phase. A phase marked **gate** decides whether later phases ru
 | **1b** | [`phase1b_cross_fold_offtargets`](phase1b_cross_fold_offtargets) | promiscuity and cross-fold off-target axes | **complete** |
 | **2** | [`phase2_ligand_only_baselines`](phase2_ligand_only_baselines) | how far ligand structure alone gets you | **complete** |
 | A | [`phaseA_published_method_comparison`](phaseA_published_method_comparison) | published methods on the same splits | not started |
-| 3 | [`phase3_structures_docking`](phase3_structures_docking) | **gate** — do structures and docking add signal | not started |
-| 4 | [`phase4_mechanism`](phase4_mechanism) | which interactions distinguish the targets | not started |
+| **4x** | [`phase4x_binding_site_verification`](phase4x_binding_site_verification) | **gate** — does the evidence support "the ligand binds the quadruplex", per target | **partly run** |
+| 3 | [`phase3_structures_docking`](phase3_structures_docking) | **gate** — do structures and docking add signal | blocked on 4x |
+| 4 | [`phase4_mechanism`](phase4_mechanism) | which interactions distinguish the targets | blocked on 4x |
 | 4b | [`phase4b_physics_interaction_model`](phase4b_physics_interaction_model) | physics terms vs the learned model | not started |
 | 4c | [`phase4c_atom_attribution`](phase4c_atom_attribution) | which atoms carry the signal | not started |
 | 5 | [`phase5_library_composition`](phase5_library_composition) | what the library contains, and the applicability domain | not started |
 | 5b | [`phase5b_external_validation`](phase5b_external_validation) | does it hold outside ROBIN | not started |
 | 6 | [`phase6_linker_series`](phase6_linker_series) | a designed linker series | not started |
 | 7 | [`phase7_prereg_and_benchmark`](phase7_prereg_and_benchmark) | frozen pre-registration, splits, benchmark deposit | not started |
+
+**Phase 4x, added 2026-12-16, runs before Phase 3.** Docking cannot show that a ROBIN hit bound
+the quadruplex rather than a flank of the same oligonucleotide: feed a docking program a
+quadruplex and it returns a quadruplex pose for nearly anything. Phase 4x grades, per target,
+the independent evidence that the construct folds and that the class of ligand engages the
+tetrad — and the first audit finds that **7 of the 15 declared quadruplex constructs cannot fold
+a canonical intramolecular quadruplex as written**, four of them in the RNA primary set. Read
+[`phase4x_binding_site_verification/results.md`](phase4x_binding_site_verification/results.md)
+before planning any docking.
 
 ## Working on a phase
 
@@ -92,6 +102,12 @@ the number rather than guess.
 pass/fail threshold and is committed before the first run. A threshold invented or moved after
 seeing a result is not a threshold. Both outcomes of a gate get the same write-up — a failed
 gate is a result.
+
+**2b. Metrics.** A ranking result is reported as AUPRC with the positive-class base rate beside
+it, or as a lift over that base rate, with AUROC alongside — never AUROC alone, and never AUPRC
+without its base rate. AUPRC is not comparable between units with different base rates, so
+anything plotted across units is plotted as a lift. See
+[`phase2_ligand_only_baselines/panels_v2_spec.md`](phase2_ligand_only_baselines/panels_v2_spec.md).
 
 **3. Language.** Never "proves", never "first". No causal claim from an attribution or a
 correlation. A prediction is labelled a prediction; nothing computational here is a validated
