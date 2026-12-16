@@ -3,10 +3,10 @@
 Written 2026-12-16, in response to the question "our original plan was only RNA, so why does the
 work lean on nine DNA promoter quadruplexes?"
 
-**Status: proposal. Nothing here is adopted until the project owner signs off.** The
-recommendation changes what the primary analysis is, so under the project's own rules it is a
-pre-registration amendment, not an edit. The amendment text is drafted in §5, ready to adopt or
-discard.
+**Status: ADOPTED 2026-12-16.** The project owner chose **Option B — RNA-primary, DNA as a
+declared secondary**. The amendment drafted in §5 is now in force and lives at the foot of
+[`prereg.md`](prereg.md) as Amendment 1. It governs **Phase 3 onward only**; every Phase 1 and
+Phase 2 number stands as run.
 
 ---
 
@@ -107,7 +107,7 @@ Drop the 8 DNA quadruplexes. Primary set becomes 6 targets, 15 pairs.
   that evidence, and it is the strongest version of it in the data.
 - 15 pairs is also a thin base for pillar 3 (generalisation) and for Phase 5b.
 
-### Option B — RNA-primary, DNA as a declared secondary **(recommended)**
+### Option B — RNA-primary, DNA as a declared secondary **(ADOPTED 2026-12-16)**
 
 Primary analysis: the **6 RNA quadruplexes**. Pillars 1 and 2 are tested there, and every headline
 number comes from there. The **8 DNA quadruplexes** stay in, pre-registered as a secondary
@@ -139,7 +139,10 @@ Status quo. Not recommended: it produces pooled medians over 91 backbone-mixed p
 a real effect against a null one. The pooled "within-fold median 0.522" in `results.md` is such a
 number, and on its own it means very little.
 
-## 5. Draft amendment, if Option B is adopted
+## 5. The amendment, as adopted
+
+Now in force at the foot of [`prereg.md`](prereg.md), in fuller form. Kept here as the text the
+decision was taken on.
 
 > **Amendment 1 to the Phase 2 pre-registration — scope.** Dated 2026-12-16, after Phase 2 was
 > run and before Phase 3 begins.

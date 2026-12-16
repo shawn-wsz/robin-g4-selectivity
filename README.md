@@ -24,8 +24,16 @@ Phases 1, 1b and 2 are done. Four findings shape everything downstream, all `[VE
    held fixed — 17 of 43 within-backbone pairs at q < 0.05.
 4. **Ligand structure alone answers the fold question and not the within-fold one.** 0.672 AUROC
    for "does this compound bind any quadruplex", 0.522 median across the 91 pairs for "which
-   one" — a gap of 0.150, and the floor Phase 4b has to beat. What little within-fold signal the
-   ligand carries is cross-backbone: DNA–DNA pairs sit at 0.461, at or below chance.
+   one" — a gap of 0.150, and the floor Phase 4b has to beat. What within-fold signal the ligand
+   carries sits **among the RNA quadruplexes**: RNA–RNA pairs run at 0.567, DNA–DNA at 0.461, at
+   or below chance. RNA–RNA pairs share a backbone, so this is not backbone detection
+   (RNA–RNA vs DNA–RNA p = 0.75; vs DNA–DNA p = 5.3 × 10⁻⁴).
+
+**Scope, as of 2026-12-16.** From Phase 3 onward the **primary set is the 6 RNA quadruplexes**
+and the 8 DNA ones are a declared secondary stratum, never pooled into a headline. Read
+[Amendment 1](phase2_ligand_only_baselines/prereg.md#amendment-1--scope-2026-12-16) and the
+reasoning in [`scope_decision.md`](phase2_ligand_only_baselines/scope_decision.md) before
+starting any new phase. Phases 1, 1b and 2 were run on the 14-target set and stand as run.
 
 Two data facts to know before touching the screen: **MYCN was screened on only 5,756
 compounds** against 21k–24.5k for the others, so it alone caps the complete-case set and the
