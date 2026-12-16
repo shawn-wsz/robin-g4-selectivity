@@ -25,7 +25,16 @@ rna = sorted(g4.loc[g4["Biomolecule Type"] == "RNA", "Nucleic Acid Target"])
 dna = [t for t in dna if t not in EXCL]
 rna = [t for t in rna if t not in EXCL]
 TGT = dna + rna                      # blocked: DNA first, then RNA
-assert EXCL or (len(dna) == 9 and len(rna) == 6), (dna, rna)
+NDNA = len(dna)                      # backbone boundary: index < NDNA is DNA, >= NDNA is RNA
+# Never hard-code the boundary. With EXCL=["MYCN"] it is 8, not 9, and a literal 9 silently
+# moves AKTIP (first RNA target alphabetically) into the DNA block. The earlier form of this
+# assert was skipped whenever EXCL was non-empty, i.e. in exactly the run that needed it.
+assert sorted(dna + rna + EXCL) == sorted(
+    g4["Nucleic Acid Target"].tolist()), (dna, rna, EXCL)
+assert NDNA == 9 - len([t for t in EXCL if t in set(g4.loc[
+    g4["Biomolecule Type"] == "DNA", "Nucleic Acid Target"])]), (dna, EXCL)
+assert len(rna) == 6 - len([t for t in EXCL if t in set(g4.loc[
+    g4["Biomolecule Type"] == "RNA", "Nucleic Acid Target"])]), (rna, EXCL)
 
 hits = pd.read_csv(os.path.join(SMM, "SMM_Target_Hits.csv"))
 cols = [t + "_hit" for t in TGT]
@@ -82,7 +91,8 @@ for i, j in pairs:
     disc = int(np.sum((H[:, i] == 1) ^ (H[:, j] == 1)))      # hits one, not the other
     rows.append(dict(
         a=TGT[i], b=TGT[j],
-        type=("DNA-DNA" if i < 9 and j < 9 else "RNA-RNA" if i >= 9 and j >= 9 else "DNA-RNA"),
+        type=("DNA-DNA" if i < NDNA and j < NDNA
+              else "RNA-RNA" if i >= NDNA and j >= NDNA else "DNA-RNA"),
         n_a=int(co[i, i]), n_b=int(co[j, j]), n_both=int(obs),
         jaccard=J[i, j], oe=OE[i, j],
         null_mean=float(nd.mean()), null_oe=obs / nd.mean() if nd.mean() > 0 else np.nan,
@@ -119,7 +129,7 @@ def grp(name):
 strata = {t: grp(t) for t in ["DNA-DNA", "RNA-RNA", "DNA-RNA"]}
 
 # per-compound backbone preference: of a compound's G4 hits, how many are DNA?
-nd_hits = H[:, :9].sum(1); nr_hits = H[:, 9:].sum(1)
+nd_hits = H[:, :NDNA].sum(1); nr_hits = H[:, NDNA:].sum(1)
 both = (nd_hits > 0) & (nr_hits > 0)
 only_dna = (nd_hits > 0) & (nr_hits == 0)
 only_rna = (nr_hits > 0) & (nd_hits == 0)
@@ -132,7 +142,7 @@ for p in range(200):
         idx = np.flatnonzero(degs == d)
         picks = np.argsort(RNG.random((len(idx), k)), axis=1)[:, :d]
         P[idx[:, None], picks] = 1
-    a = P[:, :9].sum(1); b = P[:, 9:].sum(1)
+    a = P[:, :NDNA].sum(1); b = P[:, NDNA:].sum(1)
     null_mix.append([int(np.sum((a > 0) & (b == 0))), int(np.sum((b > 0) & (a == 0))),
                      int(np.sum((a > 0) & (b > 0)))])
 null_mix = np.array(null_mix)

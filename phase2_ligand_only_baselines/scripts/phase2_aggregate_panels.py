@@ -219,33 +219,77 @@ t_all = ok[(ok.task == "W-target") & (ok.representation == "ecfp") &
 t_perm = ok[(ok.task == "W-target") & (ok.representation == "ecfp") &
             (ok.labels == "permuted")].set_index("unit")
 t_mono = ok[(ok.task == "W-target-mono")].set_index("unit")
-units = [t for t in DNA + RNA if t in t_all.index]
-x = np.arange(len(units))
-fig, ax = plt.subplots(figsize=(10.5, 4.6))
-ax.errorbar(x - 0.14, t_all.loc[units, "auroc"],
+# Every one of the 15 ROBIN quadruplexes gets a slot, MYCN included. An absent target read as
+# "we chose not to show it"; a greyed slot says the screen could not power it. Likewise a target
+# with too few monogamous binders is marked n.d. rather than left blank, because a blank gap in a
+# dot plot reads as zero.
+ORANGE, META = "#c98a2b", "#6B6B6B"
+EXCLUDED = "MYCN"                       # screened on 5,756 compounds against 21k-24.5k
+order = sorted(DNA + [EXCLUDED]) + RNA  # DNA block alphabetical, then the RNA block
+units = [t for t in order if t in t_all.index]
+mu = [u for u in units if u in t_mono.index]
+no_mono = [u for u in units if u not in mu]
+x = np.arange(len(order))
+XI = {t: i for i, t in enumerate(order)}
+
+_e = pair[(pair.labels == "real") & (pair.representation == "ecfp")]
+med_dd = _e[_e.stratum == "DNA-DNA"].auroc.median()
+med_rr = _e[_e.stratum == "RNA-RNA"].auroc.median()
+
+fig, ax = plt.subplots(figsize=(11.0, 6.0))
+ax.errorbar([XI[u] - 0.15 for u in units], t_all.loc[units, "auroc"],
             yerr=[t_all.loc[units, "auroc"] - t_all.loc[units, "auroc_min"],
                   t_all.loc[units, "auroc_max"] - t_all.loc[units, "auroc"]],
-            fmt="o", color=BLUE, ms=6, capsize=3, label="all G4 binders (n=759)")
-mu = [u for u in units if u in t_mono.index]
-mx = np.array([units.index(u) for u in mu]) + 0.14
-ax.errorbar(mx, t_mono.loc[mu, "auroc"],
+            fmt="o", color=BLUE, ms=7, capsize=3, lw=1.4, zorder=3,
+            label="all G4 binders (n=759)")
+ax.errorbar([XI[u] + 0.15 for u in mu], t_mono.loc[mu, "auroc"],
             yerr=[t_mono.loc[mu, "auroc"] - t_mono.loc[mu, "auroc_min"],
                   t_mono.loc[mu, "auroc_max"] - t_mono.loc[mu, "auroc"]],
-            fmt="s", color="#c98a2b", ms=5.5, capsize=3,
+            fmt="s", color=ORANGE, ms=6, capsize=3, lw=1.4, zorder=3,
             label="monogamous binders only (n=474)")
-ax.plot(x, t_perm.loc[units, "auroc"], "_", color=RED, ms=14, label="permuted-label null")
-ax.axhline(0.5, color=GREY, lw=0.9)
-ax.axvline(len(DNA) - 0.5, color="k", lw=1.2)
-ax.text(len(DNA) / 2 - 0.5, 0.745, "DNA quadruplexes", ha="center", fontsize=8.5)
-ax.text(len(DNA) + len(RNA) / 2 - 0.5, 0.745, "RNA quadruplexes", ha="center", fontsize=8.5)
-ax.set_xticks(x); ax.set_xticklabels(units, rotation=45, ha="right", fontsize=8.5)
-ax.set_ylabel("AUROC, ECFP4 (mean of 10 seeds)")
-ax.set_ylim(0.20, 0.78)
-ax.set_title("Which quadruplex does a G4 binder bind? Per-target rankers, and what is left "
-             "when promiscuous compounds are removed", fontsize=10, loc="left")
-ax.legend(fontsize=8, frameon=False, ncol=1, loc="lower right")
+ax.plot([XI[u] for u in units], t_perm.loc[units, "auroc"], "_", color=RED, ms=15, mew=1.8,
+        zorder=4, label="permuted-label null")
+
+YLO, YHI = 0.20, 0.86
+ax.axhline(0.5, color=GREY, lw=0.9, zorder=1)
+for u in no_mono:
+    ax.text(XI[u] + 0.15, YLO + 0.012, "n.d.", ha="center", va="bottom", fontsize=9,
+            color=ORANGE, style="italic", zorder=3)
+xe = XI[EXCLUDED]
+ax.axvspan(xe - 0.5, xe + 0.5, color="#ececec", zorder=0)
+ax.plot([xe], [0.5], marker="o", ms=7, mfc="none", mec=GREY, mew=1.4, zorder=3)
+ax.text(xe, 0.455, "not\npowered", ha="center", va="top", fontsize=9, color=META,
+        style="italic", linespacing=1.15, zorder=3)
+
+nd = len(DNA) + 1
+ax.axvline(nd - 0.5, color="k", lw=1.2, zorder=2)
+for cx, head, med in [((nd - 1) / 2, "DNA quadruplexes - gene promoters", med_dd),
+                      (nd + (len(RNA) - 1) / 2, "RNA quadruplexes - 5'UTR, telomeric, viral", med_rr)]:
+    ax.text(cx, 0.845, head, ha="center", va="top", fontsize=11, color="k")
+    ax.text(cx, 0.790, "median pairwise AUROC %.3f" % med, ha="center", va="top",
+            fontsize=10, color=META)
+
+ax.set_xticks(x); ax.set_xticklabels(order, rotation=45, ha="right", fontsize=10)
+for lab in ax.get_xticklabels():
+    if lab.get_text() == EXCLUDED:
+        lab.set_color(META); lab.set_style("italic")
+ax.set_ylabel("AUROC, ECFP4 (mean of 10 seeds)", fontsize=13)
+ax.set_ylim(YLO, YHI); ax.set_xlim(-0.7, len(order) - 0.3)
+ax.set_title("Within-fold discrimination is carried by the RNA quadruplexes, not the DNA ones",
+             fontsize=13, loc="left")
+ax.tick_params(labelsize=10)
 ax.spines[["top", "right"]].set_visible(False)
-fig.tight_layout()
+h, l = ax.get_legend_handles_labels()
+fig.legend(handles=h, labels=l, loc="lower left", bbox_to_anchor=(0.055, 0.150), ncol=3,
+           frameon=False, fontsize=10, handletextpad=0.6, columnspacing=2.4)
+fig.text(0.008, 0.010,
+         "All 15 ROBIN G-quadruplex targets. MYCN screened on 5,756 compounds against "
+         "21k-24.5k for the rest, so it is excluded from the 14-target primary set.\n"
+         "n.d. = too few monogamous binders to fit a per-target ranker.\n"
+         "ROBIN screened one construct per gene: KRAS and MYC_Pu22 are DNA promoter "
+         "quadruplexes, and the dataset contains no RNA form of either.",
+         fontsize=9, color=META, va="bottom", linespacing=1.4)
+fig.tight_layout(rect=[0, 0.21, 1, 1])
 fig.savefig(os.path.join(PAN, "panel6_target_auroc.png"), dpi=200)
 plt.close(fig)
 print("panels written to", PAN)
