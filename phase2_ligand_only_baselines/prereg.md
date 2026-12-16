@@ -143,3 +143,55 @@ maximum) for a **majority** of the 91 pairs. Otherwise it is called **absent or 
   memorisation, and every later comparison has to be run on scaffold splits for the same reason.
 
 Both outcomes get the same write-up. No threshold in this file is moved after a result is seen.
+
+---
+
+## Amendment 1 — scope (2026-12-16)
+
+Added after Phase 2 was run and before Phase 3 begins. Nothing above this line is edited; the
+original scope declaration stands as the one Phase 2 was run under.
+
+**Decided by the project owner on 2026-12-16**, on the analysis in
+[`scope_decision.md`](scope_decision.md).
+
+### What changes
+
+The pre-registered Phase 2 treated all 14 powered quadruplexes as one primary set. Its own
+results show the within-fold effect is confined to the RNA subset: **RNA–RNA median pairwise
+AUROC 0.567 against DNA–DNA 0.461, Mann–Whitney p = 5.3 × 10⁻⁴**, and RNA–RNA against DNA–RNA
+**p = 0.75** — not distinguishable, so the effect is not the model reading the sugar backbone.
+
+From **Phase 3 onward**:
+
+- The **primary set is the 6 RNA quadruplexes**: AKTIP, EWSR1, NRAS, TERRA, Zika3PrimeUTR,
+  Zika_NS5. Pillars 1 and 2 are tested there and every headline number comes from there.
+- The **8 DNA quadruplexes** (BCL2, CKIT, KRAS, MTOR, MYB, MYC_Pu22, RB1, VEGF) are a
+  **secondary stratum**, pre-registered as a generalisation test and as a reported negative
+  result. They are never pooled into a headline figure.
+- No statistic is reported as a median over backbone-mixed pairs. Any pooled number over the 91
+  pairs averages a real effect against a null one; where one is shown it carries both strata
+  beside it.
+
+### Task F, re-specified for the primary set
+
+Positives are compounds binding ≥1 RNA quadruplex; negatives are compounds binding none. Both
+are drawn from the complete-case set over the 21 non-G4 RNA targets plus the 6 RNA G4s — a
+**backbone-matched** fold axis.
+
+This fixes a confound that no earlier prereg declared: **all 21 non-G4 ROBIN targets are RNA**,
+so the 14-target Task F runs a backbone-mixed positive class against an all-RNA negative class,
+and a compound can score as fold-selective by preferring DNA rather than by preferring
+quadruplexes. The 14-target Task F is retained as the secondary.
+
+### What this amendment does not do
+
+- **No published number is withdrawn, recomputed or reinterpreted to suit the new scope.** Every
+  Phase 1 and Phase 2 result stands as run, on the set declared at the time.
+- **The change is not backdated.** It earns pre-registered status for Phase 3 onward only.
+- **The backbone split that motivates it was post hoc.** This file contained no backbone
+  stratification before this amendment; `results.md` §3.5 is labelled post hoc, and the
+  RNA–RNA/DNA–RNA comparison added on 2026-12-16 carries the same label.
+- **The §2 claim is unchanged.** "Discrimination between quadruplexes is governed by contacts
+  outside the conserved core" is a claim about the G4 fold, not about RNA. This narrows where it
+  is tested, not what it says. §2's lay opening keeps KRAS and MYC, which remain the motivation
+  and are now also the sharpest negative result in the work.

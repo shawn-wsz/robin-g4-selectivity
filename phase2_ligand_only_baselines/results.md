@@ -120,6 +120,13 @@ reported as a post-hoc stratification:
 | DNA–RNA | 48 | 0.547 | 0.552 | 0.709 | 9 |
 
 DNA–DNA pairs against all others, Mann–Whitney U = 330, one-sided **p = 1.1 × 10⁻⁶**.
+
+Added 2026-12-16, same data, same post-hoc status: **RNA–RNA against DNA–RNA gives p = 0.75** —
+the two are not distinguishable — while **RNA–RNA against DNA–DNA gives p = 5.3 × 10⁻⁴**, and
+RNA–RNA sits 0.072 above its own permuted null. Since RNA–RNA pairs share a backbone, a model
+cannot be reading the backbone to separate them. The three strata therefore do not rank
+"same-backbone hard, cross-backbone easy"; they rank **DNA–DNA alone at the bottom**. §5 is
+corrected accordingly.
 The eight highest-AUROC pairs are VEGF|NRAS 0.709, BCL2|EWSR1 0.708, KRAS|NRAS 0.675,
 KRAS|EWSR1 0.675, VEGF|EWSR1 0.665, MYC_Pu22|NRAS 0.645, BCL2|NRAS 0.642 — all cross-backbone —
 and Zika3PrimeUTR|Zika_NS5 0.636.
@@ -159,14 +166,23 @@ between a strong number and a near-chance one, and the write-up must say so.
   test of the two-axis framing in §2.** Fold selectivity is partly a ligand property (0.672);
   within-fold selectivity is not (0.522, 0.533). Section 2 predicted exactly this asymmetry and
   it survives — at a smaller absolute level than expected on both axes.
-- **The little within-fold signal the ligand does carry is backbone signal, not fold signal.**
-  Telling a DNA quadruplex's binders from an RNA quadruplex's runs at median 0.547 and supplies
-  seven of the eight best pairs; telling one DNA quadruplex from another runs at **0.461**, at
-  or below chance, with 1 of 28 pairs clearing the null. The sugar backbone leaves a chemical
-  signature on the compounds that bind it; the individual fold does not. This extends Phase 1's
-  backbone finding from hit-set overlap to predictive chemistry, and it tightens the problem
-  Phase 4b inherits: the hard case is the DNA–DNA pairs, which is where KRAS, MYC_Pu22, BCL2 and
-  VEGF — the targets the project's lay framing is built on — all sit.
+- **The little within-fold signal the ligand does carry is confined to the RNA quadruplexes.**
+  Telling one DNA quadruplex from another runs at **0.461**, at or below chance, with 1 of 28
+  pairs clearing the null. Telling one *RNA* quadruplex from another runs at **0.567**, the
+  highest of the three strata, with 10 of 15 pairs above 0.55. This tightens the problem Phase 4b
+  inherits: the hard case is the DNA–DNA pairs, which is where KRAS, MYC_Pu22, BCL2 and VEGF —
+  the targets the project's lay framing is built on — all sit.
+
+  > **Correction, 2026-12-16.** This bullet previously read "is backbone signal, not fold
+  > signal", arguing from DNA–RNA (0.547) against DNA–DNA (0.461). That argument does not hold.
+  > It cannot separate "the model detects the backbone" from "DNA quadruplexes are mutually
+  > indistinguishable", and the RNA–RNA stratum decides between them: those pairs are
+  > *same-backbone*, so no backbone shortcut is available, yet they score highest and are
+  > statistically level with the cross-backbone pairs (Mann–Whitney **p = 0.75**, `[VERIFIED]`
+  > 2026-12-16). Against DNA–DNA, RNA–RNA gives **p = 5.3 × 10⁻⁴**. The signal is not a backbone
+  > artifact; it is real within-fold discrimination that exists among RNA quadruplexes and not
+  > among DNA ones. No measured value changes — only the reading of them. See
+  > [`scope_decision.md`](scope_decision.md).
 - **Core stacking as a ligand property is consistent with the fold number, and the model is a
   weak one.** 0.672 AUROC with a 0.019 scaffold penalty is a real but modest effect: a quadruplex
   binder is chemically recognisable, not obviously so.
@@ -254,7 +270,7 @@ question not at all, which is the floor Phase 4b's target-aware model has to bea
 |---|---|
 | [`panels/panel4_task_vs_representation.png`](panels/panel4_task_vs_representation.png) | the gap: AUROC by task and representation, with the permuted-label null |
 | [`panels/panel5_pair_auroc.png`](panels/panel5_pair_auroc.png) | all 91 per-pair AUROCs against the null, and the backbone stratification |
-| [`panels/panel6_target_auroc.png`](panels/panel6_target_auroc.png) | per-target within-fold AUROC, all binders against the monogamous subset |
+| [`panels/panel6_target_auroc.png`](panels/panel6_target_auroc.png) | per-target within-fold AUROC, all binders against the monogamous subset; all 15 targets given a slot, MYCN greyed as not powered |
 
 ## 9. Scripts (re-runnable)
 

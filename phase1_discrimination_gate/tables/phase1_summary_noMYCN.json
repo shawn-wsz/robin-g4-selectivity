@@ -53,39 +53,39 @@
   "n_pairs_above_null": 41,
   "strata": {
     "DNA-DNA": {
-      "n_pairs": 36,
-      "mean_oe": 63.64119440206379,
-      "median_oe": 59.30602473547559,
-      "mean_jaccard": 0.1506537865038401,
-      "median_jaccard": 0.13942307692307693,
-      "median_n_disc": 114.5
+      "n_pairs": 28,
+      "mean_oe": 71.61327071012774,
+      "median_oe": 77.33363659696948,
+      "mean_jaccard": 0.16253054586396273,
+      "median_jaccard": 0.17338709677419356,
+      "median_n_disc": 105.5
     },
     "RNA-RNA": {
-      "n_pairs": 10,
-      "mean_oe": 30.913755123495,
-      "median_oe": 24.77460484193677,
-      "mean_jaccard": 0.11317020853330106,
-      "median_jaccard": 0.0846888398077173,
-      "median_n_disc": 221.0
+      "n_pairs": 15,
+      "mean_oe": 29.344999423504092,
+      "median_oe": 23.929738562091508,
+      "mean_jaccard": 0.11283322132478596,
+      "median_jaccard": 0.100418410041841,
+      "median_n_disc": 222.0
     },
     "DNA-RNA": {
-      "n_pairs": 45,
-      "mean_oe": 36.88875707060153,
-      "median_oe": 25.91686674669868,
-      "mean_jaccard": 0.10288385264518791,
-      "median_jaccard": 0.07317073170731707,
-      "median_n_disc": 191.0
+      "n_pairs": 48,
+      "mean_oe": 37.8097509718787,
+      "median_oe": 27.897842757095006,
+      "mean_jaccard": 0.10295121175920757,
+      "median_jaccard": 0.0714112365004247,
+      "median_n_disc": 190.5
     }
   },
   "backbone_observed": {
-    "only_dna": 240,
-    "only_rna": 342,
-    "both": 177
+    "only_dna": 155,
+    "only_rna": 441,
+    "both": 163
   },
   "backbone_null_mean": {
-    "only_dna": 375.79,
-    "only_rna": 185.71,
-    "both": 197.5
+    "only_dna": 322.96,
+    "only_rna": 228.91,
+    "both": 207.13
   },
   "sufficiency_floor": 50,
   "n_pairs_clearing_floor": 91,

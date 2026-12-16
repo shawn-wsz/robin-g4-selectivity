@@ -93,6 +93,30 @@ Pair strata, median O/E against the curveball null: DNA–DNA **1.63**, RNA–RN
 DNA–RNA **0.72**. Pre-stated E4 (within-backbone > cross-backbone) held for DNA–DNA; RNA–RNA
 did not separate from cross-backbone pairs.
 
+> **Correction, 2026-12-16 — AKTIP was labelled DNA in part of the 14-target run.**
+> `scripts/phase1_overlap.py` hard-coded the DNA/RNA block boundary as index 9. That is right for
+> all 15 targets, but with MYCN excluded the boundary is 8, so index 8 — **AKTIP**, the first RNA
+> target alphabetically — was labelled DNA. The guard on line 28 was written
+> `assert EXCL or (...)`, so it was skipped in exactly the run that needed it. Fixed: the
+> boundary is now `NDNA = len(dna)` throughout, and the assert checks membership against the raw
+> sequence table whether or not anything is excluded.
+>
+> **What was wrong:** the `type` column of `phase1_pair_table_noMYCN.csv` (13 of 91 pairs, all
+> involving AKTIP) and the `strata`, `backbone_observed` and `backbone_null_mean` blocks of
+> `phase1_summary_noMYCN.json`. Both files are regenerated.
+>
+> **What was not:** every number in this file. The backbone headline above, the block-restricted
+> result below and the curveball strata all come from `phase1_backbone_null.py` and
+> `phase1_curveball_panels.py`, which compute the boundary as `len(dna)` and were always correct
+> — which is why their 28/15/43 pair counts are right. The all-15 tables are byte-identical after
+> the fix, because the bug could only bite when a target was excluded. The Jaccard, O/E and
+> hits-per-compound matrices are byte-identical too: the labels were wrong, never the values.
+> Phase 2 is unaffected; it reads the backbone from the sequence table directly.
+>
+> Confirmation that the fix is right: `phase1_summary_noMYCN.json`'s `backbone_observed` now
+> reads 155 / 441 / 163, exactly matching `phase1_backbone_summary_noMYCN.json`, computed
+> independently. Before the fix it read 240 / 342 / 177 and the two disagreed.
+
 **Residual fold-level structure, backbone held fixed.** A block-restricted curveball preserving
 each compound's DNA-hit count *and* RNA-hit count separately, plus all target margins, still
 leaves **17 of 43** within-backbone pairs differing at q<0.05 (13/28 DNA–DNA, 4/15 RNA–RNA),
