@@ -10,3 +10,11 @@ Blocked on the Phase 3 gate.
 target's Phase 4x evidence grade on the figure. The interaction descriptors, including
 hydrogen-bond counting by region, are specified in
 [`../phase4x_binding_site_verification/prereg.md`](../phase4x_binding_site_verification/prereg.md) §4.
+
+**Headline decision, 2026-12-16.** The project owner chose to keep the mechanism as the
+headline, as a declared case study on the targets whose structures are solved. Two things follow
+and they are not optional: the primary dependent variable here is **fold selectivity** (AUPRC
+2.78× base rate), not within-fold preference (1.08×), because explaining the weaker axis would
+breach the standing rule against attributing an absent effect; and within-fold preference is
+still tested on the solved targets, with the pair count stated, and reported whichever way it
+falls.

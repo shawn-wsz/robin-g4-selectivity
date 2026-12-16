@@ -54,6 +54,12 @@ One directory per phase. A phase marked **gate** decides whether later phases ru
 | 6 | [`phase6_linker_series`](phase6_linker_series) | a designed linker series | not started |
 | 7 | [`phase7_prereg_and_benchmark`](phase7_prereg_and_benchmark) | frozen pre-registration, splits, benchmark deposit | not started |
 
+**Headline, decided 2026-12-16.** The mechanism leads, as a declared case study on the targets
+whose structures are solved. Its primary dependent variable is fold selectivity — "binds a
+quadruplex rather than a hairpin, stem or groove", measured at 2.78× its base rate — and not
+within-fold preference, which Phase 2 put at 1.08× and which is reported as the bounded negative
+on the solved targets. The chemistry of promiscuity stays a report paragraph.
+
 **Phase 4x, added 2026-12-16, runs before Phase 3.** Docking cannot show that a ROBIN hit bound
 the quadruplex rather than a flank of the same oligonucleotide: feed a docking program a
 quadruplex and it returns a quadruplex pose for nearly anything. Phase 4x grades, per target,
