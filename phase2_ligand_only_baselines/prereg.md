@@ -195,3 +195,104 @@ quadruplexes. The 14-target Task F is retained as the secondary.
   outside the conserved core" is a claim about the G4 fold, not about RNA. This narrows where it
   is tested, not what it says. §2's lay opening keeps KRAS and MYC, which remain the motivation
   and are now also the sharpest negative result in the work.
+
+---
+
+## Amendment 2 — the gene set is first-class (2026-12-16)
+
+Added the same day as Amendment 1, after it, at the project owner's instruction. Nothing above
+this line is edited. Amendment 1 is **narrowed, not revoked** — see "What Amendment 1 still
+governs" below.
+
+### Why
+
+Amendment 1 chose the primary set by where the statistical signal was (RNA quadruplexes) and
+made the DNA quadruplexes a secondary stratum. That is defensible as statistics and indefensible
+as a project. §2 of the session context opens on KRAS and MYC: the work claims to be about
+selectivity between the quadruplexes of cancer genes, and a scope in which the two named genes
+appear only in a stratum that is never a headline does not match that claim.
+
+So the unit the project is organised around is now the **gene**, not the ROBIN construct.
+**KRAS and MYC are present from Phase A onward, by name, in both the primary analyses and the
+figures.** The cost of this is stated below rather than hidden: for one of them the
+representation is a DNA quadruplex, and for the other the external RNA targets carry no labels.
+
+### The gene set, as it actually exists
+
+| Gene | DNA quadruplex | RNA quadruplex | Source of each |
+|---|---|---|---|
+| **KRAS** | yes — promoter `[VERIFIED in ROBIN]` | yes — 5′ UTR, three motifs `[INHERITED]` | ROBIN `KRAS`; Cortolezzis *et al.* NAR 2025, doi:10.1093/nar/gkaf886 |
+| **MYC** | yes — NHE III1 promoter `[VERIFIED in ROBIN]` | **none known** `[VERIFIED by search, 2026-12-16]` | ROBIN `MYC_Pu22` |
+| NRAS | — | yes — 5′ UTR `[VERIFIED in ROBIN]` | ROBIN `NRAS`; PDB 7SXP |
+
+**KRAS is regulated by quadruplexes at both the DNA and the RNA level; MYC's quadruplex is a
+DNA quadruplex.** That asymmetry is a fact about the biology, not a gap in the panel, and the
+write-up states it rather than papering over it. The MYC 5′ UTR's structured element is the
+**IRES, which is not a quadruplex, and it is not substituted for one.** No RNA element is
+promoted into a quadruplex panel to make the gene list look symmetric.
+
+Full evidence tables, the published G4-disrupted mutant control, and the grade assigned to each
+external target are in [`../phase5b_external_validation/prereg.md`](../phase5b_external_validation/prereg.md).
+
+### What changes from Phase A onward
+
+1. **Every phase reports KRAS and MYC explicitly**, by gene name, in the primary table or
+   figure of that phase — not only inside a pooled median. Where a gene's number is weak, null
+   or out of domain, that is what the figure shows.
+2. **The external KRAS 5′ UTR quadruplexes enter the target set** at Phase A, Phase 3, Phase 4
+   and Phase 4b, under the grade rules of
+   [`../phase4x_binding_site_verification/prereg.md`](../phase4x_binding_site_verification/prereg.md)
+   §2 — currently **E1**, structure-by-model only, with every figure saying so. The bar is not
+   waived because the target is wanted.
+3. **The DNA fold task is run and reported**, not only the backbone-matched RNA one, with its
+   confound named in the caption (next section).
+4. **No external target enters an AUROC, AUPRC or enrichment table.** There are no ROBIN labels
+   for them: nobody screened 19,190 compounds against the KRAS 5′ UTR. What they can carry is
+   transfer, the mutant-control contrast, and agreement or disagreement with published ligands —
+   the three tests, in descending strength, in `../phase5b_external_validation/prereg.md` §3.
+   A sentence anywhere in this project that reports a performance metric on an external target
+   is an error, whatever produced it.
+
+### The fold-axis backbone confound, declared
+
+**All 21 non-G4 ROBIN targets are RNA** `[VERIFIED]`. Any fold task whose positive class
+includes a DNA quadruplex therefore scores a compound as fold-selective if it merely prefers
+DNA. For KRAS's and MYC's promoter quadruplexes this is not a hypothetical: it is the most
+likely explanation of a good number, and it must be stated wherever such a number appears.
+
+Three things follow, pre-registered here:
+
+- The **backbone-matched RNA fold task of Amendment 1 stays the primary** fold axis. The
+  headline fold-selectivity number is that one.
+- The **DNA fold task is reported beside it**, labelled as confounded, with no claim that a
+  DNA-quadruplex AUPRC lift is quadruplex recognition.
+- The confound is **testable, and is tested**: the 2′-OH contact term in
+  `../phase4x_binding_site_verification/prereg.md` §4 is a direct measure of how much of a
+  model's discrimination rides on the sugar. If removing it collapses DNA-versus-RNA
+  discrimination and leaves within-RNA discrimination intact, the confound is quantified rather
+  than merely admitted. Reported either way.
+
+### What Amendment 1 still governs
+
+Amendment 1 is narrowed to the axis its evidence was about, and stands there unchanged:
+
+- **Within-fold statistics remain RNA-primary.** Amendment 1's justification was the within-fold
+  pairwise result — RNA–RNA 0.567 against DNA–DNA 0.461, p = 5.3 × 10⁻⁴. That evidence says
+  nothing about the fold axis, and this amendment does not stretch it to cover one. Pairwise and
+  per-target preference numbers keep the RNA-primary / DNA-secondary split, and no pooled median
+  over backbone-mixed pairs is reported.
+- **The headline, decided 2026-12-16, is the mechanism on the fold axis** — fold selectivity,
+  AUPRC lift 2.78 over a 0.0396 base rate, not the 1.08 within-fold lift. The primary axis of the
+  headline and the axis Amendment 1 restricted are therefore different axes. That is the whole
+  reason this amendment narrows Amendment 1 rather than overturning it.
+- **DNA–DNA mutual indistinguishability stays a reported result, not a reason for exclusion.**
+  It is the project's own evidence that clinical G4 ligands are master keys, and it is the
+  sharpest thing the work has to say about KRAS and MYC.
+
+### What this amendment does not do
+
+- **It withdraws no number.** Every Phase 1 and Phase 2 result stands as run, on the set
+  declared at the time. Nothing is recomputed to suit the new scope.
+- **It is not backdated.** It earns pre-registered status from Phase A onward.
+- **It creates no MYC RNA target**, and it lowers no evidence bar. A target the audit grades E0
+  is still not docked, and the KRAS rG4s are still E1.

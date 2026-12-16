@@ -17,3 +17,11 @@ first.
 and docking are powered and judged on those. The **8 DNA quadruplexes** are a secondary stratum:
 run them, report them separately as a generalisation test, and never pool them into a headline.
 See [`../phase2_ligand_only_baselines/prereg.md`](../phase2_ligand_only_baselines/prereg.md).
+
+**External targets (Amendment 2, 2026-12-16).** The three KRAS 5′ UTR quadruplexes are in this
+phase's target list. **No experimentally determined 3D structure of a KRAS RNA quadruplex
+exists**, so they are **grade E1** — solution biophysics only — and anything docked into them is
+docked into a *model*. The E1 rule is not relaxed because the target is wanted: every panel,
+caption and table entry says E1 and says the structure is predicted, and no KRAS rG4 docking
+score is a headline number. The same bar applies to any later addition to the external set.
+See [`../phase5b_external_validation/prereg.md`](../phase5b_external_validation/prereg.md).

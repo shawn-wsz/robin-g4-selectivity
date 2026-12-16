@@ -18,3 +18,9 @@ and they are not optional: the primary dependent variable here is **fold selecti
 breach the standing rule against attributing an absent effect; and within-fold preference is
 still tested on the solved targets, with the pair count stated, and reported whichever way it
 falls.
+
+**Gene set (Amendment 2, 2026-12-16).** KRAS and MYC appear by name in this phase's primary
+table or figure, whatever the numbers do. KRAS is carried in both backbones — ROBIN's promoter
+DNA quadruplex and the external 5′ UTR RNA quadruplexes — and MYC by its promoter DNA
+quadruplex, there being no known MYC RNA quadruplex. Where a gene's contact profile is weak or
+null, the figure shows that rather than omitting the gene.

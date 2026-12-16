@@ -79,6 +79,18 @@ E1 targets may be docked and reported, labelled E1 on every figure and in every 
 targets are not docked**: there is no structure to dock into that is not a prediction of the
 thing being tested.
 
+**A2 covers the external targets too (added 2026-12-16, Amendment 2 to the Phase 2 prereg).**
+The three KRAS 5′ UTR RNA quadruplexes of
+[`../phase5b_external_validation/prereg.md`](../phase5b_external_validation/prereg.md) get a
+row in the A2 table on the same terms as the 15 ROBIN constructs, scored by the same grade
+definitions, with the same required fields. **No exemption is made for a target the project
+wants.** On the evidence in hand they grade **E1** — CD, CD melting, imino-proton counting,
+cation dependence and in-cell BG4 data, and no deposited 3D structure — so the E1 handling
+above applies to them in full: dockable, labelled on every figure, never a headline number.
+If a structure of a KRAS rG4 appears later, the row is regraded by this table and not by
+argument. They also bring the one thing the ROBIN constructs lack, a **published G4-disrupted
+mutant** of the same sequence, which is a stronger control than any grade: it enters A4.
+
 ---
 
 ## 3. Expected outcomes, stated before A2 and A4 run

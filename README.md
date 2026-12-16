@@ -7,7 +7,10 @@ information in a ligand that says *which* quadruplex it binds, and can a model l
 
 **Data.** The ROBIN small-molecule microarray screen (public,
 [github.com/ky66/ROBIN](https://github.com/ky66/ROBIN)), 15 G-quadruplex targets — 9 DNA, 6 RNA.
-The raw data is cloned, never committed: see [`data/README.md`](data/README.md).
+The raw data is cloned, never committed: see [`data/README.md`](data/README.md). From Phase A
+onward a small **external, unlabelled** target set joins it — the three KRAS 5′ UTR RNA
+quadruplexes — specified in
+[`phase5b_external_validation/prereg.md`](phase5b_external_validation/prereg.md).
 
 ## Where the project stands
 
@@ -29,11 +32,25 @@ Phases 1, 1b and 2 are done. Four findings shape everything downstream, all `[VE
    or below chance. RNA–RNA pairs share a backbone, so this is not backbone detection
    (RNA–RNA vs DNA–RNA p = 0.75; vs DNA–DNA p = 5.3 × 10⁻⁴).
 
-**Scope, as of 2026-12-16.** From Phase 3 onward the **primary set is the 6 RNA quadruplexes**
-and the 8 DNA ones are a declared secondary stratum, never pooled into a headline. Read
-[Amendment 1](phase2_ligand_only_baselines/prereg.md#amendment-1--scope-2026-12-16) and the
-reasoning in [`scope_decision.md`](phase2_ligand_only_baselines/scope_decision.md) before
-starting any new phase. Phases 1, 1b and 2 were run on the 14-target set and stand as run.
+**Scope, as of 2026-12-16.** Two amendments, both to
+[`phase2_ligand_only_baselines/prereg.md`](phase2_ligand_only_baselines/prereg.md). Read both
+before starting any new phase. Phases 1, 1b and 2 were run on the 14-target set and stand as run.
+
+- [Amendment 1](phase2_ligand_only_baselines/prereg.md#amendment-1--scope-2026-12-16) — the
+  **within-fold** statistics are RNA-primary, the 8 DNA quadruplexes a declared secondary
+  stratum, never pooled into a headline. Reasoning in
+  [`scope_decision.md`](phase2_ligand_only_baselines/scope_decision.md).
+- [Amendment 2](phase2_ligand_only_baselines/prereg.md#amendment-2--the-gene-set-is-first-class-2026-12-16)
+  — **the gene is the unit, not the ROBIN construct. KRAS and MYC appear by name in the primary
+  table or figure of every phase from Phase A onward.** KRAS is carried in both backbones —
+  ROBIN's promoter DNA quadruplex plus the three external 5′ UTR RNA quadruplexes — and MYC by
+  its promoter DNA quadruplex, because **no MYC RNA quadruplex is known**; the MYC 5′ UTR's
+  structured element is the IRES, which is not a quadruplex and is not substituted for one.
+  Amendment 2 narrows Amendment 1 to the within-fold axis rather than revoking it, and declares
+  the fold-axis backbone confound: all 21 non-G4 ROBIN targets are RNA, so a DNA quadruplex's
+  fold task can be solved by preferring DNA. External targets carry **no ROBIN labels and never
+  enter an AUROC, AUPRC or enrichment table** — see
+  [`phase5b_external_validation/prereg.md`](phase5b_external_validation/prereg.md).
 
 Two data facts to know before touching the screen: **MYCN was screened on only 5,756
 compounds** against 21k–24.5k for the others, so it alone caps the complete-case set and the
@@ -51,14 +68,14 @@ One directory per phase. A phase marked **gate** decides whether later phases ru
 | **1** | [`phase1_discrimination_gate`](phase1_discrimination_gate) | **gate** — is there discrimination to model, and enough compounds to model it | **complete** |
 | **1b** | [`phase1b_cross_fold_offtargets`](phase1b_cross_fold_offtargets) | promiscuity and cross-fold off-target axes | **complete** |
 | **2** | [`phase2_ligand_only_baselines`](phase2_ligand_only_baselines) | how far ligand structure alone gets you | **complete** |
-| A | [`phaseA_published_method_comparison`](phaseA_published_method_comparison) | published methods on the same splits | not started |
+| A | [`phaseA_published_method_comparison`](phaseA_published_method_comparison) | published methods on the same splits, and on the external KRAS rG4s | not started |
 | **4x** | [`phase4x_binding_site_verification`](phase4x_binding_site_verification) | **gate** — does the evidence support "the ligand binds the quadruplex", per target | **partly run** |
 | 3 | [`phase3_structures_docking`](phase3_structures_docking) | **gate** — do structures and docking add signal | blocked on 4x |
 | 4 | [`phase4_mechanism`](phase4_mechanism) | which interactions distinguish the targets | blocked on 4x |
 | 4b | [`phase4b_physics_interaction_model`](phase4b_physics_interaction_model) | physics terms vs the learned model | not started |
 | 4c | [`phase4c_atom_attribution`](phase4c_atom_attribution) | which atoms carry the signal | not started |
 | 5 | [`phase5_library_composition`](phase5_library_composition) | what the library contains, and the applicability domain | not started |
-| 5b | [`phase5b_external_validation`](phase5b_external_validation) | does it hold outside ROBIN | not started |
+| 5b | [`phase5b_external_validation`](phase5b_external_validation) | does it hold outside ROBIN — **external target set is specified here and used from Phase A onward** | prereg written |
 | 6 | [`phase6_linker_series`](phase6_linker_series) | a designed linker series | not started |
 | 7 | [`phase7_prereg_and_benchmark`](phase7_prereg_and_benchmark) | frozen pre-registration, splits, benchmark deposit | not started |
 
