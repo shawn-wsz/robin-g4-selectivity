@@ -19,26 +19,44 @@ Research* 2016, 44:1746, doi:10.1093/nar/gkw006).
 **Eight of fifteen clear the geometric minimum:** AKTIP, BCL2, CKIT, KRAS, MTOR, MYC_Pu22, NRAS,
 VEGF.
 
-**Seven do not, each for a different reason:**
+**Seven do not clear that minimum, each for a different reason.** The last column is the
+script's `intramolecular_4x_G2` field — whether the same sequence has four G-tracts of **two or
+more** guanines with 1–7 nt loops, which is the geometry of a **two-tetrad** quadruplex:
 
-| Target | Backbone | G4Hunter | G≥3 tracts | Why it fails as written |
-|---|---|---|---|---|
-| MYB | DNA | 1.119 | 0 | a GGA repeat — no tract reaches three guanines; whatever it forms is not a canonical G-tetrad quadruplex |
-| RB1 | DNA | 1.889 | 2 (6, 3) | only two tracts; intramolecular folding impossible, a dimer is not |
-| MYCN | DNA | 2.029 | 4 (5,3,5,5) | four tracts, but a 12-nt insert between tracts 2 and 3 — folds only with a long loop |
-| TERRA | RNA | 1.800 | 2 (3, 3) | a 10-mer with two tracts: whatever forms on the array is at least **bimolecular** |
-| EWSR1 | RNA | 2.737 | 3 (4,4,5) | three tracts; needs a dimer or a two-tetrad fold using a GG |
-| Zika_NS5 | RNA | 1.161 | 3 (3,3,3) | three tracts and below the G4Hunter threshold |
-| Zika3PrimeUTR | RNA | 1.200 | 1 (4) | one tract; at the threshold exactly |
+| Target | Backbone | G4Hunter | G≥3 tracts | Why it fails the three-tetrad minimum | Four G≥2 tracts? |
+|---|---|---|---|---|---|
+| MYB | DNA | 1.119 | 0 | a GGA repeat — no tract reaches three guanines | **yes** |
+| RB1 | DNA | 1.889 | 2 (6, 3) | only two tracts; intramolecular folding impossible, a dimer is not | no |
+| MYCN | DNA | 2.029 | 4 (5,3,5,5) | four tracts, but a 12-nt insert between tracts 2 and 3 — folds only with a long loop | no |
+| TERRA | RNA | 1.800 | 2 (3, 3) | a 10-mer with two tracts: whatever forms on the array is at least **bimolecular** | no |
+| EWSR1 | RNA | 2.737 | 3 (4,4,5) | three tracts; needs a dimer or a two-tetrad fold using a GG | no |
+| Zika_NS5 | RNA | 1.161 | 3 (3,3,3) | three tracts and below the G4Hunter threshold | **yes** |
+| Zika3PrimeUTR | RNA | 1.200 | 1 (4) | one tract; at the threshold exactly | **yes** |
 
 **Four of the six RNA primary targets are in that list.** Of the primary set only NRAS and AKTIP
-clear the geometric minimum. The project's primary structural claims therefore rest, as the data
-stands, on two RNA constructs.
+clear the three-tetrad minimum. The project's primary structural claims therefore rest, as the
+data stands, on two RNA constructs — **under the three-tetrad criterion**.
 
-This is a statement about what these sequences *can* form, not about what they *do* form. A
-construct that fails can still fold a two-tetrad quadruplex, a dimer or a higher-order species,
-and a construct that passes can still be unfolded in the screen's buffer. A2 is where the
-per-construct evidence goes.
+### What the criterion does and does not exclude — read this before quoting the "seven"
+
+A1 is a **canonical three-tetrad filter**, not a folding test, and the two must not be run
+together in a sentence.
+
+- **Three of the seven — MYB, Zika_NS5 and Zika3PrimeUTR — do have four G≥2 tracts with
+  admissible loops**, so each could fold a two-tetrad intramolecular quadruplex. Two-tetrad
+  quadruplexes are a real and reported class, so for those three the honest statement is *"cannot
+  fold a canonical three-tetrad intramolecular quadruplex as written"*, never *"cannot fold the
+  structure it is named for"*. Only **RB1, MYCN, TERRA and EWSR1** fail the geometry at both
+  thresholds, and even they can dimerise.
+- Relaxing the criterion to G≥2 is not free: four of the 21 non-quadruplex targets — BCL_XL,
+  BCL_XL_SS, Glutamine_RS and HBV — also have four G≥2 tracts (§4). The three-tetrad criterion
+  is what keeps the fold task's negative class clean, which is the reason it is the one reported.
+  G4Hunter separates the classes at either threshold: the highest non-quadruplex score is 0.444
+  against a 1.2 working threshold.
+- A construct that passes can still be unfolded in the screen's buffer, and a construct that
+  fails can still fold a two-tetrad species, a dimer or a higher-order one. **A1 therefore
+  decides nothing on its own.** The per-construct experimental evidence in A2 is what assigns a
+  grade and what gates Phases 3, 4, 4b and 4c, and an A1 failure is not an E0 grade.
 
 ## 2. Structure provenance found so far — all `[INHERITED]`, to be completed in A2
 
@@ -91,10 +109,12 @@ Two senses, both checked.
   near-duplicate hairpin pairs. A compound that hits two targets is not hitting the same
   sequence twice.
 - **Between the quadruplex and non-quadruplex classes.** No non-quadruplex target exceeds
-  G4Hunter **0.444** (highest: HIV_SL3), none has four G≥3 tracts, and the four with four G≥2
-  tracts (BCL_XL, BCL_XL_SS, Glutamine_RS, HBV) are all below 0.44. **The fold task's negative
-  class is not quadruplex-contaminated.** This was the live risk in the re-specified Task F of
-  Amendment 1, and it is clear.
+  G4Hunter **0.444** (highest: HIV_SL3), and none has four G≥3 tracts. **The fold task's
+  negative class is not contaminated by a canonical three-tetrad quadruplex.** This was the live
+  risk in the re-specified Task F of Amendment 1, and it is clear at that threshold. At the
+  two-tetrad threshold it is *not* clean — BCL_XL, BCL_XL_SS, Glutamine_RS and HBV each have
+  four G≥2 tracts, all at G4Hunter ≤ 0.44 — so a two-tetrad reading of the label would need
+  those four re-examined before the negative class could be called clean.
 
 What A5 does *not* resolve: hit sets overlap because compounds are promiscuous, which Phase 1
 measured (O/E 32.6 against marginal independence, 0.93 against a both-margins-preserving null).

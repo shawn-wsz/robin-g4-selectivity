@@ -40,6 +40,29 @@ a control. So under `../phase4x_binding_site_verification/prereg.md` §2 the KRA
 modelled and docked, every figure says E1 and says the structure is a model, and no KRAS rG4
 docking number is a headline.
 
+### These constructs would fail Phase 4x's A1 geometric filter — stated, not hidden
+
+`[VERIFIED by inspection of the sequence above]` The wild-type 41-mer has **no G-run longer than
+two**: ten runs of two guanines and four single guanines, and no tract of three. Audit A1's
+criterion is four G-tracts of **≥3** guanines with 1–7 nt loops, so **this construct does not
+clear it** — and that is consistent with the paper's own reading of utr-c as a **two-tetrad**
+fold with eight Hoogsteen imino peaks. Three things follow, and they are written here so that
+nobody has to notice the discrepancy later:
+
+1. **The same bar is applied, and this target is on the wrong side of it.** It would be
+   dishonest to exclude MYB for a GGA repeat and admit a KRAS construct with the same maximum
+   G-run length without saying so. Any figure or table that lists A1 outcomes lists the external
+   KRAS constructs in the **fails-the-three-tetrad-criterion** column.
+2. **A1 does not decide admission; A2 does.** A1 is a canonical three-tetrad filter, not a
+   folding test. What admits these constructs is experimental evidence of folding — CD, CD
+   melting, imino-proton counting, cation dependence, in-cell BG4 — which is exactly what the
+   seven ROBIN constructs lack and what A2 exists to find. The external set is admitted on
+   evidence, not on geometry, and that is the whole argument for it.
+3. **The two-tetrad reading cuts both ways.** If a two-tetrad fold counts as a quadruplex here,
+   it counts for MYB, Zika_NS5 and Zika3PrimeUTR too (`../phase4x_binding_site_verification/results.md`
+   §1), and four of ROBIN's non-quadruplex targets have four G≥2 tracts. Whichever threshold a
+   figure uses, it uses the same one for the external set and for ROBIN's, and says which.
+
 ### MYC — no RNA quadruplex, and no substitute
 
 Searched rather than assumed. The MYC quadruplex literature is the **promoter DNA** quadruplex
