@@ -318,3 +318,87 @@ that is Phases 3, 4 and 4b. The one question this phase raises for the next prer
 here rather than acted on (`prereg.md` scope lock): the DNA–DNA stratum is where ligand-only
 information is absent entirely, so a target-aware model that cannot separate DNA–DNA pairs has
 not beaten this baseline where it matters.
+
+---
+
+## 11. Version-2 metrics and the primary fold task (added 2026-12-19)
+
+Two things changed after the first pass, both from `panels_v2_spec.md`:
+
+1. **The reporting metric.** Every cell is now reported as **AUPRC with its base rate** (or a
+   lift over that base rate) with **AUROC beside it**. AUROC is prevalence-invariant, so ROBIN's
+   imbalance does not bias it, but at a 4% base rate it flatters a weak ranker. Enrichment
+   factors at the top 1%, 5% and 10% are reported as the plain-language companion. `[VERIFIED]`
+2. **The primary fold cell, which did not previously exist.** Amendment 1 re-specified the fold
+   task as the **6 RNA quadruplexes against the 21 non-G4 RNA targets** — backbone-matched — and
+   made that the primary fold axis, but no cell for it had been fitted. The "2.78× enrichment"
+   quoted elsewhere in this document is the **secondary**, backbone-mixed, 14-target task.
+
+### 11.1 The two fold tasks side by side `[VERIFIED]`
+
+| | primary (backbone-matched) | secondary (backbone-mixed) |
+|---|---|---|
+| positives | RNA-G4 binders | binders of any of the 14 G4s |
+| negatives | binders of the 21 non-G4 RNA targets that hit no quadruplex | the rest of the library |
+| n / positives | 438 / 143 | 19,190 / 759 |
+| base rate | 0.326 | 0.040 |
+| ECFP4 AUROC | **0.674** (10 seeds 0.66–0.69) | 0.672 (0.658–0.684) |
+| AUPRC | 0.474 | 0.110 |
+| AUPRC ÷ base rate | **1.45×** | **2.78×** |
+| EF at top 1 / 5 / 10% | 2.14 / 1.70 / 1.59 | 5.91 / 4.08 / 3.13 |
+| top-decile precision | 0.520 | 0.124 |
+| permuted ECFP4 | AUROC 0.494, lift 1.02 | AUROC 0.499, lift 1.00 |
+
+**The primary fold task is not weaker than the secondary one in discriminative power** — the two
+AUROCs are the same to within seed noise. Its **lift is much smaller**, and that is arithmetic,
+not a loss of signal: the primary task's base rate is eight times higher, and a lift measured
+against a higher floor is smaller for the same ranker. The honest statement of what the primary
+model buys is the top-decile precision: **52% binders against a 33% base rate**.
+
+Compounds that bind only DNA quadruplexes are excluded from both classes of the primary task, so
+the backbone confound established in Phase 1 cannot re-enter through the negative pool. The
+negative pool is restricted to the 3,837 compounds with a complete call on all 21 non-G4 RNA
+targets, which is why n is 438 and the seed range is wide.
+
+A declared variant, **F-RNA-vs-silent** — RNA-G4 binders against every compound hitting no
+quadruplex, n = 19,035, base rate 0.032 — gives AUROC 0.703 and lift 3.49×. It is reported
+beside the primary task, not in place of it: its negative pool is not backbone-matched.
+
+### 11.2 Within-fold tasks on the new metric `[VERIFIED]`
+
+| task | units | median base rate | median lift | median AUROC | permuted median lift |
+|---|---|---|---|---|---|
+| per target | 14 | 0.117 | 1.164 | 0.533 | 1.031 |
+| per target, monogamous only | 11 | 0.040 | 1.134 | 0.493 | n.d. |
+| per pair | 91 | 0.393 | 1.083 | 0.522 | 1.012 |
+
+Per-pair strata (post hoc; `prereg.md` contains no backbone stratification): DNA–DNA median lift
+0.976 (AUROC 0.461), RNA–RNA 1.088 (0.567), DNA–RNA 1.169 (0.547).
+
+**62 of 91 pairs sit above lift 1.0, and that is not evidence**: the permuted-label series has a
+median lift of 1.012, so the comparison is against the null band, not against 1.0. The count that
+matters is still 15 of 91 pairs clearing the permuted null. The pre-registered decision threshold
+is unchanged and still not met.
+
+### 11.3 Scripts and files added
+
+```
+OMP_NUM_THREADS=1 python3 -I scripts/phase2_baselines.py     ../.cache v2out 4
+OMP_NUM_THREADS=1 python3 -I scripts/phase2_fold_primary.py  ../data/ROBIN ../.cache v2out 4
+python3 -I scripts/phase2_panels_v2.py                       v2out panels
+```
+
+`phase2_baselines.py` now computes AUPRC lift and EF at 1/5/10% for every cell, saves out-of-fold
+scores for the fold tasks, and **checkpoints after each cell** so a container restart resumes
+instead of losing the run. `phase2_fold_primary.py` is the backbone-matched primary fit.
+`phase2_panels_v2.py` draws panels 4–7 version 2.
+
+Tables: [`tables/phase2_cells_v2_metrics.csv`](tables/phase2_cells_v2_metrics.csv) (456 cells,
+every metric), [`tables/phase2_fold_primary_cells.csv`](tables/phase2_fold_primary_cells.csv),
+[`tables/phase2_summary_v2.json`](tables/phase2_summary_v2.json). The per-compound out-of-fold
+score files (`phase2_fold_task_scores.csv.gz`, 11 MB, and
+`phase2_fold_primary_scores.csv.gz`, 3.5 MB) are not committed; they are in
+`/mnt/project-files/phase2/tables/` and are regenerated by the two commands above.
+
+A report-ready bullet summary of this phase is in [`annex_b.md`](annex_b.md); Phase 1's is in
+[`../phase1_discrimination_gate/annex_a.md`](../phase1_discrimination_gate/annex_a.md).

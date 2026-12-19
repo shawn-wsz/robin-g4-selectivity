@@ -1,0 +1,40 @@
+{
+  "rna_g4": [
+    "AKTIP",
+    "EWSR1",
+    "NRAS",
+    "TERRA",
+    "Zika3PrimeUTR",
+    "Zika_NS5"
+  ],
+  "rna_non_g4": [
+    "BCL_XL",
+    "BCL_XL_SS",
+    "ENE_A9",
+    "FGFR",
+    "Glutamine_RS",
+    "HBV",
+    "HIV_SL3",
+    "KLF6_mut",
+    "KLF6_wt",
+    "MALAT1",
+    "PreQ1",
+    "Pre_miR_17",
+    "Pre_miR_21",
+    "Pre_miR_31",
+    "Pro_mut",
+    "Pro_wt",
+    "RRE2B",
+    "RRE2B_MeA",
+    "SAM_ll",
+    "TPP",
+    "ZTP"
+  ],
+  "n_rna_non_g4_columns": 21,
+  "missing_columns": [],
+  "n_complete_on_negative_pool": 3837,
+  "n_primary": 438,
+  "n_primary_positives": 143,
+  "n_variant": 19035,
+  "seconds": 532.9
+}
