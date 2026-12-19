@@ -164,8 +164,8 @@ for ax, (task, title) in zip(axes, tasks):
     ax.spines[["top", "right"]].set_visible(False)
 axes[0].set_ylabel("AUROC (pooled out-of-fold, mean of 10 seeds)")
 axes[0].set_ylim(0.25, 0.80)
-fig.suptitle("Ligand-only rankers: the fold question is partly answerable, the within-fold "
-             "question is not.  Blue = real labels (bar/line = median across units); "
+fig.suptitle("Pooled out-of-fold AUROC by task and ligand-only representation.  "
+             "Blue = real labels (bar/line = median across units); "
              "red dashed = permuted-label null.", fontsize=9.5, x=0.012, ha="left")
 fig.tight_layout(rect=(0, 0, 1, 0.94))
 fig.savefig(os.path.join(PAN, "panel4_task_vs_representation.png"), dpi=200)
@@ -206,8 +206,8 @@ for i, (s, d) in enumerate(zip(order, data), 1):
                s=16, color=colmap[s], alpha=0.6, edgecolors="none")
 ax.axhline(0.5, color=GREY, lw=0.8)
 ax.set_ylabel("AUROC, ECFP4")
-ax.set_title("Post-hoc stratification: the ligand-only signal that exists\n"
-             "is between backbones, not between folds", fontsize=10, loc="left")
+ax.set_title("Per-pair within-fold AUROC by backbone stratum\n"
+             "(post-hoc; not a pre-registered comparison)", fontsize=10, loc="left")
 ax.spines[["top", "right"]].set_visible(False)
 fig.tight_layout()
 fig.savefig(os.path.join(PAN, "panel5_pair_auroc.png"), dpi=200)
@@ -232,9 +232,14 @@ no_mono = [u for u in units if u not in mu]
 x = np.arange(len(order))
 XI = {t: i for i, t in enumerate(order)}
 
+# Two different quantities share this panel, and they disagree: the dots are the per-target
+# task, the block annotations are the per-pair task of panel 5. Both medians are printed under
+# each block header so the pairwise number is not read as a summary of the dots above it.
 _e = pair[(pair.labels == "real") & (pair.representation == "ecfp")]
 med_dd = _e[_e.stratum == "DNA-DNA"].auroc.median()
 med_rr = _e[_e.stratum == "RNA-RNA"].auroc.median()
+tgt_dd = t_all.loc[[u for u in DNA if u in t_all.index], "auroc"].median()
+tgt_rr = t_all.loc[[u for u in RNA if u in t_all.index], "auroc"].median()
 
 fig, ax = plt.subplots(figsize=(11.0, 6.0))
 ax.errorbar([XI[u] - 0.15 for u in units], t_all.loc[units, "auroc"],
@@ -263,11 +268,12 @@ ax.text(xe, 0.455, "not\npowered", ha="center", va="top", fontsize=9, color=META
 
 nd = len(DNA) + 1
 ax.axvline(nd - 0.5, color="k", lw=1.2, zorder=2)
-for cx, head, med in [((nd - 1) / 2, "DNA quadruplexes - gene promoters", med_dd),
-                      (nd + (len(RNA) - 1) / 2, "RNA quadruplexes - 5'UTR, telomeric, viral", med_rr)]:
+for cx, head, tmed, pmed in [
+        ((nd - 1) / 2, "DNA quadruplexes - gene promoters", tgt_dd, med_dd),
+        (nd + (len(RNA) - 1) / 2, "RNA quadruplexes - 5'UTR, telomeric, viral", tgt_rr, med_rr)]:
     ax.text(cx, 0.845, head, ha="center", va="top", fontsize=11, color="k")
-    ax.text(cx, 0.790, "median pairwise AUROC %.3f" % med, ha="center", va="top",
-            fontsize=10, color=META)
+    ax.text(cx, 0.790, "per-target median %.3f  -  per-pair median %.3f" % (tmed, pmed),
+            ha="center", va="top", fontsize=9, color=META)
 
 ax.set_xticks(x); ax.set_xticklabels(order, rotation=45, ha="right", fontsize=10)
 for lab in ax.get_xticklabels():
@@ -275,7 +281,11 @@ for lab in ax.get_xticklabels():
         lab.set_color(META); lab.set_style("italic")
 ax.set_ylabel("AUROC, ECFP4 (mean of 10 seeds)", fontsize=13)
 ax.set_ylim(YLO, YHI); ax.set_xlim(-0.7, len(order) - 0.3)
-ax.set_title("Within-fold discrimination is carried by the RNA quadruplexes, not the DNA ones",
+# Descriptive, not a conclusion: every dot here is a per-target AUROC, and on that quantity
+# the DNA and RNA blocks overlap almost completely - the highest point in the figure is CKIT,
+# a DNA quadruplex. The 0.461-vs-0.567 contrast that an earlier title asserted is a per-pair
+# result and belongs to panel 5.
+ax.set_title("Per-target within-fold ranking: all G4 binders against the monogamous subset",
              fontsize=13, loc="left")
 ax.tick_params(labelsize=10)
 ax.spines[["top", "right"]].set_visible(False)
@@ -285,7 +295,8 @@ fig.legend(handles=h, labels=l, loc="lower left", bbox_to_anchor=(0.055, 0.150),
 fig.text(0.008, 0.010,
          "All 15 ROBIN G-quadruplex targets. MYCN screened on 5,756 compounds against "
          "21k-24.5k for the rest, so it is excluded from the 14-target primary set.\n"
-         "n.d. = too few monogamous binders to fit a per-target ranker.\n"
+         "n.d. = too few monogamous binders to fit a per-target ranker. Per-pair medians "
+         "are from the pairwise task of panel 5, not from the points above them.\n"
          "ROBIN screened one construct per gene: KRAS and MYC_Pu22 are DNA promoter "
          "quadruplexes, and the dataset contains no RNA form of either.",
          fontsize=9, color=META, va="bottom", linespacing=1.4)
