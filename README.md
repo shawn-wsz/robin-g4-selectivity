@@ -81,18 +81,30 @@ One directory per phase. A phase marked **gate** decides whether later phases ru
 
 **Headline, decided 2026-12-16.** The mechanism leads, as a declared case study on the targets
 whose structures are solved. Its primary dependent variable is fold selectivity — "binds a
-quadruplex rather than a hairpin, stem or groove", measured at 2.78× its base rate — and not
-within-fold preference, which Phase 2 put at 1.08× and which is reported as the bounded negative
-on the solved targets. The chemistry of promiscuity stays a report paragraph.
+quadruplex rather than a hairpin, stem or groove" — and not within-fold preference, which Phase 2
+put at 1.08× and which is reported as the bounded negative on the solved targets. The chemistry
+of promiscuity stays a report paragraph.
+
+**The published 2.78× is the backbone-mixed number, and the primary one has not been run.** The
+AUPRC lift of 2.78 over a 0.0396 base rate comes from Task F as Phase 2 ran it: all 14 powered
+quadruplexes as positives against ROBIN's 21 non-quadruplex targets, every one of which is RNA.
+Amendment 1 made the **backbone-matched** fold task (6 RNA quadruplexes against the 21 non-G4 RNA
+targets) primary and demoted that one to secondary, and no cell for the backbone-matched task
+exists in `phase2_ligand_only_baselines/tables/phase2_cells.csv` — its only fold unit is
+`any_G4`. Until that task is fitted, **quote 2.78× with "14 targets, backbone-mixed" attached**,
+and do not present it as the primary fold-selectivity result.
 
 **Phase 4x, added 2026-12-16, runs before Phase 3.** Docking cannot show that a ROBIN hit bound
 the quadruplex rather than a flank of the same oligonucleotide: feed a docking program a
 quadruplex and it returns a quadruplex pose for nearly anything. Phase 4x grades, per target,
 the independent evidence that the construct folds and that the class of ligand engages the
-tetrad — and the first audit finds that **7 of the 15 declared quadruplex constructs cannot fold
-a canonical intramolecular quadruplex as written**, four of them in the RNA primary set. Read
+tetrad — and the first audit finds that **7 of the 15 declared quadruplex constructs fall short
+of a canonical three-tetrad intramolecular quadruplex as written**, four of them in the RNA
+primary set. Three of those seven still satisfy the two-tetrad geometry, so the stronger sentence
+"cannot fold the structure it is named for" holds only for RB1, MYCN, TERRA and EWSR1. A1 is a
+filter, not a folding test, and an A1 failure is not an E0 grade. Read
 [`phase4x_binding_site_verification/results.md`](phase4x_binding_site_verification/results.md)
-before planning any docking.
+before planning any docking or quoting the seven.
 
 ## Working on a phase
 

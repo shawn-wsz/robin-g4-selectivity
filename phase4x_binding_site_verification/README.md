@@ -21,5 +21,8 @@ python3 -I phase4x_binding_site_verification/scripts/phase4x_construct_audit.py 
 ```
 
 Results so far: [`results.md`](results.md). Seven of the fifteen declared quadruplex constructs
-cannot fold a canonical intramolecular quadruplex as written, and four of those seven are in the
-RNA primary set.
+fall short of a **canonical three-tetrad** intramolecular quadruplex as written, and four of
+those seven are in the RNA primary set. Three of the seven — MYB, Zika_NS5, Zika3PrimeUTR — do
+satisfy the **two-tetrad** geometry, so "cannot fold the structure it is named for" is wrong for
+those three; only RB1, MYCN, TERRA and EWSR1 fail at both thresholds. A1 is a filter, not a
+folding test: the grade comes from A2.

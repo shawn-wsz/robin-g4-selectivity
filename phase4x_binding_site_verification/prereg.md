@@ -22,9 +22,16 @@ quadruplex and not some other part of the target?*
    poses. A compound that in the assay bound a single-stranded flank, a duplex stem, or the
    fluorophore returns a confident tetrad-stacking pose. Redocking a co-crystallised ligand to
    under 2.0 Å RMSD tests the geometry engine, not the provenance of a ROBIN label.
-3. **For seven of the fifteen constructs the quadruplex may not exist in the tube.** Audit A1
+3. **For several of the fifteen constructs the quadruplex may not exist in the tube.** Audit A1
    below. Where a construct cannot fold an intramolecular quadruplex, "binds the quadruplex" is
-   not a statement about that well.
+   not a statement about that well. A1 applies a **canonical three-tetrad** criterion (four
+   G-tracts of ≥3 guanines, loops 1–7 nt); it finds seven constructs short of it, of which three
+   still satisfy the **two-tetrad** geometry (four G≥2 tracts). A1 is a filter, not a folding
+   test, and only A2's experimental evidence assigns a grade — **an A1 failure is not an E0
+   grade.** Two-tetrad quadruplexes are a real class, and the external KRAS constructs of
+   `../phase5b_external_validation/prereg.md` are reported as two-tetrad folds, so the
+   three-tetrad criterion is a property of ROBIN's declared set and not a bar any target must
+   clear to enter the project.
 
 **What Phase 4x does instead.** It grades, per target, the independent evidence that (a) the
 construct folds into a quadruplex under the screen's conditions and (b) ligands of this class

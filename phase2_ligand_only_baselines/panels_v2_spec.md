@@ -12,7 +12,25 @@ registered one.
 
 ---
 
-## 1. What has to be re-run: almost nothing
+## 1. What has to be re-run
+
+**One model fit is genuinely missing, and it is the primary one.** Amendment 1 re-specified the
+fold task over the **6 RNA quadruplexes against the 21 non-G4 RNA targets** — backbone-matched —
+and made that the primary fold axis; Amendment 2 confirmed it as the headline axis. No such cell
+is in `tables/phase2_cells.csv`: its only fold unit is `any_G4`, the 14-target backbone-mixed
+task. So the primary fold number **does not exist yet**, and `2.78×` is the secondary task's
+number. Until the backbone-matched task is fitted on the same splits and seeds:
+
+- Panel 4 carries `2.78×` labelled **"14 targets, backbone-mixed (secondary)"**, with a stated
+  gap where the primary number will go. It is not captioned as the primary fold result.
+- The same label travels with the number in the session context, the frame plan and any talk.
+- Fitting it is one run of `scripts/phase2_baselines.py` with the unit restricted to the 6 RNA
+  quadruplexes and the negative pool to the 21 non-G4 RNA targets — cheap, and it should be done
+  before the panels are final rather than after.
+
+Everything below is about what the **existing** cells already support.
+
+### Apart from that: almost nothing
 
 `tables/phase2_cells.csv` already carries, for **every** cell of every task
 (F, F_random, W-pair ×91, W-target ×14, W-target-mono ×14) × representation (ecfp, desc, geom3d)
@@ -81,7 +99,8 @@ Values already in the tables for ECFP4, real labels, scaffold split:
 
 | Task | base rate | AUROC | AUPRC | AUPRC ÷ base | EF10 |
 |---|---|---|---|---|---|
-| F (binds any G4) | 0.0396 | 0.672 | **0.110** | **2.78** | 3.13 |
+| F (binds any G4 — 14 targets, **backbone-mixed, secondary**) | 0.0396 | 0.672 | **0.110** | **2.78** | 3.13 |
+| F (6 RNA G4s vs 21 non-G4 RNA — **primary**) | — | — | — | — | — |
 | F, permuted | 0.0396 | 0.501 | 0.040 | 1.01 | 1.00 |
 | F, random split | 0.0396 | 0.692 | 0.130 | 3.28 | 3.37 |
 | W-pair, median of 91 | 0.393 | 0.522 | 0.427 | **1.08** | — |
@@ -89,7 +108,9 @@ Values already in the tables for ECFP4, real labels, scaffold split:
 | W-target, median of 14 | 0.117 | 0.533 | 0.149 | **1.16** | — |
 | W-target, permuted median | 0.117 | 0.490 | 0.127 | 1.03 | — |
 
-All `[VERIFIED]`, read from `tables/phase2_cells.csv`.
+All `[VERIFIED]`, read from `tables/phase2_cells.csv`. The empty row is the backbone-matched
+primary fold task of Amendment 1, which has no cell in that file and has not been fitted. Draw it
+as an explicit gap, labelled "not yet run", rather than leaving it out.
 
 ### Panel 5 — per-pair (`panel5_pair_auroc_v2.png`, rename to `panel5_pair_discrimination_v2.png`)
 91 pairs sorted by AUPRC lift, bar or dot per pair, coloured by stratum. Reference line at 1.0.
@@ -118,17 +139,20 @@ silently, which is how a reader gets a number that is not what the axis says it 
 ### Panel 7 — new, Task F precision–recall (`panel7_fold_task_pr_v2.png`)
 Needs the scores from §1. Out-of-fold PR curve for Task F, ECFP4, real and permuted, with the
 base rate as a horizontal line at 0.0396 and the top-decile point marked. Annotate in plain
-words: *the top 10 % of the ranked library is about 11 % binders, against 4 % at random.* This
-is the single most honest picture of what the fold model does and it belongs on the board
-wherever the fold claim appears.
+words: *the top 10 % of the ranked library is about 12 % binders, against 4 % at random.* That
+figure is `ef10` × base rate = 3.129 × 0.0396 = **0.124**, the precision at the top decile — it
+is **not** the AUPRC, which is 0.110 and is the area under the whole curve. The two are close
+here and must not be swapped. This is the single most honest picture of what the fold model does
+and it belongs on the board wherever the fold claim appears.
 
 ## 5. What changes in the conclusions, honestly
 
 **It changes the fold story's presentation and not the within-fold conclusion.**
 
-- Task F's 0.672 AUROC becomes **AUPRC 0.110 at a base rate of 0.0396 — 2.78× the base rate**.
-  The model is a weak enrichment tool, not a classifier, and the AUPRC says so where the AUROC
-  does not. Every statement of the fold result should lead with the lift and the base rate.
+- Task F's 0.672 AUROC becomes **AUPRC 0.110 at a base rate of 0.0396 — 2.78× the base rate**,
+  **for the 14-target backbone-mixed task** (§1). The model is a weak enrichment tool, not a
+  classifier, and the AUPRC says so where the AUROC does not. Every statement of the fold result
+  should lead with the lift, the base rate **and which fold task it is**.
 - The within-fold tasks are **not** heavily imbalanced: W-pair median base rate 0.393, W-target
   0.117. AUROC was not misleading there. Across the 91 pairs, Spearman between AUROC and AUPRC
   lift is **+0.891** (p = 2.5 × 10⁻³²); across the 14 targets, **+0.758** (p = 0.0017). Switching

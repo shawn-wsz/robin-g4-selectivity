@@ -263,7 +263,11 @@ likely explanation of a good number, and it must be stated wherever such a numbe
 Three things follow, pre-registered here:
 
 - The **backbone-matched RNA fold task of Amendment 1 stays the primary** fold axis. The
-  headline fold-selectivity number is that one.
+  headline fold-selectivity number is that one — **and it has not been computed.**
+  `tables/phase2_cells.csv` holds one fold unit only, `any_G4`, the 14-target backbone-mixed
+  task. So **2.78× is the secondary task's lift**, and until the backbone-matched task is fitted
+  on the same splits and seeds it is quoted with "14 targets, backbone-mixed" attached and is
+  not captioned as the primary fold result. See `panels_v2_spec.md` §1.
 - The **DNA fold task is reported beside it**, labelled as confounded, with no claim that a
   DNA-quadruplex AUPRC lift is quadruplex recognition.
 - The confound is **testable, and is tested**: the 2′-OH contact term in
@@ -282,9 +286,10 @@ Amendment 1 is narrowed to the axis its evidence was about, and stands there unc
   per-target preference numbers keep the RNA-primary / DNA-secondary split, and no pooled median
   over backbone-mixed pairs is reported.
 - **The headline, decided 2026-12-16, is the mechanism on the fold axis** — fold selectivity,
-  AUPRC lift 2.78 over a 0.0396 base rate, not the 1.08 within-fold lift. The primary axis of the
-  headline and the axis Amendment 1 restricted are therefore different axes. That is the whole
-  reason this amendment narrows Amendment 1 rather than overturning it.
+  measured so far at AUPRC lift 2.78 over a 0.0396 base rate on the backbone-mixed task, against
+  the 1.08 within-fold lift. The primary axis of the headline and the axis Amendment 1 restricted
+  are therefore different axes. That is the whole reason this amendment narrows Amendment 1
+  rather than overturning it.
 - **DNA–DNA mutual indistinguishability stays a reported result, not a reason for exclusion.**
   It is the project's own evidence that clinical G4 ligands are master keys, and it is the
   sharpest thing the work has to say about KRAS and MYC.

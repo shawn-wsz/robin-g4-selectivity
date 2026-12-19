@@ -14,7 +14,9 @@ What it contains, in short:
 
 - **KRAS** — three characterised 5′ UTR RNA quadruplexes, with CD, melting, imino-proton,
   cation and in-cell evidence, and a published **G4-disrupted mutant control**. No 3D
-  structure exists, so they are **grade E1** and that is not waived.
+  structure exists, so they are **grade E1** and that is not waived. They are **two-tetrad**
+  folds and do not clear Phase 4x's three-tetrad A1 filter either — stated in `prereg.md`, and
+  the reason the external set is admitted on experimental evidence rather than on geometry.
 - **MYC** — no RNA quadruplex is known. MYC enters as its promoter DNA quadruplex, ROBIN's
   `MYC_Pu22`. The MYC 5′ UTR's IRES is not a quadruplex and is not substituted for one.
 - **What validation on an unlabelled target can be**: never an AUROC or an AUPRC. Three tests
