@@ -63,8 +63,9 @@ session from `tables/phase2_pair_auroc.csv`; the medians already appear in `resu
 | DNA–RNA | 48 | 0.547 | 0.504–0.598 | 48% |
 | **RNA–RNA** | 15 | **0.567** | 0.522–0.598 | **67%** |
 
-- RNA–RNA vs DNA–DNA: Mann–Whitney **p = 5.3 × 10⁻⁴**
-- RNA–RNA vs DNA–RNA: Mann–Whitney **p = 0.75** — *not distinguishable*
+- RNA–RNA vs DNA–DNA: Mann–Whitney **p = 5.3 × 10⁻⁴**, two-sided
+- RNA–RNA vs DNA–RNA: Mann–Whitney p = 0.75, two-sided. Reported, but nothing below rests on
+  it: with 15 pairs against 48 a non-significant result cannot show the two strata are alike.
 - RNA–RNA real minus its own permuted null: **+0.072**
 
 **This corrects the reading in `results.md` §5.** That section says the within-fold signal "is
@@ -73,7 +74,7 @@ But that comparison alone cannot tell "the model is detecting the backbone" apar
 quadruplexes are simply indistinguishable from each other". The RNA–RNA stratum separates the
 two, and it comes down on the second: RNA–RNA pairs are **same-backbone**, so a
 backbone-detection shortcut is unavailable to the model there, and they still score *highest* of
-the three strata — statistically level with the cross-backbone pairs (p = 0.75).
+the three strata. That alone settles it, with no comparison between strata needed.
 
 The honest statement is therefore:
 

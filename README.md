@@ -29,8 +29,10 @@ Phases 1, 1b and 2 are done. Four findings shape everything downstream, all `[VE
    for "does this compound bind any quadruplex", 0.522 median across the 91 pairs for "which
    one" — a gap of 0.150, and the floor Phase 4b has to beat. What within-fold signal the ligand
    carries sits **among the RNA quadruplexes**: RNA–RNA pairs run at 0.567, DNA–DNA at 0.461, at
-   or below chance. RNA–RNA pairs share a backbone, so this is not backbone detection
-   (RNA–RNA vs DNA–RNA p = 0.75; vs DNA–DNA p = 5.3 × 10⁻⁴).
+   or below chance (p = 5.3 × 10⁻⁴, two-sided). RNA–RNA pairs share a backbone, so this is not
+   backbone detection. These are **per-pair** numbers; per target the two backbones are much
+   closer (medians 0.529 and 0.548) and no figure should use the per-target panel to carry the
+   per-pair claim.
 
 **Scope, as of 2026-12-16.** Two amendments, both to
 [`phase2_ligand_only_baselines/prereg.md`](phase2_ligand_only_baselines/prereg.md). Read both
