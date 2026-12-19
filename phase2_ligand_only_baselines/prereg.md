@@ -158,8 +158,17 @@ original scope declaration stands as the one Phase 2 was run under.
 
 The pre-registered Phase 2 treated all 14 powered quadruplexes as one primary set. Its own
 results show the within-fold effect is confined to the RNA subset: **RNA–RNA median pairwise
-AUROC 0.567 against DNA–DNA 0.461, Mann–Whitney p = 5.3 × 10⁻⁴**, and RNA–RNA against DNA–RNA
-**p = 0.75** — not distinguishable, so the effect is not the model reading the sugar backbone.
+AUROC 0.567 against DNA–DNA 0.461, Mann–Whitney p = 5.3 × 10⁻⁴, two-sided**. RNA–RNA pairs
+share a backbone, so no backbone shortcut is available to the model, and the effect is therefore
+not the model reading the sugar backbone.
+
+> **Corrected 2026-12-19.** As first written this sentence read "RNA–RNA against DNA–RNA
+> **p = 0.75** — not distinguishable, so the effect is not the model reading the sugar
+> backbone". A non-significant test between 15 pairs and 48 cannot show two strata are alike,
+> so it could not carry that "so". The conclusion is unchanged and rests on the same-backbone
+> argument above, which needs no test between strata. The p = 0.75 is retained in
+> `results.md` §3.5 as a reported number that nothing depends on. Both new p-values are
+> two-sided; the 1.1 × 10⁻⁶ in `results.md` §3.5 is one-sided.
 
 From **Phase 3 onward**:
 

@@ -121,12 +121,16 @@ reported as a post-hoc stratification:
 
 DNA–DNA pairs against all others, Mann–Whitney U = 330, one-sided **p = 1.1 × 10⁻⁶**.
 
-Added 2026-12-16, same data, same post-hoc status: **RNA–RNA against DNA–RNA gives p = 0.75** —
-the two are not distinguishable — while **RNA–RNA against DNA–DNA gives p = 5.3 × 10⁻⁴**, and
+Added 2026-12-16, same data, same post-hoc status. **RNA–RNA against DNA–DNA gives
+p = 5.3 × 10⁻⁴** (Mann–Whitney, **two-sided** — note the 1.1 × 10⁻⁶ above is one-sided), and
 RNA–RNA sits 0.072 above its own permuted null. Since RNA–RNA pairs share a backbone, a model
-cannot be reading the backbone to separate them. The three strata therefore do not rank
-"same-backbone hard, cross-backbone easy"; they rank **DNA–DNA alone at the bottom**. §5 is
-corrected accordingly.
+cannot be reading the backbone to separate them, so the three strata do not rank "same-backbone
+hard, cross-backbone easy"; they rank **DNA–DNA alone at the bottom**. §5 is corrected
+accordingly.
+
+RNA–RNA against DNA–RNA gives p = 0.75, two-sided. That is reported for completeness and
+nothing rests on it: with 15 pairs against 48, a non-significant result cannot establish that
+the two strata are alike, and the argument above does not need it.
 The eight highest-AUROC pairs are VEGF|NRAS 0.709, BCL2|EWSR1 0.708, KRAS|NRAS 0.675,
 KRAS|EWSR1 0.675, VEGF|EWSR1 0.665, MYC_Pu22|NRAS 0.645, BCL2|NRAS 0.642 — all cross-backbone —
 and Zika3PrimeUTR|Zika_NS5 0.636.
@@ -169,7 +173,9 @@ between a strong number and a near-chance one, and the write-up must say so.
 - **The little within-fold signal the ligand does carry is confined to the RNA quadruplexes.**
   Telling one DNA quadruplex from another runs at **0.461**, at or below chance, with 1 of 28
   pairs clearing the null. Telling one *RNA* quadruplex from another runs at **0.567**, the
-  highest of the three strata, with 10 of 15 pairs above 0.55. This tightens the problem Phase 4b
+  highest of the three strata, with 5 of 15 pairs clearing the null. Both counts are on the same
+  criterion, from the §3.5 table; a third of a stratum against a twenty-eighth is the honest
+  size of the contrast. This tightens the problem Phase 4b
   inherits: the hard case is the DNA–DNA pairs, which is where KRAS, MYC_Pu22, BCL2 and VEGF —
   the targets the project's lay framing is built on — all sit.
 
@@ -177,9 +183,11 @@ between a strong number and a near-chance one, and the write-up must say so.
   > signal", arguing from DNA–RNA (0.547) against DNA–DNA (0.461). That argument does not hold.
   > It cannot separate "the model detects the backbone" from "DNA quadruplexes are mutually
   > indistinguishable", and the RNA–RNA stratum decides between them: those pairs are
-  > *same-backbone*, so no backbone shortcut is available, yet they score highest and are
-  > statistically level with the cross-backbone pairs (Mann–Whitney **p = 0.75**, `[VERIFIED]`
-  > 2026-12-16). Against DNA–DNA, RNA–RNA gives **p = 5.3 × 10⁻⁴**. The signal is not a backbone
+  > *same-backbone*, so no backbone shortcut is available to the model, yet they still score
+  > highest. That is the whole argument, and it does not need a test between strata. Against
+  > DNA–DNA, RNA–RNA gives **p = 5.3 × 10⁻⁴** (two-sided, `[VERIFIED]` 2026-12-16); against
+  > DNA–RNA it gives p = 0.75, which at n = 15 against n = 48 is too weak to show the two are
+  > alike and is not relied on here. The signal is not a backbone
   > artifact; it is real within-fold discrimination that exists among RNA quadruplexes and not
   > among DNA ones. No measured value changes — only the reading of them. See
   > [`scope_decision.md`](scope_decision.md).
