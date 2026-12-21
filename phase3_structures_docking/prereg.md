@@ -255,3 +255,44 @@ occupancy table for ROBIN hits and non-hits on the validated receptors only.
   occupancy differs between the two classes by more than 10 percentage points, and any test
   reported carries the hypothesis-generating label whatever its p-value.
 - The deliverable is the list of regions worth testing with real tools in Phase 4b, not a result.
+
+### C.2.1 Cavity-detection outcome, recorded before any rDock score existed
+
+The blind sphere mapper was run first on every candidate receptor at the documented defaults
+above. **Three of the six quadruplex receptors return no cavity at all**, so rDock cannot be
+given a site on them by cavity detection:
+
+| receptor | target | cavities | total volume |
+|---|---|---|---|
+| 2M18 | TERRA | **0** | — |
+| 3IBK | TERRA | **0** | — |
+| 7X8M | KRAS | **0** | — |
+| 6T2G | KRAS | 1 | 276 Å³ |
+| 2O3M | CKIT | 4 | 585 Å³ |
+| 4WO2 | CKIT | 8 | 1695 Å³ |
+| 1CSL | decoy (non-G4 RNA) | 1 | **1031 Å³** |
+
+Raising `large-sphere-radius` through 5.0, 6.0 and 8.0 Å leaves 2M18 at zero, so this is not a
+threshold that can be nudged: the two-sphere method finds no enclosed volume on a convex
+quadruplex rod. The numbers above are cavity geometry only — **no ligand had been docked and no
+rDock score of any kind existed when this subsection was written.**
+
+Consequences, fixed here before the run:
+
+1. Cells whose receptor has a cavity run **blind**, as pre-registered: `ckit_2o3m`, `ckit_4wo2`,
+   `kras_6t2g`, and the `1csl` decoys.
+2. Cells whose receptor has none run with a **declared site-placement cavity**
+   (`LigandSiteMapper`, 10 Å, every other parameter unchanged), and are labelled that way in
+   every table and figure. The reference molecule is chosen without reference to any score:
+   `kras_7x8m` uses the **deposited berberine**; `terra_3ibk` uses the four guanine centroids of
+   its **terminal tetrad**, from the committed finder, which matched 3IBK's published count.
+3. **`terra_2m18`, the pre-registered primary receptor, is reported as unscorable under rDock.**
+   It has no cavity, and §6 forbids deriving a site from its tetrads because the finder
+   disagreed with its published count. TERRA's rDock cell therefore runs on 3IBK, whose
+   `vinardo` cell already exists, so the two arms are compared on the same receptor.
+4. A blind and a site-placed cell are **not** interchangeable; cross-cell comparisons state which
+   is which.
+
+**E-C6, stated now:** that the only non-quadruplex receptor in the set has the largest detected
+cavity of all is consistent with these surfaces not being pockets, and is reported as a cavity
+observation, not as evidence about binding.
