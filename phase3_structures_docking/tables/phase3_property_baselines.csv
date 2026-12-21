@@ -14,6 +14,11 @@ kras_1csl_vina_s1,KRAS,heavy_atoms,0,236,86,0.3644,0.4174,0.3275,0.8988,0.9147
 kras_1csl_vina_s1,KRAS,mol_weight,1,236,86,0.3644,0.4203,0.3355,0.9207,0.9147
 kras_1csl_vina_s1,KRAS,rotatable_bonds,1,236,86,0.3644,0.5148,0.3844,1.0549,1.6008
 kras_1csl_vina_s1,KRAS,ligand_efficiency,1,236,86,0.3644,0.5294,0.4014,1.1016,1.2578
+kras_6t2g_vinardo_s1,KRAS,docking_score,0,236,86,0.3644,0.5088,0.3953,1.0847,1.2578
+kras_6t2g_vinardo_s1,KRAS,heavy_atoms,0,236,86,0.3644,0.4174,0.3275,0.8988,0.9147
+kras_6t2g_vinardo_s1,KRAS,mol_weight,1,236,86,0.3644,0.4203,0.3355,0.9207,0.9147
+kras_6t2g_vinardo_s1,KRAS,rotatable_bonds,1,236,86,0.3644,0.5148,0.3844,1.0549,1.6008
+kras_6t2g_vinardo_s1,KRAS,ligand_efficiency,1,236,86,0.3644,0.5765,0.4579,1.2566,1.7151
 kras_7x8m_vina_s1,KRAS,docking_score,0,236,86,0.3644,0.4575,0.3883,1.0655,1.0291
 kras_7x8m_vina_s1,KRAS,heavy_atoms,0,236,86,0.3644,0.4174,0.3275,0.8988,0.9147
 kras_7x8m_vina_s1,KRAS,mol_weight,1,236,86,0.3644,0.4203,0.3355,0.9207,0.9147

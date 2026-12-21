@@ -60,7 +60,7 @@ Desalted with `LargestFragmentChooser`, one ETKDGv3 conformer, MMFF94s-minimised
 |---|---|---|---|---|---|---|
 | TERRA | E2 | **2M18** (NMR, exact 10-mer) and **3IBK** (X-ray, close variant) | 248 | 98 | 0.3952 | 98/19,190 = 0.0051 |
 | CKIT | E3 | **2O3M** (NMR, exact construct) | 218 | 68 | 0.3119 | 68/19,190 = 0.0035 |
-| KRAS | E2 | **7X8M** (NMR, same gene, the receptor redocking validated) | 236 | 86 | 0.3644 | 86/19,190 = 0.0045 |
+| KRAS | E2 | **7X8M** (NMR, the receptor redocking validated) and **6T2G** (NMR, K⁺ modelled) | 236 | 86 | 0.3644 | 86/19,190 = 0.0045 |
 | RRE2B (decoy) | — | **1CSL** (X-ray, a **non**-quadruplex ROBIN RNA target) | the same three sets | — | — | — |
 
 **The two base-rate columns are both printed everywhere a ranking metric appears.** By
@@ -168,7 +168,7 @@ not an addition to it.
 AUPRC lift exceeds that target's Phase 2 `W-target` ECFP4 cell **converted to this set's base
 rate** *and* its AUROC exceeds that cell's **seed maximum**, not its mean.
 
-`[VERIFIED]` **Every scored cell fails the gate.** `tables/phase3_gate.csv`,
+`[VERIFIED]` **All six scored cells fail the gate.** `tables/phase3_gate.csv`,
 `tables/phase3_score_validation.csv`.
 
 | Cell | A2 | Receptor | Score fn | n | Base rate | AUROC [95% CI] | vs permuted null | AUPRC | Lift | Top 10% | Phase 2 AUROC seed max | Phase 2 lift converted | Gate |
@@ -178,6 +178,7 @@ rate** *and* its AUROC exceeds that cell's **seed maximum**, not its mean.
 | TERRA | E2 | 3IBK | vinardo | 248 | 0.3952 | **0.3900** [0.318, 0.464] | **below**, p=0.0040 | 0.3376 | **0.854×** | 24.0% | 0.5396 | 1.082× | **FAIL** |
 | CKIT | E3 | 2O3M | vinardo | 218 | 0.3119 | 0.5407 [0.454, 0.623] | inside, p=0.32 | 0.3320 | 1.064× | 31.8% | 0.6286 | 1.365× | **FAIL** |
 | KRAS | E2 | 7X8M | vina | 236 | 0.3644 | 0.4575 [0.378, 0.540] | inside, p=0.28 | 0.3883 | 1.065× | 37.5% | 0.5448 | 1.099× | **FAIL** |
+| KRAS | E2 | 6T2G | vinardo | 236 | 0.3644 | 0.5088 [0.426, 0.589] | inside, p=0.82 | 0.3953 | 1.085× | 45.8% | 0.5448 | 1.099× | **FAIL** |
 
 95% CIs are 2,000-sample bootstraps over ligands; nulls are 2,000 label permutations, reported
 two-sided because an AUROC *below* the null is a real result here and the pre-registered
@@ -190,7 +191,9 @@ and the placement are demonstrably right on this system. The same program's scor
 receptor still cannot rank ROBIN's 86 KRAS hits: AUROC 0.4575, inside the permutation null, lift
 1.065×, against Phase 2's ligand-only 0.5448 with no structure at all. **Getting the pose right
 does not make the score informative.** KRAS carries a scored cell because scope Amendment 2 makes
-the gene the unit of scope; it earned its place in the argument as well.
+the gene the unit of scope; it earned its place in the argument as well. KRAS's second structure,
+6T2G — the one with K⁺ modelled, whose tetrad count the finder got wrong — gives 0.5088, squarely
+inside its null (p = 0.82), and fails the same way.
 
 Read in order:
 
@@ -237,6 +240,7 @@ the docking contributed nothing, and that sentence goes in the abstract of `resu
 | TERRA 3IBK vinardo | 0.3900 | 0.4054 | 0.4181 | 0.412 |
 | CKIT 2O3M vinardo | 0.5407 | **0.5407** | 0.5301 | 0.368 |
 | KRAS 7X8M vina | 0.4575 | 0.4174 | 0.4959 | 0.396 |
+| KRAS 6T2G vinardo | 0.5088 | 0.4174 | 0.5283 | 0.235 |
 
 `[VERIFIED]` **On CKIT, counting the ligand's heavy atoms ranks the hits exactly as well as
 docking them does: AUROC 0.540686 either way.** The two are not the same ranking — they correlate
@@ -258,7 +262,7 @@ docking score:**
 |---|---|---|---|
 | TERRA | 0.3563 / 0.3428 / 0.3900 | rotatable-bond count | **0.5566** |
 | CKIT | 0.5407 | molecular weight | **0.5690** |
-| KRAS | 0.4575 | ligand efficiency | **0.5704** |
+| KRAS | 0.4575 / 0.5088 | ligand efficiency | **0.5704 / 0.5765** |
 
 On TERRA, rotatable-bond count out-ranks the docking score by 0.20 AUROC and is the **only** score
 in the whole phase that puts TERRA hits above chance at all. None of these three properties is
@@ -321,6 +325,12 @@ ligands are, not by what they are docked into.
 
 `[VERIFIED]` 3IBK's own gate cell is in §3: AUROC 0.3900, below the null (p = 0.0040), lift
 0.854×. The second structure neither rescues the target nor contradicts the first.
+
+`[VERIFIED]` KRAS also has two structures, and its pair says the same thing with the confound
+named: 7X8M vs 6T2G gives ρ = 0.490, but **the scoring function differs there as well as the
+structure** (`vina` and `vinardo` respectively), so that number mixes the two effects and is not a
+clean structure-pair figure. What is clean on KRAS is the decoy comparison at fixed scoring
+function: 7X8M vs 1CSL, both `vina`, ρ = 0.655 — *higher* than the cross-structure 0.490.
 
 ---
 
