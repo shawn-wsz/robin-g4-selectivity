@@ -280,6 +280,43 @@ def parse_sd(path):
     return best
 
 
+# Receptors probed for a blind cavity, whether or not a cell docks into them:
+# the table behind Addendum C.2.1.  G4 flag from phase3_receptors.csv's own role.
+PROBE = [("2M18", "TERRA"), ("3IBK", "TERRA"), ("7X8M", "KRAS"),
+         ("6T2G", "KRAS"), ("2O3M", "CKIT"), ("4WO2", "CKIT"),
+         ("1CSL", "non-G4 decoy")]
+
+
+def cavity_probe(phase3_dir, prefix):
+    """Blind cavity detection on every candidate receptor, at the documented
+    defaults, written as a table so no figure hard-codes these numbers."""
+    phase3_dir = os.path.abspath(phase3_dir)
+    prefix = os.path.abspath(prefix)
+    out = []
+    for pid, tgt in PROBE:
+        heavy = os.path.join(phase3_dir, "receptors", pid + "_heavy.pdb")
+        c, r, n = sphere_for(heavy)
+        _, cav = build_cavity(prefix, phase3_dir, pid, "blind", None)
+        cav["target"] = tgt
+        cav["is_quadruplex"] = 0 if tgt.startswith("non-G4") else 1
+        cav["n_heavy_atoms"] = n
+        cav["sphere_radius_A"] = round(r, 2)
+        out.append(cav)
+        print("%-6s %-12s %2s cavities  %9s A^3" %
+              (pid, tgt, cav["n_cavities"], cav["total_volume_A3"]), flush=True)
+    path = os.path.join(phase3_dir, "rdock", "phase3_rdock_cavity_probe.csv")
+    with open(path, "w", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=["receptor", "target", "is_quadruplex",
+                                           "mode", "n_heavy_atoms",
+                                           "sphere_radius_A", "n_cavities",
+                                           "total_volume_A3",
+                                           "largest_cavity_A3"])
+        w.writeheader()
+        for r in out:
+            w.writerow(r)
+    print("wrote", os.path.basename(path))
+
+
 def main(phase3_dir, prefix, job_filter=None):
     phase3_dir = os.path.abspath(phase3_dir)
     prefix = os.path.abspath(prefix)
@@ -354,4 +391,7 @@ def main(phase3_dir, prefix, job_filter=None):
 if __name__ == "__main__":
     if len(sys.argv) < 3:
         raise SystemExit(__doc__)
-    main(sys.argv[1], sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)
+    if len(sys.argv) > 3 and sys.argv[3] == "cavity-probe":
+        cavity_probe(sys.argv[1], sys.argv[2])
+    else:
+        main(sys.argv[1], sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)
