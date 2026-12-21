@@ -51,7 +51,8 @@ JOBS = [
      "CKIT second structure, blind"),
     ("kras_6t2g_rdock_blind_s2", "KRAS", "6T2G", "blind", None,
      "second seed on the one cell that cleared the gate, on the precedent "
-     "section 3 set for the Vina gate cell"),
+     "section 3 set for the Vina gate cell; added after the pass was seen "
+     "and recorded as such in C.2.4"),
     ("ckit_2o3m_rdock_blind_n50_s1", "CKIT", "2O3M", "blind", None,
      "convergence check: the same cell at 50 runs per ligand (C.2.3)"),
     ("ckit_1csl_rdock_blind_s1", "CKIT", "1CSL", "blind", None,

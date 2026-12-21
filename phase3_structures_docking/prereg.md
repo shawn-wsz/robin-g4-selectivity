@@ -327,3 +327,39 @@ Because cutting the search could by itself cost ranking power, one extra cell is
 runs, and the Spearman correlation between the two rankings is reported with the gate. If the
 two disagree, every rDock number is reported as search-limited rather than score-limited, and
 said to be so.
+
+### C.2.4 Two analyses added AFTER the first result was seen — not a pre-registration
+
+**This subsection is not pre-registered and does not claim to be.** It was written after the
+rDock gate had been scored and after `kras_6t2g_rdock_blind_s1` had cleared it, and it is here so
+that this file itself records which parts of Addendum C were fixed before the data and which were
+not. Appended on the user's explicit instruction, 2026-12-21.
+
+Two analyses were added once the pass was in view:
+
+1. **A second seed, on that one cell only** (`kras_6t2g_rdock_blind_s2`). Queued the moment the
+   cell cleared the gate, on the precedent §3 set for the Vina gate cell, and reported whichever
+   way it fell. It is a replication check, **not a second gate**: the gate verdict for this cell
+   is seed 1's, decided by §4's unchanged threshold. It passed as well (results.md §9.3).
+2. **A post-hoc size control on every rDock cell**: §4's same two thresholds re-applied to
+   `rxdock.score` after removing its linear dependence on heavy-atom count. It is carried in
+   `tables/phase3_rdock_gate.csv` under column names that begin `post_hoc_`, and is labelled
+   post hoc wherever it appears in prose.
+
+**Neither re-decides the gate, and neither is allowed to.** A pre-registered threshold is not
+raised once a cell has cleared it. The pre-registered verdict is the `gate` column of that CSV,
+and for `kras_6t2g_rdock_blind_s1` it reads **PASS** — reported as a pass in results.md §0, §8
+and §9.3, in this folder's `README.md`, in `brief_notes.md` and in
+`../phase4_mechanism/README.md`.
+
+**Why that matters enough to write down.** An analysis chosen after seeing a result can be chosen
+to produce a wanted answer. In this phase the convenient answer was a clean sweep of failures,
+and both additions happen to cut against the one cell that broke it. So the risk here runs
+towards *suppressing* a positive result, not manufacturing one. Recording the two additions as
+post hoc, and keeping the pass as the headline verdict in every document, is how that risk is
+handled rather than denied. A reader who discounts the size control entirely still reads the
+same gate decision.
+
+The two decoy cells and the convergence cell completed after the pass appeared as well, but they
+were in `phase3_rdock.py`'s job list before any score existed (C.2, C.2.3) and are
+pre-registered; only the two analyses above are not.

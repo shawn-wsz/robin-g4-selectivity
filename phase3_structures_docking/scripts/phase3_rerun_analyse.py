@@ -39,9 +39,10 @@ VINA_MATCH = {
     "kras_1csl_rdock_blind_s1": "kras_1csl_vinardo_s1",
 }
 # Repeats of one cell with a single thing changed: a second seed on the cell
-# that passed, on the precedent section 3 set for the Vina gate cell, and the
-# 50-runs-per-ligand convergence check that C.2.3 promised when the search was
-# cut to 5.  Each entry is (reference cell, repeat cell, what differs).
+# that passed, on the precedent section 3 set for the Vina gate cell (added
+# after the pass was seen; C.2.4 records that), and the 50-runs-per-ligand
+# convergence check that C.2.3 promised when the search was cut to 5.
+# Each entry is (reference cell, repeat cell, what differs).
 REPLICATE_PAIRS = [
     ("kras_6t2g_rdock_blind_s1", "kras_6t2g_rdock_blind_s2", "random seed"),
     ("ckit_2o3m_rdock_blind_s1", "ckit_2o3m_rdock_blind_n50_s1",
@@ -139,7 +140,7 @@ def part_a_gate(phase3_dir, cells_csv, rdock, props=None):
             row["phase2_lift_at_this_base_rate"] = round(conv, 4)
             row["gate"] = ("PASS" if (row["auroc"] > ref["auroc_max"]
                                       and row["auprc_lift"] > conv) else "FAIL")
-            # POST HOC, and labelled so everywhere: the same two thresholds
+            # POST HOC, and labelled so everywhere (C.2.4): the same two thresholds
             # re-applied to the score with its linear dependence on heavy-atom
             # count removed.  This is context for how much a pass means.  It does
             # NOT re-decide the gate -- a pre-registered threshold is not raised

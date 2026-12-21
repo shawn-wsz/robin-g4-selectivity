@@ -40,6 +40,11 @@ scores may not serve it at all.
 > against its own table and corrected** (§9.2) — and one claim from §4 is narrowed to the Vina
 > family (§9.5). Every one is reported as it fell. `brief_notes.md` is the plain-language
 > version.
+>
+> **One subsection of Addendum C, C.2.4, was written *after* the first rDock result was seen**,
+> and says so in its own first line: it records the two analyses added once the pass appeared —
+> a second seed on that cell, and a post-hoc size control — neither of which re-decides the
+> gate. Everything else in Addendum C was committed before anything ran.
 
 Phase 3 as written in `README.md` reads the Phase 4x audit A2 table — per-target structural
 evidence grades E0–E3 — and docks only E1-or-better targets. **Audit A2 had never been run.**
@@ -603,7 +608,9 @@ Five things belong beside it, and none of them is a re-decided gate — the thre
    is anti-correlated with ligand size here (ρ = -0.6593), where Vina's was positively correlated.
 3. **A post-hoc check, labelled post hoc in the table and here:** removing the linear dependence
    on heavy-atom count leaves AUROC 0.5331, which would not clear the same two thresholds. That is
-   context for how much of the pass is size, not a second verdict.
+   context for how much of the pass is size, not a second verdict. This analysis was **added
+   after the pass was seen**, and `prereg.md` **C.2.4** records that, along with the second seed
+   below — neither re-decides the gate.
 4. **6T2G is not the wild-type promoter quadruplex.** It is the KRAS32R **G25T point mutant**
    conformer (Marquevielle et al., Nucleic Acids Res 48:9336, 2020,
    doi:10.1093/nar/gkaa387), chosen in that work to lock a single fold, and its tetrad count
@@ -618,7 +625,8 @@ structure — the largest such gap anywhere in the phase, though still inside th
 phase set in advance.
 
 **The second seed passes too, and it weakens point 2, not point 1.** A second seed on this cell
-alone was queued the moment the pass appeared, as §3 did for the Vina gate cell. It gives AUROC
+alone was queued the moment the pass appeared, as §3 did for the Vina gate cell, and is recorded
+as added-after-the-result in C.2.4. It gives AUROC
 0.5867 (0.507–0.662), lift 1.354×, two-sided p = 0.025 — **also a pass** — and the two seeds' score
 vectors correlate at ρ = 0.8525, close to the 0.880 §3 measured for the Vina gate cell. **The pass
 is not a seed artifact.** But on seed 2 "prefer smaller ligands" scores 0.5826 against the docking
