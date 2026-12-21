@@ -56,6 +56,10 @@ REFERENCE_COUNTS = {
                 "(Biochemistry 52:2176, 2013, doi:10.1021/bi301606u)"),
     "3IBK": (3, "bimolecular parallel TERRA quadruplex, three layers "
                 "(Nucleic Acids Res 38:5569, 2010)"),
+    "7X8M": (3, "bulge-containing KRAS promoter G4 with berberine: a 2:1 complex "
+                "in which each berberine stacks over one of 'the two external "
+                "G-tetrads', i.e. a three-layer fold "
+                "(Nat Commun 13:6016, 2022, doi:10.1038/s41467-022-33761-4)"),
     "3MIJ_asm1": (3, "the same bimolecular parallel TERRA fold as 3IBK, with "
                      "an acridine ligand (R14) stacked on the 5' face "
                      "(J Am Chem Soc 133:2721, 2011). Biological assembly 1: "
