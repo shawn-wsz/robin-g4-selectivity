@@ -1,4 +1,9 @@
 job_id,target,score,post_hoc,n,n_pos,base_rate,auroc,auprc,auprc_lift,ef10
+ckit_1csl_vinardo_s1,CKIT,docking_score,0,218,68,0.3119,0.5077,0.3343,1.0719,1.1658
+ckit_1csl_vinardo_s1,CKIT,heavy_atoms,0,218,68,0.3119,0.5407,0.3493,1.1199,1.4572
+ckit_1csl_vinardo_s1,CKIT,mol_weight,1,218,68,0.3119,0.569,0.3579,1.1474,1.3115
+ckit_1csl_vinardo_s1,CKIT,rotatable_bonds,1,218,68,0.3119,0.5376,0.3525,1.13,1.4572
+ckit_1csl_vinardo_s1,CKIT,ligand_efficiency,1,218,68,0.3119,0.4605,0.2976,0.9542,1.0201
 ckit_2o3m_vinardo_s1,CKIT,docking_score,0,218,68,0.3119,0.5407,0.332,1.0643,1.0201
 ckit_2o3m_vinardo_s1,CKIT,heavy_atoms,0,218,68,0.3119,0.5407,0.3493,1.1199,1.4572
 ckit_2o3m_vinardo_s1,CKIT,mol_weight,1,218,68,0.3119,0.569,0.3579,1.1474,1.3115

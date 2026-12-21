@@ -274,6 +274,8 @@ own 21 non-quadruplex RNA targets**, so these compounds were screened against it
 |---|---|---|---|---|
 | TERRA, **vinardo**, 2M18 vs 1CSL | 0.3563 | 0.3518 | **0.0045** | **0.721** |
 | TERRA, **vina**, 2M18 vs 1CSL | 0.3428 | 0.3337 | **0.0091** | **0.858** |
+| TERRA, **vinardo**, 3IBK vs 1CSL | 0.3900 | 0.3518 | **0.0382** | **0.684** |
+| CKIT, **vinardo**, 2O3M vs 1CSL | 0.5407 | 0.5077 | **0.0330** | **0.657** |
 | KRAS, **vina**, 7X8M vs 1CSL | 0.4575 | 0.4087 | **0.0488** | **0.655** |
 | *for comparison:* vinardo vs vina, **both into 2M18** | 0.3563 | 0.3428 | 0.0135 | **0.562** |
 
@@ -283,10 +285,10 @@ function on the same receptor.** Swapping the receptor leaves ρ = 0.721 (`vinar
 (`vina`); swapping the scoring function on the same receptor leaves only ρ = 0.562. A score that
 moves more when you change the function than when you change what you are docking into is a
 property of the ligands, not a recognition event. The AUROC gap between target and decoy is
-0.0045–0.0488 — inside or barely outside any reasonable noise band, and in every pair the decoy is
-below chance as well. KRAS shows the largest gap of the three (0.0488) and the lowest
-target-vs-decoy correlation (0.655); it is still a gap between two cells that both sit inside or
-below the null.
+0.0045–0.0488 across the five pairs — inside or barely outside any reasonable noise band, each one
+smaller than the bootstrap CI on either cell it compares, and in every pair the decoy sits inside or
+below the null as well. KRAS shows the largest gap (0.0488) and CKIT the one case where the decoy
+is nearest to chance (0.5077 against the quadruplex's 0.5407).
 
 A second reading of the same two tables, worth keeping separate: `[VERIFIED]` **the docking score's
 dependence on ligand size varies more between receptors than its ranking does.** ρ(score, heavy
