@@ -45,3 +45,25 @@ Four constraints come with it and are not optional:
    Acids Res 49:7856, 2021). MYCN is E1 and not in the panel, but that finding is evidence
    against a core-contact account and belongs in the mechanism section whichever way the
    panel falls.
+
+## Phase 3 gate, settled 2026-12-21 — docked-pose SCORES are out
+
+Phase 3 ran and **the gate failed on every scored cell** (TERRA under both scoring functions and
+both structures, CKIT at E3, KRAS on the one receptor where redocking succeeded). See
+[`../phase3_structures_docking/results.md`](../phase3_structures_docking/results.md). What that
+fixes for this phase, per `../phase3_structures_docking/prereg.md` §4, written before the run:
+
+1. **No docked-pose score may enter Phase 4, 4b or 4c** — not as a feature, not as a ranking, not
+   as a filter. On the primary cell the score ranks ROBIN's hits *below* non-hits; on CKIT
+   heavy-atom count reproduces its AUROC to four decimals; on all three targets a trivial
+   property out-ranks it.
+2. **Contact geometry may be used, as a hypothesis generator and never as evidence.** 47 of 48
+   redocked poses land on the deposited ligand's own region, and on KRAS's 7X8M `vina` reproduces
+   the deposited pose to 0.6 Å — so a pose can be a reasonable guess at *where* a ligand sits
+   while its score says nothing about *which* ligands bind.
+3. **Which structure of a target you dock into decides where the poses land.** Top-pose region on
+   CKIT's 2O3M is 74% loop; on TERRA's 3IBK it is 68% terminal tetrad. Any contact profile in
+   this phase states its receptor, and a target with two structures is run against both.
+4. **Region labels do not come from Phase 3.** Its geometric tetrad finder matched only 7 of 10
+   published tetrad counts, so Phase 3's region analysis is reported as failed and **Phase 4b
+   must run DSSR or ElTetrado itself**, not inherit those labels.

@@ -962,3 +962,971 @@ terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00244,0,-7
 terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00245,0,-6.58556,-6.4716,9,-6.586|-6.582|-6.562|-6.560|-6.543|-6.396|-6.381|-6.317|-6.316
 terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00246,0,-7.02761,-6.5698,9,-7.028|-7.013|-6.910|-6.512|-6.429|-6.382|-6.348|-6.310|-6.196
 terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00247,0,-6.4652,-6.2355,9,-6.465|-6.426|-6.404|-6.326|-6.176|-6.158|-6.151|-6.014|-5.999
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00000,1,-6.14548,-5.7764,9,-6.145|-5.944|-5.804|-5.767|-5.729|-5.703|-5.654|-5.628|-5.613
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00001,1,-7.64622,-7.3816,9,-7.646|-7.550|-7.438|-7.430|-7.395|-7.394|-7.367|-7.123|-7.091
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00002,1,-9.03387,-8.2376,9,-9.034|-8.526|-8.518|-8.201|-8.065|-8.040|-8.017|-7.878|-7.860
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00003,1,-7.56154,-7.272,9,-7.562|-7.513|-7.502|-7.380|-7.170|-7.159|-7.062|-7.051|-7.048
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00004,1,-7.59355,-7.3027,9,-7.594|-7.550|-7.410|-7.367|-7.345|-7.170|-7.164|-7.066|-7.059
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00005,1,-5.96541,-5.7564,9,-5.965|-5.930|-5.909|-5.780|-5.679|-5.671|-5.642|-5.628|-5.604
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00006,1,-8.98518,-8.517,9,-8.985|-8.889|-8.580|-8.491|-8.450|-8.399|-8.385|-8.284|-8.191
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00007,1,-9.09122,-8.7565,9,-9.091|-9.003|-8.924|-8.810|-8.687|-8.661|-8.601|-8.520|-8.512
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00008,1,-8.55068,-7.8741,9,-8.551|-8.273|-8.045|-7.935|-7.831|-7.726|-7.723|-7.427|-7.357
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00009,1,-7.72273,-7.4545,9,-7.723|-7.649|-7.536|-7.525|-7.487|-7.323|-7.298|-7.292|-7.259
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00010,1,-5.67073,-5.4653,9,-5.671|-5.522|-5.494|-5.493|-5.481|-5.461|-5.447|-5.354|-5.264
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00011,1,-5.79342,-5.5879,9,-5.793|-5.674|-5.621|-5.615|-5.540|-5.539|-5.524|-5.507|-5.478
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00012,1,-6.77629,-6.5912,9,-6.776|-6.646|-6.614|-6.586|-6.560|-6.552|-6.544|-6.542|-6.500
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00013,1,-5.40259,-5.2814,9,-5.403|-5.366|-5.336|-5.318|-5.269|-5.267|-5.245|-5.165|-5.164
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00014,1,-7.7213,-7.6353,9,-7.721|-7.720|-7.687|-7.685|-7.646|-7.623|-7.564|-7.553|-7.519
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00015,1,-8.01416,-7.7468,9,-8.014|-7.991|-7.880|-7.873|-7.658|-7.639|-7.627|-7.563|-7.477
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00016,1,-7.30055,-7.0664,9,-7.301|-7.250|-7.246|-7.086|-7.067|-6.941|-6.926|-6.897|-6.883
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00017,1,-7.01943,-6.918,9,-7.019|-7.017|-6.964|-6.904|-6.898|-6.894|-6.869|-6.861|-6.836
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00018,1,-9.48408,-9.2013,9,-9.484|-9.475|-9.459|-9.221|-9.147|-9.071|-9.052|-8.986|-8.918
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00019,1,-6.10276,-5.9426,9,-6.103|-6.073|-6.021|-5.974|-5.902|-5.874|-5.851|-5.849|-5.837
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00020,1,-6.21807,-5.9465,9,-6.218|-6.127|-6.085|-6.004|-5.936|-5.840|-5.799|-5.796|-5.714
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00021,1,-6.89834,-6.5463,9,-6.898|-6.870|-6.570|-6.557|-6.522|-6.473|-6.361|-6.338|-6.327
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00022,1,-6.88846,-6.4852,9,-6.888|-6.764|-6.512|-6.462|-6.421|-6.399|-6.375|-6.294|-6.251
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00023,1,-6.94712,-6.6911,9,-6.947|-6.836|-6.799|-6.676|-6.618|-6.614|-6.596|-6.568|-6.566
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00024,1,-7.7017,-7.3501,9,-7.702|-7.681|-7.500|-7.398|-7.337|-7.274|-7.202|-7.116|-6.939
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00025,1,-7.54818,-7.3276,9,-7.548|-7.478|-7.418|-7.396|-7.388|-7.270|-7.174|-7.146|-7.129
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00026,1,-8.51112,-8.0775,9,-8.511|-8.293|-8.165|-8.147|-8.093|-7.941|-7.850|-7.850|-7.847
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00027,1,-8.01247,-7.4583,9,-8.012|-7.897|-7.668|-7.417|-7.375|-7.247|-7.194|-7.180|-7.134
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00028,1,-6.29416,-6.0524,9,-6.294|-6.241|-6.169|-6.117|-5.956|-5.942|-5.934|-5.909|-5.909
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00029,1,-6.90499,-6.5254,9,-6.905|-6.788|-6.621|-6.539|-6.526|-6.399|-6.384|-6.285|-6.282
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00030,1,-6.04615,-5.8599,9,-6.046|-5.983|-5.919|-5.876|-5.844|-5.781|-5.780|-5.773|-5.737
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00031,1,-6.83148,-6.5866,9,-6.831|-6.676|-6.640|-6.565|-6.565|-6.545|-6.524|-6.481|-6.451
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00032,1,-7.27025,-7.1065,9,-7.270|-7.206|-7.179|-7.155|-7.085|-7.060|-7.057|-6.991|-6.956
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00033,1,-6.08786,-5.8087,9,-6.088|-5.875|-5.839|-5.795|-5.792|-5.748|-5.741|-5.720|-5.680
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00034,1,-6.56321,-6.1452,9,-6.563|-6.336|-6.239|-6.164|-6.040|-6.033|-6.032|-6.010|-5.890
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00035,1,-6.46683,-6.2879,9,-6.467|-6.465|-6.290|-6.252|-6.249|-6.234|-6.230|-6.205|-6.200
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00036,1,-6.16647,-5.9551,9,-6.166|-6.047|-6.018|-5.966|-5.952|-5.951|-5.896|-5.834|-5.765
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00037,1,-6.92933,-6.7322,9,-6.929|-6.865|-6.768|-6.719|-6.704|-6.700|-6.662|-6.627|-6.616
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00038,1,-5.21241,-5.0336,9,-5.212|-5.114|-5.063|-5.053|-5.040|-4.997|-4.964|-4.959|-4.900
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00039,1,-5.60565,-5.4795,9,-5.606|-5.571|-5.546|-5.514|-5.501|-5.422|-5.422|-5.368|-5.365
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00040,1,-4.78292,-4.4495,9,-4.783|-4.525|-4.463|-4.457|-4.437|-4.352|-4.346|-4.343|-4.339
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00041,1,-5.98895,-5.7118,9,-5.989|-5.829|-5.711|-5.702|-5.698|-5.689|-5.609|-5.601|-5.578
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00042,1,-9.13164,-8.6814,9,-9.132|-9.003|-8.915|-8.858|-8.676|-8.588|-8.524|-8.363|-8.075
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00043,1,-9.33459,-9.0895,9,-9.335|-9.290|-9.118|-9.106|-9.090|-9.083|-8.948|-8.923|-8.911
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00044,1,-8.21723,-7.4947,9,-8.217|-7.671|-7.652|-7.384|-7.367|-7.332|-7.316|-7.284|-7.228
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00045,1,-5.51796,-5.2889,9,-5.518|-5.420|-5.356|-5.312|-5.283|-5.243|-5.204|-5.136|-5.129
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00046,1,-7.42668,-7.3001,9,-7.427|-7.419|-7.338|-7.295|-7.268|-7.262|-7.247|-7.233|-7.212
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00047,1,-8.33074,-8.0224,9,-8.331|-8.206|-8.188|-8.095|-7.958|-7.897|-7.862|-7.855|-7.809
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00048,1,-7.5333,-7.1402,9,-7.533|-7.500|-7.308|-7.086|-7.028|-7.022|-6.992|-6.928|-6.864
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00049,1,-8.18578,-7.9799,9,-8.186|-8.167|-8.166|-8.134|-8.080|-7.870|-7.838|-7.748|-7.630
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00050,1,-7.34398,-7.0963,9,-7.344|-7.274|-7.272|-7.271|-7.151|-7.064|-6.955|-6.785|-6.749
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00051,1,-7.26013,-7.0563,9,-7.260|-7.246|-7.107|-7.042|-7.040|-7.031|-7.016|-6.939|-6.826
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00052,1,-6.40675,-6.1192,9,-6.407|-6.374|-6.364|-6.165|-6.119|-6.021|-5.994|-5.848|-5.779
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00053,1,-4.901,-4.7098,9,-4.901|-4.885|-4.791|-4.718|-4.708|-4.697|-4.629|-4.531|-4.529
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00054,1,-8.26437,-8.117,9,-8.264|-8.258|-8.245|-8.223|-8.133|-8.039|-8.033|-7.965|-7.892
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00055,1,-7.63948,-7.2968,9,-7.639|-7.623|-7.400|-7.354|-7.254|-7.190|-7.144|-7.114|-6.952
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00056,1,-7.64606,-7.3813,9,-7.646|-7.526|-7.478|-7.372|-7.349|-7.287|-7.264|-7.258|-7.252
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00057,1,-6.11395,-5.9601,9,-6.114|-6.079|-6.068|-5.936|-5.914|-5.914|-5.914|-5.859|-5.841
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00058,1,-5.84354,-5.7056,9,-5.844|-5.792|-5.781|-5.736|-5.706|-5.694|-5.610|-5.598|-5.589
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00059,1,-6.50557,-6.2156,9,-6.506|-6.250|-6.223|-6.214|-6.211|-6.206|-6.187|-6.093|-6.051
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00060,1,-8.11919,-7.7515,9,-8.119|-7.867|-7.817|-7.807|-7.789|-7.690|-7.613|-7.548|-7.513
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00061,1,-6.83525,-6.3721,9,-6.835|-6.695|-6.587|-6.319|-6.286|-6.241|-6.180|-6.104|-6.102
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00062,1,-8.31468,-7.9155,9,-8.315|-8.212|-8.178|-7.855|-7.804|-7.793|-7.723|-7.709|-7.651
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00063,1,-7.63825,-7.3298,9,-7.638|-7.546|-7.479|-7.385|-7.346|-7.327|-7.136|-7.071|-7.039
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00064,1,-6.81463,-6.4531,9,-6.815|-6.806|-6.656|-6.550|-6.447|-6.427|-6.343|-6.060|-5.975
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00065,1,-5.94723,-5.4457,9,-5.947|-5.594|-5.513|-5.463|-5.454|-5.398|-5.305|-5.231|-5.105
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00066,1,-7.88918,-7.5483,9,-7.889|-7.710|-7.705|-7.571|-7.546|-7.440|-7.432|-7.406|-7.234
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00067,1,-7.88941,-7.5008,9,-7.889|-7.874|-7.752|-7.511|-7.385|-7.356|-7.341|-7.246|-7.153
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00068,1,-6.83767,-6.6133,9,-6.838|-6.775|-6.726|-6.651|-6.577|-6.508|-6.488|-6.485|-6.471
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00069,1,-6.02643,-5.9099,9,-6.026|-6.020|-5.993|-5.987|-5.956|-5.923|-5.825|-5.799|-5.660
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00070,1,-7.03667,-6.7494,9,-7.037|-6.891|-6.814|-6.735|-6.702|-6.691|-6.671|-6.634|-6.570
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00071,1,-6.95005,-6.6816,9,-6.950|-6.919|-6.884|-6.845|-6.812|-6.807|-6.391|-6.295|-6.231
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00072,1,-7.01965,-6.8864,9,-7.020|-6.942|-6.936|-6.883|-6.879|-6.875|-6.824|-6.818|-6.802
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00073,1,-6.36415,-6.2161,9,-6.364|-6.344|-6.332|-6.261|-6.190|-6.159|-6.139|-6.108|-6.048
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00074,1,-6.13734,-6.048,9,-6.137|-6.130|-6.124|-6.107|-6.025|-6.020|-6.005|-5.948|-5.937
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00075,1,-7.16386,-6.9481,9,-7.164|-7.153|-7.024|-6.983|-6.942|-6.935|-6.794|-6.793|-6.743
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00076,1,-5.24417,-5.051,9,-5.244|-5.186|-5.140|-5.073|-5.051|-5.042|-4.915|-4.907|-4.901
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00077,1,-8.0361,-7.6626,9,-8.036|-7.848|-7.786|-7.645|-7.598|-7.575|-7.538|-7.493|-7.444
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00078,1,-6.32473,-6.0835,9,-6.325|-6.269|-6.122|-6.088|-6.076|-6.027|-5.973|-5.937|-5.936
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00079,1,-6.36546,-5.9586,9,-6.365|-5.983|-5.972|-5.962|-5.951|-5.895|-5.868|-5.846|-5.784
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00080,1,-6.22369,-5.9829,9,-6.224|-6.138|-6.128|-6.119|-5.903|-5.861|-5.843|-5.818|-5.813
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00081,1,-6.81379,-6.6921,9,-6.814|-6.795|-6.772|-6.709|-6.678|-6.671|-6.624|-6.624|-6.542
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00082,1,-7.28305,-6.958,9,-7.283|-7.191|-6.975|-6.961|-6.906|-6.856|-6.824|-6.821|-6.805
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00083,1,-6.91964,-6.7125,9,-6.920|-6.914|-6.837|-6.832|-6.621|-6.616|-6.607|-6.553|-6.514
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00084,1,-8.12003,-7.8173,9,-8.120|-8.067|-8.038|-7.952|-7.799|-7.778|-7.652|-7.492|-7.458
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00085,1,-6.99502,-6.7,9,-6.995|-6.818|-6.764|-6.720|-6.695|-6.619|-6.583|-6.577|-6.529
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00086,1,-7.3153,-7.0937,9,-7.315|-7.227|-7.186|-7.156|-7.146|-7.001|-6.963|-6.933|-6.917
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00087,1,-8.16139,-7.5993,9,-8.161|-8.131|-7.917|-7.889|-7.369|-7.306|-7.242|-7.206|-7.174
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00088,1,-8.41788,-7.8423,9,-8.418|-8.078|-8.035|-7.851|-7.751|-7.711|-7.616|-7.578|-7.544
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00089,1,-9.58954,-9.0196,9,-9.590|-9.509|-9.155|-8.994|-8.900|-8.865|-8.802|-8.704|-8.659
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00090,1,-8.35194,-7.921,9,-8.352|-8.337|-8.012|-7.900|-7.895|-7.887|-7.841|-7.554|-7.511
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00091,1,-8.3452,-7.9475,9,-8.345|-8.224|-8.041|-8.016|-8.014|-7.892|-7.759|-7.637|-7.601
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00092,1,-7.64723,-7.2989,9,-7.647|-7.453|-7.355|-7.302|-7.257|-7.246|-7.168|-7.164|-7.097
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00093,1,-7.82481,-7.5179,9,-7.825|-7.698|-7.596|-7.520|-7.466|-7.455|-7.422|-7.346|-7.333
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00094,1,-7.66774,-7.4579,9,-7.668|-7.482|-7.477|-7.474|-7.430|-7.414|-7.399|-7.397|-7.381
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00095,1,-7.30394,-7.024,9,-7.304|-7.274|-7.220|-7.190|-7.142|-7.017|-6.829|-6.693|-6.548
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00096,1,-8.53923,-8.2243,9,-8.539|-8.341|-8.267|-8.254|-8.233|-8.198|-8.114|-8.052|-8.020
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00097,1,-7.59179,-7.2368,9,-7.592|-7.497|-7.438|-7.411|-7.404|-7.099|-7.040|-6.911|-6.739
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00098,0,-7.00423,-6.9375,9,-7.004|-6.993|-6.990|-6.965|-6.953|-6.938|-6.918|-6.853|-6.823
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00099,0,-7.62522,-7.3393,9,-7.625|-7.586|-7.571|-7.329|-7.260|-7.234|-7.224|-7.119|-7.105
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00100,0,-8.31216,-7.9503,9,-8.312|-8.092|-8.041|-8.022|-7.986|-7.851|-7.822|-7.771|-7.656
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00101,0,-6.98247,-6.6639,9,-6.982|-6.764|-6.715|-6.705|-6.673|-6.642|-6.579|-6.483|-6.431
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00102,0,-7.70711,-7.4147,9,-7.707|-7.683|-7.601|-7.422|-7.391|-7.351|-7.283|-7.229|-7.066
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00103,0,-9.05867,-8.5479,9,-9.059|-8.674|-8.608|-8.568|-8.439|-8.434|-8.425|-8.396|-8.327
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00104,0,-8.06838,-7.8292,9,-8.068|-8.028|-7.918|-7.896|-7.799|-7.729|-7.722|-7.672|-7.630
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00105,0,-9.10778,-8.3062,9,-9.108|-8.758|-8.717|-8.270|-8.178|-8.172|-7.968|-7.802|-7.783
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00106,0,-7.29049,-7.0553,9,-7.290|-7.169|-7.122|-7.092|-7.090|-7.059|-7.007|-6.841|-6.826
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00107,0,-8.19719,-7.6966,9,-8.197|-7.912|-7.793|-7.687|-7.594|-7.566|-7.521|-7.515|-7.484
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00108,0,-7.53303,-7.3565,9,-7.533|-7.483|-7.399|-7.330|-7.326|-7.301|-7.293|-7.280|-7.263
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00109,0,-8.56666,-8.2357,9,-8.567|-8.507|-8.255|-8.172|-8.169|-8.157|-8.116|-8.089|-8.089
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00110,0,-5.33515,-5.188,9,-5.335|-5.258|-5.179|-5.170|-5.169|-5.165|-5.145|-5.140|-5.130
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00111,0,-8.18349,-7.7989,9,-8.183|-8.162|-7.870|-7.845|-7.832|-7.769|-7.641|-7.508|-7.379
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00112,0,-7.13867,-6.8107,9,-7.139|-7.082|-6.919|-6.828|-6.827|-6.734|-6.654|-6.616|-6.499
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00113,0,-7.40653,-7.1292,9,-7.407|-7.350|-7.300|-7.105|-7.099|-7.080|-6.981|-6.942|-6.899
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00114,0,-8.50131,-8.0677,9,-8.501|-8.372|-8.169|-8.046|-7.951|-7.944|-7.890|-7.872|-7.863
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00115,0,-8.27271,-8.0828,9,-8.273|-8.268|-8.266|-8.209|-8.112|-8.055|-7.964|-7.828|-7.770
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00116,0,-8.67777,-8.4232,9,-8.678|-8.651|-8.544|-8.514|-8.442|-8.429|-8.253|-8.205|-8.091
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00117,0,-6.5201,-6.4256,9,-6.520|-6.449|-6.446|-6.437|-6.425|-6.421|-6.421|-6.367|-6.345
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00118,0,-7.98771,-7.7645,9,-7.988|-7.960|-7.890|-7.839|-7.701|-7.689|-7.627|-7.595|-7.591
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00119,0,-8.02753,-7.2911,9,-8.028|-7.544|-7.324|-7.303|-7.197|-7.165|-7.105|-7.053|-6.902
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00120,0,-8.5386,-8.2047,9,-8.539|-8.406|-8.313|-8.199|-8.188|-8.181|-8.094|-7.992|-7.930
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00121,0,-8.73828,-8.3971,9,-8.738|-8.661|-8.652|-8.419|-8.365|-8.264|-8.189|-8.180|-8.105
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00122,0,-7.8972,-7.5859,9,-7.897|-7.622|-7.592|-7.590|-7.588|-7.582|-7.567|-7.427|-7.408
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00123,0,-6.81836,-6.5154,9,-6.818|-6.785|-6.617|-6.448|-6.433|-6.420|-6.411|-6.375|-6.331
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00124,0,-7.54894,-7.3555,9,-7.549|-7.545|-7.540|-7.531|-7.360|-7.278|-7.188|-7.125|-7.083
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00125,0,-6.76449,-6.6163,9,-6.764|-6.698|-6.693|-6.673|-6.590|-6.588|-6.518|-6.516|-6.506
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00126,0,-6.92597,-6.67,9,-6.926|-6.773|-6.762|-6.643|-6.624|-6.586|-6.580|-6.573|-6.565
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00127,0,-7.43389,-7.2773,9,-7.434|-7.358|-7.333|-7.316|-7.266|-7.217|-7.201|-7.188|-7.183
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00128,0,-8.55571,-7.9932,9,-8.556|-8.373|-8.201|-8.072|-7.961|-7.787|-7.681|-7.670|-7.638
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00129,0,-7.52837,-7.3866,9,-7.528|-7.510|-7.490|-7.425|-7.419|-7.416|-7.294|-7.240|-7.156
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00130,0,-8.07578,-7.8846,9,-8.076|-8.000|-7.919|-7.916|-7.853|-7.843|-7.805|-7.802|-7.746
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00131,0,-7.60699,-7.1973,9,-7.607|-7.421|-7.275|-7.224|-7.195|-7.134|-7.042|-6.962|-6.915
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00132,0,-8.9753,-8.5148,9,-8.975|-8.867|-8.799|-8.543|-8.453|-8.353|-8.249|-8.219|-8.174
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00133,0,-7.72155,-7.3794,9,-7.722|-7.577|-7.433|-7.368|-7.285|-7.272|-7.267|-7.251|-7.241
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00134,0,-6.94823,-6.7712,9,-6.948|-6.892|-6.857|-6.803|-6.719|-6.715|-6.687|-6.661|-6.656
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00135,0,-9.09444,-8.7376,9,-9.094|-9.007|-8.971|-8.700|-8.631|-8.582|-8.568|-8.563|-8.521
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00136,0,-7.57921,-7.3846,9,-7.579|-7.485|-7.454|-7.377|-7.368|-7.339|-7.328|-7.325|-7.205
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00137,0,-6.22575,-6.0721,9,-6.226|-6.209|-6.204|-6.158|-6.095|-5.988|-5.955|-5.936|-5.879
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00138,0,-6.47895,-6.158,9,-6.479|-6.280|-6.232|-6.200|-6.131|-6.090|-6.012|-6.007|-5.991
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00139,0,-7.15848,-6.8028,9,-7.158|-6.918|-6.895|-6.887|-6.815|-6.675|-6.630|-6.625|-6.623
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00140,0,-8.28339,-7.8247,9,-8.283|-7.906|-7.783|-7.782|-7.778|-7.776|-7.717|-7.700|-7.697
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00141,0,-7.87024,-7.4586,9,-7.870|-7.713|-7.494|-7.377|-7.377|-7.374|-7.315|-7.303|-7.303
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00142,0,-7.09789,-6.7797,9,-7.098|-6.924|-6.886|-6.872|-6.782|-6.727|-6.705|-6.538|-6.485
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00143,0,-7.34042,-7.1669,9,-7.340|-7.330|-7.288|-7.199|-7.184|-7.171|-7.153|-6.972|-6.865
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00144,0,-7.99924,-7.8011,9,-7.999|-7.998|-7.823|-7.790|-7.777|-7.775|-7.764|-7.695|-7.588
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00145,0,-7.33529,-6.9899,9,-7.335|-7.146|-7.116|-7.069|-6.912|-6.888|-6.835|-6.809|-6.799
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00146,0,-8.0623,-7.8711,9,-8.062|-8.060|-7.896|-7.894|-7.886|-7.826|-7.800|-7.773|-7.644
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00147,0,-7.19912,-6.9371,9,-7.199|-7.187|-7.016|-6.987|-6.872|-6.851|-6.795|-6.771|-6.757
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00148,0,-6.06755,-5.8282,9,-6.068|-5.995|-5.852|-5.839|-5.761|-5.760|-5.745|-5.740|-5.694
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00149,0,-8.19023,-7.9179,9,-8.190|-8.019|-8.003|-7.956|-7.909|-7.884|-7.797|-7.764|-7.739
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00150,0,-7.89656,-7.5747,9,-7.897|-7.730|-7.686|-7.646|-7.562|-7.475|-7.454|-7.393|-7.329
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00151,0,-9.63524,-9.2732,9,-9.635|-9.632|-9.462|-9.338|-9.321|-9.101|-9.007|-8.989|-8.973
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00152,0,-8.98971,-8.269,9,-8.990|-8.532|-8.263|-8.165|-8.135|-8.133|-8.121|-8.106|-7.977
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00153,0,-5.25262,-4.857,9,-5.253|-5.209|-4.891|-4.792|-4.788|-4.740|-4.699|-4.677|-4.663
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00154,0,-7.01552,-6.6026,9,-7.016|-6.850|-6.840|-6.725|-6.681|-6.477|-6.310|-6.285|-6.240
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00155,0,-6.81702,-6.5233,9,-6.817|-6.793|-6.575|-6.556|-6.516|-6.428|-6.393|-6.356|-6.275
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00156,0,-6.88127,-6.7805,9,-6.881|-6.878|-6.863|-6.862|-6.808|-6.742|-6.671|-6.666|-6.653
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00157,0,-6.83204,-6.4415,9,-6.832|-6.657|-6.573|-6.519|-6.497|-6.286|-6.280|-6.187|-6.143
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00158,0,-8.15134,-7.6773,9,-8.151|-8.080|-8.034|-7.842|-7.715|-7.438|-7.393|-7.245|-7.197
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00159,0,-8.56777,-7.7399,9,-8.568|-7.976|-7.837|-7.824|-7.693|-7.606|-7.496|-7.422|-7.236
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00160,0,-6.50922,-6.165,9,-6.509|-6.457|-6.323|-6.159|-6.136|-6.072|-6.008|-5.931|-5.890
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00161,0,-6.10021,-5.7885,9,-6.100|-5.892|-5.881|-5.820|-5.719|-5.696|-5.692|-5.671|-5.625
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00162,0,-8.52151,-8.0958,9,-8.522|-8.411|-8.150|-8.098|-7.971|-7.959|-7.944|-7.911|-7.896
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00163,0,-6.9227,-6.6884,9,-6.923|-6.828|-6.768|-6.762|-6.685|-6.615|-6.596|-6.550|-6.468
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00164,0,-8.25485,-8.0301,9,-8.255|-8.246|-8.170|-8.107|-7.981|-7.965|-7.899|-7.898|-7.751
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00165,0,-7.05828,-6.7673,9,-7.058|-7.017|-6.909|-6.886|-6.665|-6.625|-6.585|-6.583|-6.577
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00166,0,-6.73485,-6.2972,9,-6.735|-6.474|-6.436|-6.233|-6.203|-6.177|-6.168|-6.166|-6.082
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00167,0,-8.51348,-8.0127,9,-8.513|-8.239|-8.223|-8.147|-8.103|-7.891|-7.766|-7.631|-7.600
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00168,0,-8.92379,-8.5028,9,-8.924|-8.812|-8.623|-8.527|-8.431|-8.419|-8.378|-8.207|-8.205
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00169,0,-4.4534,-4.3188,9,-4.453|-4.384|-4.370|-4.351|-4.338|-4.299|-4.263|-4.219|-4.191
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00170,0,-8.80262,-8.409,9,-8.803|-8.708|-8.434|-8.419|-8.369|-8.314|-8.287|-8.281|-8.066
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00171,0,-8.40083,-7.9156,9,-8.401|-8.168|-8.085|-8.081|-7.891|-7.800|-7.638|-7.617|-7.559
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00172,0,-8.42393,-8.2222,9,-8.424|-8.408|-8.275|-8.253|-8.213|-8.148|-8.124|-8.094|-8.060
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00173,0,-7.75155,-7.4705,9,-7.752|-7.719|-7.471|-7.455|-7.444|-7.401|-7.350|-7.340|-7.303
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00174,0,-8.43203,-8.2027,9,-8.432|-8.302|-8.280|-8.251|-8.235|-8.202|-8.148|-8.047|-7.928
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00175,0,-7.94436,-7.6078,9,-7.944|-7.780|-7.732|-7.631|-7.531|-7.482|-7.468|-7.459|-7.441
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00176,0,-8.43047,-8.1182,9,-8.430|-8.308|-8.293|-8.175|-8.142|-8.071|-8.022|-7.842|-7.781
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00177,0,-8.56342,-8.2587,9,-8.563|-8.502|-8.461|-8.432|-8.390|-8.191|-8.024|-7.900|-7.865
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00178,0,-9.29259,-8.9547,9,-9.293|-9.105|-9.078|-9.030|-8.911|-8.905|-8.828|-8.783|-8.660
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00179,0,-7.74345,-7.3971,9,-7.743|-7.517|-7.392|-7.372|-7.356|-7.338|-7.313|-7.277|-7.266
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00180,0,-7.74861,-7.6084,9,-7.749|-7.715|-7.670|-7.640|-7.628|-7.604|-7.524|-7.523|-7.424
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00181,0,-7.64289,-7.2788,9,-7.643|-7.478|-7.417|-7.306|-7.163|-7.154|-7.148|-7.120|-7.080
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00182,0,-7.95406,-7.4631,9,-7.954|-7.920|-7.792|-7.477|-7.425|-7.415|-7.250|-7.004|-6.931
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00183,0,-6.27806,-6.1112,9,-6.278|-6.215|-6.209|-6.165|-6.066|-6.050|-6.042|-5.990|-5.987
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00184,0,-8.15243,-7.871,9,-8.152|-8.122|-8.119|-8.015|-7.927|-7.679|-7.623|-7.622|-7.580
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00185,0,-7.47841,-7.1974,9,-7.478|-7.414|-7.277|-7.223|-7.193|-7.173|-7.048|-7.014|-6.955
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00186,0,-9.41997,-9.1768,9,-9.420|-9.340|-9.284|-9.239|-9.197|-9.171|-9.155|-8.933|-8.852
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00187,0,-6.02358,-5.8559,9,-6.024|-5.992|-5.911|-5.835|-5.834|-5.790|-5.788|-5.766|-5.763
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00188,0,-7.88837,-7.5888,9,-7.888|-7.844|-7.790|-7.732|-7.587|-7.477|-7.409|-7.308|-7.265
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00189,0,-8.31138,-8.0754,9,-8.311|-8.300|-8.189|-8.115|-8.100|-7.941|-7.935|-7.909|-7.879
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00190,0,-9.11276,-8.566,9,-9.113|-8.898|-8.629|-8.543|-8.476|-8.432|-8.347|-8.344|-8.312
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00191,0,-6.84237,-6.5248,9,-6.842|-6.657|-6.602|-6.559|-6.488|-6.434|-6.432|-6.420|-6.289
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00192,0,-7.48789,-7.2731,9,-7.488|-7.383|-7.371|-7.301|-7.298|-7.270|-7.221|-7.083|-7.042
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00193,0,-8.64841,-8.2411,9,-8.648|-8.647|-8.328|-8.314|-8.114|-8.038|-8.037|-8.026|-8.018
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00194,0,-8.13311,-7.744,9,-8.133|-8.077|-7.959|-7.939|-7.841|-7.654|-7.520|-7.308|-7.264
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00195,0,-7.13338,-6.8228,9,-7.133|-7.045|-6.896|-6.849|-6.778|-6.737|-6.721|-6.683|-6.562
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00196,0,-9.45117,-8.9927,9,-9.451|-9.374|-9.030|-8.916|-8.910|-8.908|-8.841|-8.762|-8.741
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00197,0,-7.5515,-7.2604,9,-7.551|-7.439|-7.356|-7.313|-7.305|-7.235|-7.117|-7.067|-6.959
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00198,0,-8.32422,-7.9522,9,-8.324|-8.032|-8.009|-8.005|-7.992|-7.858|-7.814|-7.781|-7.755
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00199,0,-6.74258,-6.5164,9,-6.743|-6.687|-6.670|-6.499|-6.497|-6.492|-6.401|-6.342|-6.318
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00200,0,-7.59221,-7.2561,9,-7.592|-7.442|-7.348|-7.342|-7.282|-7.168|-7.083|-7.033|-7.015
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00201,0,-8.64722,-8.4855,9,-8.647|-8.606|-8.569|-8.508|-8.491|-8.478|-8.439|-8.378|-8.253
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00202,0,-6.96943,-6.6983,9,-6.969|-6.820|-6.816|-6.774|-6.755|-6.671|-6.591|-6.468|-6.418
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00203,0,-8.3389,-8.008,9,-8.339|-8.221|-8.200|-8.185|-8.006|-7.896|-7.813|-7.713|-7.699
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00204,0,-6.38592,-6.1957,9,-6.386|-6.352|-6.333|-6.261|-6.242|-6.198|-6.109|-5.991|-5.889
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00205,0,-6.78387,-6.6098,9,-6.784|-6.700|-6.674|-6.594|-6.552|-6.552|-6.547|-6.546|-6.540
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00206,0,-8.16851,-7.8685,9,-8.169|-8.116|-8.006|-7.818|-7.805|-7.781|-7.742|-7.730|-7.652
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00207,0,-7.41612,-7.1543,9,-7.416|-7.364|-7.168|-7.165|-7.140|-7.069|-7.054|-7.008|-7.004
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00208,0,-9.25911,-8.5579,9,-9.259|-8.724|-8.679|-8.642|-8.476|-8.451|-8.387|-8.257|-8.148
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00209,0,-7.31183,-7.1269,9,-7.312|-7.231|-7.222|-7.198|-7.195|-7.065|-7.027|-6.959|-6.933
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00210,0,-9.04529,-8.314,9,-9.045|-8.607|-8.576|-8.434|-8.151|-8.116|-8.000|-7.948|-7.947
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00211,0,-7.7023,-7.2692,9,-7.702|-7.332|-7.309|-7.289|-7.256|-7.244|-7.191|-7.160|-6.939
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00212,0,-7.52585,-7.0691,9,-7.526|-7.416|-7.302|-7.016|-6.916|-6.887|-6.877|-6.864|-6.817
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00213,0,-7.61391,-7.3044,9,-7.614|-7.475|-7.397|-7.371|-7.364|-7.247|-7.198|-7.072|-7.002
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00214,0,-8.52944,-8.1522,9,-8.529|-8.437|-8.216|-8.204|-8.187|-8.017|-7.973|-7.905|-7.901
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00215,0,-8.65285,-8.2779,9,-8.653|-8.618|-8.520|-8.471|-8.230|-8.221|-7.979|-7.905|-7.904
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00216,0,-9.1654,-8.662,9,-9.165|-9.137|-8.658|-8.653|-8.641|-8.492|-8.448|-8.402|-8.361
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00217,0,-7.36294,-7.1241,9,-7.363|-7.175|-7.162|-7.132|-7.117|-7.096|-7.061|-7.016|-6.996
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00218,0,-8.45967,-8.1693,9,-8.460|-8.340|-8.241|-8.214|-8.202|-8.109|-8.031|-7.971|-7.955
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00219,0,-7.75634,-7.546,9,-7.756|-7.652|-7.609|-7.587|-7.530|-7.465|-7.443|-7.442|-7.429
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00220,0,-8.14806,-7.8806,9,-8.148|-8.067|-8.000|-7.895|-7.889|-7.794|-7.737|-7.702|-7.692
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00221,0,-8.32945,-7.7823,9,-8.329|-8.110|-8.000|-7.822|-7.785|-7.771|-7.562|-7.350|-7.311
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00222,0,-8.57097,-8.2607,9,-8.571|-8.485|-8.309|-8.229|-8.221|-8.177|-8.141|-8.114|-8.098
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00223,0,-8.45513,-8.0373,9,-8.455|-8.326|-8.318|-8.265|-8.178|-8.137|-7.627|-7.615|-7.413
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00224,0,-6.10791,-5.9937,9,-6.108|-6.068|-6.039|-5.983|-5.975|-5.965|-5.963|-5.929|-5.913
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00225,0,-7.41346,-7.2795,9,-7.413|-7.352|-7.342|-7.317|-7.241|-7.237|-7.212|-7.202|-7.199
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00226,0,-8.04858,-7.666,9,-8.049|-7.834|-7.753|-7.737|-7.574|-7.562|-7.531|-7.500|-7.455
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00227,0,-4.30452,-4.1616,9,-4.305|-4.280|-4.264|-4.222|-4.197|-4.173|-4.028|-4.009|-3.978
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00228,0,-7.5141,-6.8634,9,-7.514|-7.170|-7.024|-6.820|-6.767|-6.747|-6.726|-6.626|-6.377
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00229,0,-7.01283,-6.6785,9,-7.013|-6.964|-6.922|-6.736|-6.675|-6.570|-6.445|-6.415|-6.367
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00230,0,-8.20467,-7.9573,9,-8.205|-8.060|-8.034|-8.029|-7.943|-7.905|-7.902|-7.784|-7.753
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00231,0,-8.70766,-8.242,9,-8.708|-8.315|-8.238|-8.213|-8.206|-8.203|-8.180|-8.155|-7.960
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00232,0,-7.5802,-7.3619,9,-7.580|-7.509|-7.495|-7.362|-7.341|-7.338|-7.294|-7.186|-7.151
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00233,0,-7.81404,-7.6945,9,-7.814|-7.782|-7.769|-7.736|-7.667|-7.656|-7.626|-7.609|-7.591
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00234,0,-7.82216,-7.53,9,-7.822|-7.655|-7.633|-7.583|-7.580|-7.464|-7.394|-7.353|-7.286
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00235,0,-6.48463,-6.3309,9,-6.485|-6.449|-6.448|-6.353|-6.319|-6.283|-6.262|-6.242|-6.137
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00236,0,-7.87072,-7.6236,9,-7.871|-7.751|-7.698|-7.618|-7.583|-7.575|-7.520|-7.505|-7.493
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00237,0,-8.53334,-8.0251,9,-8.533|-8.159|-8.136|-8.038|-7.943|-7.936|-7.848|-7.830|-7.802
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00238,0,-7.78269,-7.4055,9,-7.783|-7.697|-7.369|-7.356|-7.303|-7.300|-7.294|-7.274|-7.273
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00239,0,-7.62796,-7.2654,9,-7.628|-7.475|-7.452|-7.319|-7.314|-7.175|-7.101|-6.967|-6.957
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00240,0,-8.60832,-8.2215,9,-8.608|-8.541|-8.423|-8.283|-8.098|-8.073|-8.006|-7.986|-7.976
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00241,0,-7.96581,-7.6121,9,-7.966|-7.919|-7.849|-7.665|-7.558|-7.513|-7.368|-7.357|-7.313
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00242,0,-7.01255,-6.6734,9,-7.013|-6.806|-6.775|-6.755|-6.585|-6.543|-6.540|-6.527|-6.518
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00243,0,-8.2134,-8.0832,9,-8.213|-8.191|-8.176|-8.098|-8.081|-8.018|-8.014|-8.006|-7.951
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00244,0,-8.49199,-8.0605,9,-8.492|-8.348|-8.105|-8.023|-8.001|-7.984|-7.930|-7.832|-7.829
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00245,0,-7.67383,-7.4017,9,-7.674|-7.504|-7.498|-7.438|-7.424|-7.370|-7.315|-7.284|-7.108
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00246,0,-8.09495,-7.7239,9,-8.095|-8.076|-7.731|-7.680|-7.631|-7.613|-7.580|-7.569|-7.538
+terra_1csl_vina_s1,TERRA,1CSL,vina,1,DECOY receptor control,L00247,0,-6.11973,-5.6831,9,-6.120|-5.771|-5.693|-5.672|-5.632|-5.591|-5.569|-5.563|-5.538
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00000,1,-6.44116,-5.9982,9,-6.441|-6.172|-6.026|-5.982|-5.931|-5.927|-5.901|-5.817|-5.787
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00001,1,-7.34337,-6.8483,9,-7.343|-7.044|-6.863|-6.767|-6.762|-6.751|-6.739|-6.732|-6.633
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00002,1,-6.58219,-5.9305,9,-6.582|-6.380|-5.974|-5.958|-5.921|-5.847|-5.697|-5.637|-5.379
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00003,1,-7.90529,-7.5197,9,-7.905|-7.892|-7.875|-7.703|-7.660|-7.239|-7.177|-7.121|-7.106
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00004,1,-7.47134,-6.7427,9,-7.471|-6.978|-6.767|-6.749|-6.644|-6.607|-6.543|-6.509|-6.416
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00005,1,-7.50789,-6.9974,9,-7.508|-7.234|-7.167|-7.159|-7.082|-6.854|-6.831|-6.629|-6.512
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00006,1,-7.43474,-6.5567,9,-7.435|-6.851|-6.473|-6.470|-6.468|-6.440|-6.366|-6.299|-6.207
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00007,1,-6.22605,-5.7722,9,-6.226|-6.161|-5.942|-5.819|-5.683|-5.637|-5.547|-5.492|-5.442
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00008,1,-6.9551,-6.5414,9,-6.955|-6.733|-6.643|-6.640|-6.409|-6.389|-6.388|-6.385|-6.330
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00009,1,-9.57104,-8.456,9,-9.571|-8.685|-8.684|-8.490|-8.284|-8.281|-8.234|-7.987|-7.887
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00010,1,-7.44646,-6.7563,9,-7.446|-7.022|-6.985|-6.698|-6.565|-6.548|-6.539|-6.509|-6.496
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00011,1,-7.05142,-6.6926,9,-7.051|-7.046|-6.953|-6.865|-6.654|-6.595|-6.465|-6.303|-6.300
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00012,1,-6.91791,-6.3028,9,-6.918|-6.833|-6.682|-6.544|-6.062|-6.055|-5.978|-5.851|-5.804
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00013,1,-7.34267,-6.945,9,-7.343|-7.324|-7.200|-7.161|-6.761|-6.725|-6.677|-6.660|-6.653
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00014,1,-6.64109,-6.3503,9,-6.641|-6.549|-6.541|-6.436|-6.288|-6.238|-6.161|-6.154|-6.145
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00015,1,-7.57138,-7.1371,9,-7.571|-7.279|-7.222|-7.169|-7.157|-7.096|-7.035|-6.870|-6.835
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00016,1,-8.83086,-7.9122,9,-8.831|-8.767|-8.083|-7.982|-7.920|-7.596|-7.355|-7.350|-7.326
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00017,1,-7.84159,-7.1572,9,-7.842|-7.677|-7.540|-7.102|-6.997|-6.965|-6.811|-6.742|-6.739
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00018,1,-7.72708,-7.3689,9,-7.727|-7.551|-7.443|-7.436|-7.332|-7.279|-7.225|-7.203|-7.124
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00019,1,-5.52036,-4.7323,9,-5.520|-4.914|-4.827|-4.708|-4.641|-4.636|-4.510|-4.428|-4.407
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00020,1,-7.27522,-6.8989,9,-7.275|-7.015|-7.000|-6.899|-6.885|-6.870|-6.852|-6.660|-6.635
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00021,1,-6.6857,-6.256,9,-6.686|-6.571|-6.402|-6.302|-6.154|-6.123|-6.076|-6.026|-5.966
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00022,1,-6.52224,-5.9629,9,-6.522|-6.398|-6.201|-6.058|-5.871|-5.734|-5.699|-5.639|-5.545
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00023,1,-6.98738,-6.3172,9,-6.987|-6.703|-6.626|-6.256|-6.224|-6.111|-6.060|-5.948|-5.940
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00024,1,-5.60239,-5.311,9,-5.602|-5.549|-5.542|-5.395|-5.282|-5.275|-5.126|-5.032|-4.996
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00025,1,-7.69698,-6.9095,9,-7.697|-7.406|-6.996|-6.858|-6.804|-6.725|-6.673|-6.547|-6.479
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00026,1,-6.91825,-6.2821,9,-6.918|-6.761|-6.518|-6.431|-6.338|-6.249|-5.877|-5.838|-5.609
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00027,1,-7.57084,-7.2581,9,-7.571|-7.516|-7.322|-7.247|-7.161|-7.147|-7.141|-7.122|-7.096
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00028,1,-6.88836,-6.447,9,-6.888|-6.815|-6.810|-6.496|-6.358|-6.346|-6.278|-6.124|-5.907
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00029,1,-5.88796,-5.5635,9,-5.888|-5.867|-5.697|-5.601|-5.599|-5.425|-5.411|-5.313|-5.269
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00030,1,-7.0366,-6.6198,9,-7.037|-6.889|-6.766|-6.732|-6.643|-6.458|-6.359|-6.355|-6.340
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00031,1,-5.76809,-5.4621,9,-5.768|-5.742|-5.566|-5.541|-5.541|-5.253|-5.252|-5.248|-5.247
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00032,1,-6.60739,-5.947,9,-6.607|-6.236|-5.975|-5.932|-5.855|-5.794|-5.746|-5.709|-5.668
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00033,1,-7.74736,-7.2183,9,-7.747|-7.588|-7.372|-7.356|-7.267|-7.205|-6.986|-6.902|-6.541
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00034,1,-7.17117,-6.7247,9,-7.171|-7.017|-7.005|-6.728|-6.662|-6.546|-6.530|-6.479|-6.385
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00035,1,-7.43255,-7.1426,9,-7.433|-7.412|-7.250|-7.193|-7.152|-7.072|-6.963|-6.917|-6.891
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00036,1,-4.9977,-4.5235,9,-4.998|-4.679|-4.624|-4.606|-4.499|-4.448|-4.317|-4.290|-4.250
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00037,1,-6.58284,-6.3159,9,-6.583|-6.564|-6.539|-6.516|-6.258|-6.202|-6.140|-6.031|-6.011
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00038,1,-8.93565,-7.9817,9,-8.936|-8.664|-8.364|-7.954|-7.943|-7.732|-7.632|-7.487|-7.123
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00039,1,-7.17686,-6.629,9,-7.177|-6.917|-6.595|-6.575|-6.551|-6.509|-6.484|-6.440|-6.412
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00040,1,-8.92252,-7.9825,9,-8.923|-8.346|-8.283|-8.004|-7.866|-7.863|-7.724|-7.494|-7.340
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00041,1,-6.34997,-5.7929,9,-6.350|-6.219|-5.856|-5.738|-5.732|-5.634|-5.582|-5.527|-5.498
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00042,1,-7.9096,-7.1403,9,-7.910|-7.406|-7.347|-7.080|-7.058|-7.030|-6.838|-6.820|-6.774
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00043,1,-7.24455,-6.8382,9,-7.245|-6.970|-6.950|-6.822|-6.817|-6.813|-6.692|-6.685|-6.550
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00044,1,-7.42333,-6.7597,9,-7.423|-7.003|-6.973|-6.868|-6.846|-6.526|-6.463|-6.385|-6.349
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00045,1,-7.85382,-6.6249,9,-7.854|-7.720|-6.808|-6.288|-6.280|-6.278|-6.143|-6.127|-6.127
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00046,1,-7.3669,-6.8955,9,-7.367|-7.135|-7.065|-7.033|-6.793|-6.753|-6.722|-6.643|-6.549
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00047,1,-7.86591,-7.2461,9,-7.866|-7.765|-7.484|-7.213|-7.126|-7.023|-7.007|-6.925|-6.805
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00048,1,-6.31983,-5.9509,9,-6.320|-6.101|-6.095|-6.059|-5.979|-5.844|-5.776|-5.696|-5.688
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00049,1,-6.59615,-5.8694,9,-6.596|-6.196|-6.091|-6.039|-5.775|-5.613|-5.566|-5.496|-5.453
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00050,1,-6.51529,-6.1757,9,-6.515|-6.318|-6.220|-6.146|-6.144|-6.110|-6.065|-6.047|-6.016
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00051,1,-7.6251,-6.7508,9,-7.625|-7.192|-6.889|-6.742|-6.683|-6.637|-6.352|-6.329|-6.308
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00052,1,-6.95317,-6.3877,9,-6.953|-6.685|-6.478|-6.383|-6.371|-6.234|-6.221|-6.112|-6.052
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00053,1,-6.7641,-6.4045,9,-6.764|-6.491|-6.421|-6.400|-6.378|-6.310|-6.309|-6.300|-6.266
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00054,1,-4.92586,-4.4519,9,-4.926|-4.606|-4.579|-4.574|-4.372|-4.335|-4.308|-4.225|-4.142
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00055,1,-6.17056,-5.5312,9,-6.171|-5.897|-5.655|-5.610|-5.415|-5.377|-5.305|-5.254|-5.095
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00056,1,-6.16327,-5.6747,9,-6.163|-6.086|-5.803|-5.686|-5.552|-5.536|-5.514|-5.380|-5.353
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00057,1,-7.74643,-7.4047,9,-7.746|-7.560|-7.537|-7.491|-7.465|-7.302|-7.254|-7.152|-7.135
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00058,1,-7.23727,-6.9814,9,-7.237|-7.117|-7.072|-7.065|-6.991|-6.911|-6.869|-6.791|-6.779
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00059,1,-7.00096,-6.5055,9,-7.001|-6.936|-6.814|-6.774|-6.742|-6.419|-6.132|-5.917|-5.814
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00060,1,-6.89742,-6.5491,9,-6.897|-6.865|-6.841|-6.607|-6.517|-6.470|-6.459|-6.252|-6.034
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00061,1,-8.36222,-7.8401,9,-8.362|-8.183|-8.055|-7.950|-7.918|-7.616|-7.531|-7.501|-7.446
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00062,1,-6.54986,-5.7525,9,-6.550|-6.338|-6.111|-5.954|-5.547|-5.367|-5.366|-5.297|-5.242
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00063,1,-8.04995,-7.3459,9,-8.050|-7.963|-7.574|-7.340|-7.270|-7.170|-7.065|-6.861|-6.820
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00064,1,-6.9788,-6.7765,9,-6.979|-6.962|-6.941|-6.911|-6.816|-6.741|-6.620|-6.574|-6.443
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00065,1,-9.45873,-7.8519,9,-9.459|-8.242|-8.043|-7.600|-7.582|-7.568|-7.488|-7.441|-7.245
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00066,1,-8.15061,-7.224,9,-8.151|-7.840|-7.528|-7.204|-6.930|-6.904|-6.848|-6.806|-6.806
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00067,1,-8.67578,-8.2135,9,-8.676|-8.511|-8.498|-8.481|-8.238|-8.103|-7.954|-7.825|-7.635
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00068,1,-8.68534,-8.2084,9,-8.685|-8.579|-8.578|-8.514|-8.076|-8.050|-7.978|-7.729|-7.688
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00069,1,-7.4231,-6.8984,9,-7.423|-7.371|-6.868|-6.852|-6.838|-6.716|-6.701|-6.699|-6.619
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00070,1,-8.34857,-7.8296,9,-8.349|-8.048|-8.031|-7.869|-7.690|-7.689|-7.617|-7.598|-7.576
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00071,1,-8.17954,-7.7023,9,-8.180|-7.814|-7.793|-7.748|-7.675|-7.553|-7.549|-7.521|-7.489
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00072,1,-7.02688,-6.2855,9,-7.027|-6.915|-6.740|-6.450|-6.106|-5.968|-5.837|-5.782|-5.744
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00073,1,-7.69953,-7.2421,9,-7.700|-7.622|-7.432|-7.291|-7.120|-7.117|-7.114|-6.934|-6.849
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00074,1,-8.17787,-6.8902,9,-8.178|-7.438|-7.181|-6.995|-6.635|-6.544|-6.522|-6.260|-6.260
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00075,1,-8.00125,-7.3737,9,-8.001|-7.783|-7.479|-7.447|-7.352|-7.232|-7.167|-7.074|-6.829
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00076,1,-6.99164,-6.7421,9,-6.992|-6.842|-6.815|-6.753|-6.751|-6.695|-6.678|-6.589|-6.565
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00077,1,-8.19931,-7.9277,9,-8.199|-8.199|-8.144|-7.914|-7.879|-7.827|-7.812|-7.785|-7.591
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00078,1,-7.12995,-6.3849,9,-7.130|-6.579|-6.496|-6.351|-6.339|-6.264|-6.156|-6.082|-6.066
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00079,1,-8.42295,-7.9057,9,-8.423|-8.214|-8.133|-7.879|-7.829|-7.813|-7.674|-7.608|-7.576
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00080,1,-6.1538,-5.5983,9,-6.154|-5.726|-5.691|-5.664|-5.642|-5.444|-5.399|-5.382|-5.281
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00081,1,-6.78499,-6.5635,9,-6.785|-6.778|-6.777|-6.581|-6.513|-6.484|-6.436|-6.403|-6.314
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00082,1,-9.39367,-8.3629,9,-9.394|-8.782|-8.646|-8.487|-8.246|-8.072|-8.050|-7.845|-7.744
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00083,1,-6.44079,-6.3059,9,-6.441|-6.358|-6.347|-6.298|-6.284|-6.278|-6.268|-6.240|-6.239
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00084,1,-8.41808,-7.6526,9,-8.418|-7.909|-7.856|-7.653|-7.546|-7.528|-7.478|-7.344|-7.141
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00085,1,-10.35112,-9.4442,9,-10.351|-10.248|-9.546|-9.542|-9.378|-9.116|-8.977|-8.926|-8.913
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00086,0,-6.67376,-6.0069,9,-6.674|-6.612|-6.159|-6.041|-5.872|-5.772|-5.738|-5.663|-5.532
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00087,0,-6.68533,-6.5359,9,-6.685|-6.684|-6.594|-6.577|-6.563|-6.548|-6.432|-6.386|-6.354
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00088,0,-8.804,-7.7524,9,-8.804|-8.049|-7.776|-7.733|-7.679|-7.529|-7.450|-7.396|-7.357
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00089,0,-7.57342,-6.6871,9,-7.573|-7.502|-6.876|-6.547|-6.464|-6.445|-6.319|-6.234|-6.224
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00090,0,-7.56642,-7.1768,9,-7.566|-7.435|-7.372|-7.340|-7.299|-6.978|-6.910|-6.866|-6.824
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00091,0,-7.35442,-6.9475,9,-7.354|-7.314|-7.041|-6.879|-6.845|-6.821|-6.818|-6.783|-6.673
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00092,0,-7.03463,-6.6946,9,-7.035|-6.938|-6.700|-6.689|-6.679|-6.604|-6.569|-6.530|-6.508
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00093,0,-6.21581,-6.0379,9,-6.216|-6.206|-6.185|-6.155|-5.963|-5.949|-5.946|-5.867|-5.854
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00094,0,-6.92345,-6.263,9,-6.923|-6.896|-6.406|-6.264|-6.043|-6.004|-5.957|-5.957|-5.916
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00095,0,-7.42828,-6.4253,9,-7.428|-6.950|-6.811|-6.502|-6.481|-6.063|-5.984|-5.832|-5.776
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00096,0,-7.05499,-6.619,9,-7.055|-6.927|-6.871|-6.757|-6.628|-6.435|-6.376|-6.280|-6.243
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00097,0,-6.98455,-6.8496,9,-6.985|-6.974|-6.934|-6.916|-6.863|-6.797|-6.776|-6.737|-6.665
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00098,0,-7.36039,-6.9963,9,-7.360|-7.296|-7.237|-7.080|-6.940|-6.898|-6.796|-6.719|-6.640
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00099,0,-8.34979,-7.8475,9,-8.350|-8.262|-8.065|-7.869|-7.721|-7.691|-7.681|-7.631|-7.358
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00100,0,-7.1715,-6.483,9,-7.171|-6.986|-6.903|-6.455|-6.438|-6.199|-6.111|-6.072|-6.012
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00101,0,-6.5606,-6.223,9,-6.561|-6.539|-6.313|-6.218|-6.206|-6.152|-6.032|-6.021|-5.965
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00102,0,-7.81379,-7.4894,9,-7.814|-7.762|-7.706|-7.558|-7.537|-7.335|-7.293|-7.270|-7.131
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00103,0,-6.7439,-6.0385,9,-6.744|-6.332|-6.062|-6.030|-5.898|-5.889|-5.883|-5.803|-5.707
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00104,0,-6.80367,-6.3573,9,-6.804|-6.791|-6.538|-6.515|-6.272|-6.213|-6.088|-5.999|-5.996
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00105,0,-7.19884,-6.7181,9,-7.199|-7.036|-6.867|-6.712|-6.688|-6.606|-6.479|-6.451|-6.425
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00106,0,-7.36422,-6.573,9,-7.364|-6.762|-6.672|-6.614|-6.540|-6.502|-6.325|-6.263|-6.115
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00107,0,-6.64645,-5.992,9,-6.646|-6.156|-6.068|-6.056|-6.017|-5.896|-5.761|-5.725|-5.602
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00108,0,-8.21124,-7.198,9,-8.211|-7.260|-7.167|-7.116|-7.055|-7.024|-6.994|-6.980|-6.975
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00109,0,-8.16169,-6.8907,9,-8.162|-7.597|-7.124|-6.961|-6.610|-6.550|-6.524|-6.253|-6.235
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00110,0,-8.35442,-7.2018,9,-8.354|-7.494|-7.383|-7.190|-7.007|-6.904|-6.875|-6.809|-6.799
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00111,0,-8.40512,-7.5921,9,-8.405|-8.147|-7.768|-7.598|-7.377|-7.344|-7.302|-7.288|-7.099
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00112,0,-5.62301,-5.2633,9,-5.623|-5.473|-5.281|-5.225|-5.208|-5.181|-5.170|-5.115|-5.094
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00113,0,-8.30098,-7.1041,9,-8.301|-7.587|-7.207|-7.107|-6.934|-6.872|-6.738|-6.679|-6.512
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00114,0,-6.09243,-5.8555,9,-6.092|-6.053|-5.934|-5.914|-5.894|-5.800|-5.729|-5.661|-5.621
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00115,0,-8.00074,-7.5642,9,-8.001|-7.659|-7.655|-7.615|-7.611|-7.436|-7.385|-7.370|-7.346
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00116,0,-7.81601,-7.3469,9,-7.816|-7.684|-7.446|-7.362|-7.314|-7.308|-7.185|-7.137|-6.869
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00117,0,-7.04518,-6.6764,9,-7.045|-6.844|-6.828|-6.674|-6.605|-6.596|-6.588|-6.535|-6.372
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00118,0,-7.48672,-6.9429,9,-7.487|-7.250|-7.226|-6.937|-6.929|-6.807|-6.775|-6.563|-6.512
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00119,0,-8.28058,-7.9094,9,-8.281|-8.205|-8.076|-7.913|-7.904|-7.871|-7.840|-7.618|-7.477
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00120,0,-8.06906,-7.5918,9,-8.069|-7.970|-7.840|-7.810|-7.539|-7.417|-7.292|-7.250|-7.139
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00121,0,-6.51637,-6.1139,9,-6.516|-6.493|-6.319|-6.266|-5.934|-5.930|-5.903|-5.889|-5.775
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00122,0,-7.90029,-7.124,9,-7.900|-7.725|-7.648|-7.410|-7.178|-6.610|-6.587|-6.580|-6.477
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00123,0,-8.74868,-7.8286,9,-8.749|-8.428|-8.168|-7.822|-7.627|-7.563|-7.397|-7.378|-7.327
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00124,0,-7.7148,-6.7556,9,-7.715|-7.231|-6.920|-6.831|-6.654|-6.644|-6.329|-6.290|-6.187
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00125,0,-5.35672,-4.8048,9,-5.357|-5.279|-5.104|-4.843|-4.743|-4.714|-4.572|-4.383|-4.248
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00126,0,-6.67586,-5.8682,9,-6.676|-6.514|-6.125|-6.017|-5.602|-5.544|-5.521|-5.461|-5.355
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00127,0,-7.00576,-6.7464,9,-7.006|-6.969|-6.915|-6.841|-6.817|-6.743|-6.535|-6.456|-6.435
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00128,0,-6.97981,-6.7596,9,-6.980|-6.941|-6.836|-6.823|-6.809|-6.673|-6.673|-6.640|-6.462
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00129,0,-7.74415,-6.8418,9,-7.744|-7.315|-7.168|-7.031|-6.720|-6.617|-6.364|-6.320|-6.297
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00130,0,-8.28553,-7.6532,9,-8.286|-7.820|-7.746|-7.674|-7.538|-7.523|-7.498|-7.477|-7.317
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00131,0,-8.36423,-7.5259,9,-8.364|-7.974|-7.616|-7.579|-7.417|-7.258|-7.237|-7.184|-7.103
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00132,0,-7.93365,-6.9522,9,-7.934|-7.539|-7.399|-7.007|-6.726|-6.676|-6.568|-6.477|-6.243
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00133,0,-7.24771,-6.6907,9,-7.248|-7.132|-6.783|-6.704|-6.647|-6.543|-6.520|-6.347|-6.292
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00134,0,-6.64306,-6.3124,9,-6.643|-6.579|-6.547|-6.433|-6.299|-6.131|-6.121|-6.029|-6.028
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00135,0,-6.4076,-5.9229,9,-6.408|-6.315|-6.202|-6.174|-5.968|-5.712|-5.536|-5.516|-5.476
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00136,0,-7.48274,-7.0666,9,-7.483|-7.394|-7.104|-6.991|-6.968|-6.947|-6.925|-6.904|-6.885
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00137,0,-7.36668,-7.0462,9,-7.367|-7.351|-7.326|-7.233|-7.147|-6.875|-6.714|-6.711|-6.692
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00138,0,-7.14122,-6.8003,9,-7.141|-7.066|-6.922|-6.785|-6.734|-6.718|-6.643|-6.616|-6.576
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00139,0,-6.03824,-5.7791,9,-6.038|-5.991|-5.943|-5.929|-5.792|-5.681|-5.660|-5.523|-5.453
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00140,0,-7.34768,-6.6516,9,-7.348|-7.001|-6.756|-6.698|-6.545|-6.524|-6.461|-6.274|-6.258
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00141,0,-6.61632,-6.0775,9,-6.616|-6.408|-6.113|-6.065|-6.032|-5.966|-5.872|-5.828|-5.797
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00142,0,-7.19936,-6.9371,9,-7.199|-7.131|-7.049|-6.994|-6.969|-6.806|-6.784|-6.773|-6.729
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00143,0,-6.74129,-6.5431,9,-6.741|-6.697|-6.625|-6.580|-6.578|-6.572|-6.464|-6.408|-6.223
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00144,0,-6.43068,-5.9371,9,-6.431|-6.102|-5.990|-5.988|-5.868|-5.794|-5.789|-5.743|-5.729
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00145,0,-6.51053,-6.2061,9,-6.511|-6.305|-6.247|-6.194|-6.175|-6.169|-6.109|-6.077|-6.067
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00146,0,-7.43943,-6.9361,9,-7.439|-7.255|-7.125|-6.966|-6.816|-6.796|-6.714|-6.700|-6.612
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00147,0,-7.77922,-7.2998,9,-7.779|-7.563|-7.479|-7.377|-7.258|-7.239|-7.152|-6.957|-6.893
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00148,0,-6.93347,-6.5089,9,-6.933|-6.884|-6.601|-6.561|-6.538|-6.513|-6.202|-6.177|-6.169
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00149,0,-6.0311,-5.7204,9,-6.031|-5.941|-5.936|-5.780|-5.762|-5.569|-5.546|-5.473|-5.447
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00150,0,-8.87072,-7.6495,9,-8.871|-8.060|-7.676|-7.614|-7.499|-7.349|-7.283|-7.260|-7.235
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00151,0,-6.60654,-6.4905,9,-6.607|-6.599|-6.541|-6.495|-6.491|-6.475|-6.438|-6.411|-6.357
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00152,0,-7.21695,-6.554,9,-7.217|-6.669|-6.629|-6.567|-6.449|-6.446|-6.387|-6.311|-6.310
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00153,0,-6.01513,-5.3944,9,-6.015|-5.694|-5.635|-5.308|-5.304|-5.264|-5.220|-5.083|-5.027
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00154,0,-6.81802,-6.4913,9,-6.818|-6.641|-6.608|-6.560|-6.391|-6.382|-6.381|-6.348|-6.293
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00155,0,-7.95058,-7.5878,9,-7.951|-7.943|-7.873|-7.595|-7.551|-7.444|-7.331|-7.312|-7.291
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00156,0,-7.781,-6.8933,9,-7.781|-7.395|-7.250|-6.977|-6.629|-6.626|-6.540|-6.431|-6.411
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00157,0,-7.62486,-6.6967,9,-7.625|-7.038|-6.776|-6.717|-6.582|-6.575|-6.367|-6.332|-6.257
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00158,0,-6.85976,-6.4185,9,-6.860|-6.611|-6.460|-6.375|-6.346|-6.327|-6.289|-6.249|-6.249
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00159,0,-7.49782,-6.9814,9,-7.498|-7.339|-7.282|-7.124|-6.894|-6.870|-6.738|-6.680|-6.408
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00160,0,-8.36556,-7.4357,9,-8.366|-7.754|-7.560|-7.386|-7.270|-7.238|-7.182|-7.092|-7.074
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00161,0,-6.67496,-6.3384,9,-6.675|-6.483|-6.357|-6.310|-6.306|-6.306|-6.216|-6.201|-6.192
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00162,0,-7.70012,-7.3246,9,-7.700|-7.687|-7.500|-7.353|-7.284|-7.242|-7.189|-7.157|-6.809
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00163,0,-7.79843,-7.2841,9,-7.798|-7.499|-7.487|-7.410|-7.360|-7.194|-7.061|-6.914|-6.834
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00164,0,-7.31634,-7.0596,9,-7.316|-7.271|-7.260|-7.247|-7.096|-6.931|-6.890|-6.858|-6.668
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00165,0,-8.16406,-7.6007,9,-8.164|-7.882|-7.836|-7.609|-7.463|-7.451|-7.409|-7.324|-7.267
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00166,0,-6.38241,-6.2119,9,-6.382|-6.368|-6.290|-6.273|-6.168|-6.161|-6.109|-6.104|-6.051
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00167,0,-7.14962,-6.4771,9,-7.150|-6.755|-6.592|-6.530|-6.412|-6.273|-6.269|-6.224|-6.089
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00168,0,-7.12144,-6.589,9,-7.121|-6.911|-6.870|-6.827|-6.628|-6.344|-6.261|-6.211|-6.127
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00169,0,-7.69418,-6.8452,9,-7.694|-7.434|-6.979|-6.886|-6.577|-6.563|-6.510|-6.493|-6.470
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00170,0,-6.92727,-6.4413,9,-6.927|-6.670|-6.576|-6.475|-6.464|-6.371|-6.314|-6.129|-6.045
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00171,0,-9.02574,-8.4892,9,-9.026|-8.732|-8.686|-8.613|-8.468|-8.437|-8.307|-8.105|-8.028
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00172,0,-8.02271,-7.3622,9,-8.023|-7.844|-7.651|-7.442|-7.268|-7.106|-6.994|-6.979|-6.953
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00173,0,-6.95077,-6.6055,9,-6.951|-6.750|-6.671|-6.668|-6.525|-6.521|-6.493|-6.447|-6.425
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00174,0,-7.6653,-6.9777,9,-7.665|-7.342|-7.034|-6.948|-6.846|-6.778|-6.743|-6.743|-6.700
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00175,0,-6.38994,-5.7726,9,-6.390|-6.166|-6.074|-5.914|-5.672|-5.631|-5.456|-5.406|-5.245
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00176,0,-6.67812,-6.0586,9,-6.678|-6.187|-6.137|-6.019|-5.959|-5.924|-5.922|-5.884|-5.818
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00177,0,-7.06521,-6.3553,9,-7.065|-6.947|-6.399|-6.253|-6.246|-6.162|-6.111|-6.034|-5.979
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00178,0,-9.33156,-8.0671,9,-9.332|-8.223|-8.067|-7.963|-7.948|-7.819|-7.788|-7.755|-7.710
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00179,0,-6.59799,-6.2018,9,-6.598|-6.269|-6.266|-6.242|-6.239|-6.185|-6.096|-6.019|-5.904
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00180,0,-7.02528,-6.4626,9,-7.025|-6.726|-6.636|-6.532|-6.331|-6.269|-6.246|-6.201|-6.198
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00181,0,-7.33669,-6.9879,9,-7.337|-7.219|-7.176|-7.049|-6.980|-6.847|-6.821|-6.742|-6.721
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00182,0,-7.77809,-7.4632,9,-7.778|-7.715|-7.663|-7.566|-7.497|-7.347|-7.257|-7.183|-7.162
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00183,0,-7.2023,-6.7911,9,-7.202|-7.152|-6.903|-6.849|-6.734|-6.629|-6.600|-6.577|-6.474
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00184,0,-8.35468,-8.0283,9,-8.355|-8.295|-8.194|-8.136|-8.033|-7.940|-7.870|-7.767|-7.664
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00185,0,-7.19491,-6.7919,9,-7.195|-7.174|-7.095|-7.017|-6.824|-6.661|-6.589|-6.301|-6.271
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00186,0,-8.65429,-7.492,9,-8.654|-8.343|-7.607|-7.536|-7.320|-7.168|-7.046|-6.937|-6.817
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00187,0,-8.45791,-7.1232,9,-8.458|-7.422|-7.195|-6.992|-6.848|-6.841|-6.834|-6.776|-6.743
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00188,0,-8.93923,-7.769,9,-8.939|-7.940|-7.723|-7.668|-7.643|-7.526|-7.520|-7.485|-7.477
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00189,0,-8.44188,-7.9643,9,-8.442|-8.221|-8.132|-8.031|-7.883|-7.845|-7.781|-7.689|-7.655
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00190,0,-8.23553,-7.8992,9,-8.236|-8.216|-8.144|-8.123|-7.879|-7.769|-7.761|-7.651|-7.313
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00191,0,-7.49198,-6.5048,9,-7.492|-6.950|-6.908|-6.710|-6.166|-6.129|-6.124|-6.102|-5.961
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00192,0,-6.65138,-6.2224,9,-6.651|-6.494|-6.389|-6.142|-6.100|-6.084|-6.080|-6.035|-6.027
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00193,0,-7.8591,-7.1016,9,-7.859|-7.419|-7.169|-7.156|-6.938|-6.911|-6.901|-6.822|-6.738
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00194,0,-7.67591,-7.0667,9,-7.676|-7.232|-7.023|-7.011|-6.977|-6.969|-6.911|-6.908|-6.894
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00195,0,-7.25586,-6.9588,9,-7.256|-7.245|-7.132|-7.055|-6.968|-6.919|-6.732|-6.687|-6.634
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00196,0,-7.74704,-7.3393,9,-7.747|-7.613|-7.404|-7.347|-7.337|-7.291|-7.234|-7.200|-6.882
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00197,0,-8.13798,-7.6572,9,-8.138|-8.079|-7.948|-7.924|-7.719|-7.701|-7.183|-7.177|-7.045
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00198,0,-6.80698,-6.1396,9,-6.807|-6.367|-6.338|-6.204|-6.042|-5.973|-5.886|-5.881|-5.759
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00199,0,-7.208,-6.9052,9,-7.208|-7.029|-7.002|-6.964|-6.936|-6.875|-6.800|-6.732|-6.601
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00200,0,-9.08229,-7.5724,9,-9.082|-8.463|-8.064|-7.263|-7.111|-7.088|-7.085|-7.063|-6.933
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00201,0,-8.02025,-7.4536,9,-8.020|-7.816|-7.489|-7.436|-7.323|-7.303|-7.280|-7.228|-7.188
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00202,0,-7.76227,-7.5545,9,-7.762|-7.633|-7.628|-7.583|-7.559|-7.544|-7.535|-7.510|-7.237
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00203,0,-7.73847,-7.2501,9,-7.738|-7.446|-7.384|-7.340|-7.198|-7.191|-7.114|-7.033|-6.806
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00204,0,-8.54341,-6.9313,9,-8.543|-7.581|-7.255|-6.854|-6.663|-6.516|-6.487|-6.372|-6.111
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00205,0,-6.68935,-6.3358,9,-6.689|-6.524|-6.521|-6.364|-6.263|-6.225|-6.196|-6.151|-6.089
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00206,0,-6.93942,-6.7685,9,-6.939|-6.913|-6.907|-6.844|-6.814|-6.779|-6.685|-6.531|-6.504
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00207,0,-8.81383,-8.3467,9,-8.814|-8.601|-8.497|-8.415|-8.367|-8.175|-8.159|-8.046|-8.045
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00208,0,-6.79807,-6.3071,9,-6.798|-6.355|-6.355|-6.339|-6.238|-6.199|-6.176|-6.162|-6.143
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00209,0,-6.9027,-6.6539,9,-6.903|-6.773|-6.766|-6.700|-6.672|-6.583|-6.555|-6.528|-6.407
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00210,0,-8.14388,-7.104,9,-8.144|-7.224|-7.218|-7.104|-6.878|-6.854|-6.847|-6.836|-6.830
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00211,0,-7.09325,-6.3847,9,-7.093|-6.850|-6.665|-6.490|-6.159|-6.094|-6.045|-6.043|-6.023
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00212,0,-8.68321,-8.0518,9,-8.683|-8.221|-8.088|-8.086|-8.059|-8.016|-7.926|-7.755|-7.632
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00213,0,-9.12334,-7.9417,9,-9.123|-8.295|-8.143|-7.920|-7.638|-7.608|-7.601|-7.585|-7.562
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00214,0,-7.06393,-6.7061,9,-7.064|-6.930|-6.882|-6.785|-6.685|-6.678|-6.476|-6.433|-6.422
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00215,0,-8.25825,-7.7957,9,-8.258|-8.103|-7.963|-7.775|-7.757|-7.623|-7.597|-7.588|-7.497
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00216,0,-6.93319,-6.4151,9,-6.933|-6.900|-6.376|-6.374|-6.329|-6.323|-6.274|-6.198|-6.027
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00217,0,-6.82499,-6.4318,9,-6.825|-6.693|-6.513|-6.476|-6.351|-6.334|-6.279|-6.229|-6.186
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00218,0,-8.00084,-7.409,9,-8.001|-7.720|-7.526|-7.443|-7.306|-7.285|-7.190|-7.185|-7.026
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00219,0,-7.81288,-6.9755,9,-7.813|-7.142|-6.982|-6.980|-6.841|-6.798|-6.795|-6.748|-6.680
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00220,0,-7.76548,-7.3078,9,-7.765|-7.503|-7.448|-7.297|-7.244|-7.212|-7.120|-7.101|-7.080
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00221,0,-8.57441,-7.8695,9,-8.574|-8.232|-8.193|-7.902|-7.790|-7.693|-7.550|-7.534|-7.358
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00222,0,-6.58698,-6.266,9,-6.587|-6.382|-6.295|-6.265|-6.223|-6.184|-6.174|-6.144|-6.140
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00223,0,-7.10636,-6.653,9,-7.106|-6.845|-6.692|-6.633|-6.587|-6.558|-6.506|-6.474|-6.474
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00224,0,-7.01854,-6.5536,9,-7.019|-6.750|-6.692|-6.581|-6.542|-6.479|-6.371|-6.314|-6.235
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00225,0,-7.83006,-7.1556,9,-7.830|-7.500|-7.431|-7.241|-7.039|-6.984|-6.824|-6.818|-6.733
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00226,0,-7.51237,-7.0233,9,-7.512|-7.385|-7.184|-6.952|-6.912|-6.911|-6.819|-6.814|-6.720
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00227,0,-7.44374,-7.0642,9,-7.444|-7.326|-7.321|-7.083|-6.972|-6.935|-6.919|-6.808|-6.770
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00228,0,-7.50921,-7.2025,9,-7.509|-7.437|-7.307|-7.194|-7.151|-7.097|-7.076|-7.053|-6.998
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00229,0,-7.97457,-7.4069,9,-7.975|-7.730|-7.610|-7.579|-7.399|-7.296|-7.119|-7.021|-6.935
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00230,0,-6.96517,-6.5641,9,-6.965|-6.831|-6.805|-6.704|-6.682|-6.327|-6.287|-6.277|-6.199
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00231,0,-5.89482,-5.7018,9,-5.895|-5.837|-5.795|-5.736|-5.717|-5.713|-5.638|-5.555|-5.429
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00232,0,-7.17434,-6.8102,9,-7.174|-6.972|-6.822|-6.750|-6.748|-6.724|-6.705|-6.699|-6.696
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00233,0,-7.50406,-6.981,9,-7.504|-7.328|-7.277|-6.950|-6.945|-6.816|-6.800|-6.635|-6.574
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00234,0,-7.61892,-7.0533,9,-7.619|-7.591|-7.454|-7.231|-7.044|-6.861|-6.836|-6.447|-6.396
+kras_7x8m_vina_s1,KRAS,7X8M,vina,1,"scope Amendment 2: KRAS scored, redocking-validated receptor",L00235,0,-6.5229,-6.1571,9,-6.523|-6.519|-6.476|-6.359|-6.251|-5.870|-5.837|-5.810|-5.770
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00000,1,-6.14548,-5.7764,9,-6.145|-5.944|-5.804|-5.767|-5.729|-5.703|-5.654|-5.628|-5.613
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00001,1,-8.22082,-7.9526,9,-8.221|-8.083|-8.035|-8.029|-7.950|-7.939|-7.834|-7.777|-7.704
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00002,1,-6.39495,-6.1362,9,-6.395|-6.385|-6.351|-6.103|-6.088|-6.056|-6.037|-5.919|-5.892
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00003,1,-8.42016,-8.2538,9,-8.420|-8.365|-8.324|-8.289|-8.205|-8.204|-8.183|-8.176|-8.117
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00004,1,-7.89864,-7.5581,9,-7.899|-7.717|-7.681|-7.513|-7.471|-7.469|-7.469|-7.413|-7.392
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00005,1,-7.57785,-7.3581,9,-7.578|-7.563|-7.545|-7.490|-7.414|-7.365|-7.144|-7.067|-7.058
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00006,1,-6.58396,-6.3788,9,-6.584|-6.530|-6.470|-6.434|-6.370|-6.319|-6.257|-6.239|-6.207
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00007,1,-5.96573,-5.7053,9,-5.966|-5.929|-5.785|-5.710|-5.652|-5.639|-5.611|-5.568|-5.487
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00008,1,-7.73033,-7.3778,9,-7.730|-7.601|-7.449|-7.328|-7.286|-7.256|-7.252|-7.250|-7.248
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00009,1,-8.65054,-8.2274,9,-8.651|-8.584|-8.423|-8.282|-8.104|-8.065|-8.017|-7.974|-7.946
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00010,1,-8.12344,-7.9405,9,-8.123|-8.068|-8.009|-8.005|-7.981|-7.949|-7.841|-7.776|-7.714
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00011,1,-7.87576,-7.4787,9,-7.876|-7.634|-7.510|-7.497|-7.414|-7.394|-7.341|-7.328|-7.315
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00012,1,-7.37138,-7.0921,9,-7.371|-7.188|-7.126|-7.100|-7.081|-7.024|-7.012|-6.969|-6.958
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00013,1,-8.21966,-7.7615,9,-8.220|-8.024|-7.914|-7.836|-7.642|-7.627|-7.624|-7.548|-7.418
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00014,1,-7.99113,-7.7777,9,-7.991|-7.894|-7.850|-7.810|-7.772|-7.767|-7.759|-7.632|-7.524
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00015,1,-7.41107,-6.937,9,-7.411|-7.042|-6.981|-6.948|-6.902|-6.897|-6.869|-6.747|-6.636
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00016,1,-8.22195,-7.6618,9,-8.222|-7.990|-7.868|-7.819|-7.811|-7.468|-7.308|-7.247|-7.223
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00017,1,-7.62437,-7.3623,9,-7.624|-7.468|-7.441|-7.414|-7.392|-7.347|-7.218|-7.203|-7.152
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00018,1,-8.38157,-8.1313,9,-8.382|-8.295|-8.261|-8.254|-8.082|-8.041|-7.991|-7.947|-7.929
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00019,1,-6.30328,-5.9514,9,-6.303|-6.136|-6.112|-6.055|-5.900|-5.861|-5.842|-5.744|-5.609
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00020,1,-7.65766,-7.4483,9,-7.658|-7.650|-7.534|-7.510|-7.435|-7.417|-7.380|-7.370|-7.081
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00021,1,-6.42244,-6.2545,9,-6.422|-6.415|-6.380|-6.338|-6.285|-6.259|-6.237|-5.996|-5.957
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00022,1,-6.11773,-5.9288,9,-6.118|-6.110|-6.078|-6.034|-6.021|-5.973|-5.804|-5.636|-5.585
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00023,1,-6.76477,-6.4853,9,-6.765|-6.729|-6.726|-6.532|-6.474|-6.321|-6.296|-6.270|-6.255
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00024,1,-5.75271,-5.6017,9,-5.753|-5.716|-5.694|-5.609|-5.576|-5.550|-5.527|-5.516|-5.475
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00025,1,-7.37403,-7.0626,9,-7.374|-7.128|-7.119|-7.094|-7.086|-7.026|-6.945|-6.906|-6.886
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00026,1,-6.51772,-6.2303,9,-6.518|-6.339|-6.303|-6.295|-6.269|-6.154|-6.138|-6.091|-5.965
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00027,1,-7.63339,-7.4027,9,-7.633|-7.552|-7.552|-7.410|-7.390|-7.315|-7.289|-7.241|-7.241
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00028,1,-7.15149,-6.6771,9,-7.151|-7.132|-6.714|-6.647|-6.618|-6.523|-6.490|-6.466|-6.352
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00029,1,-7.71514,-7.3213,9,-7.715|-7.459|-7.412|-7.355|-7.332|-7.187|-7.162|-7.162|-7.107
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00030,1,-7.16873,-6.9474,9,-7.169|-7.060|-7.024|-7.002|-6.943|-6.874|-6.857|-6.845|-6.753
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00031,1,-6.15533,-5.731,9,-6.155|-5.986|-5.948|-5.631|-5.616|-5.592|-5.570|-5.554|-5.526
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00032,1,-6.12666,-5.8578,9,-6.127|-5.997|-5.997|-5.942|-5.852|-5.771|-5.719|-5.688|-5.626
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00033,1,-8.20804,-8.0295,9,-8.208|-8.201|-8.127|-8.112|-8.082|-7.996|-7.968|-7.857|-7.714
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00034,1,-7.45511,-7.0639,9,-7.455|-7.362|-7.144|-7.139|-7.081|-6.873|-6.858|-6.855|-6.807
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00035,1,-7.4407,-7.3315,9,-7.441|-7.422|-7.415|-7.366|-7.357|-7.314|-7.243|-7.227|-7.198
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00036,1,-5.0577,-4.9561,9,-5.058|-4.988|-4.979|-4.967|-4.951|-4.933|-4.919|-4.912|-4.899
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00037,1,-7.81622,-7.4579,9,-7.816|-7.566|-7.530|-7.469|-7.458|-7.366|-7.353|-7.300|-7.262
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00038,1,-7.32121,-7.2031,9,-7.321|-7.305|-7.271|-7.242|-7.221|-7.196|-7.148|-7.066|-7.057
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00039,1,-7.26965,-7.1018,9,-7.270|-7.239|-7.164|-7.153|-7.096|-7.087|-7.045|-7.004|-6.858
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00040,1,-9.01688,-8.8915,9,-9.017|-9.016|-8.987|-8.948|-8.907|-8.831|-8.831|-8.781|-8.705
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00041,1,-7.91105,-7.4413,9,-7.911|-7.909|-7.686|-7.645|-7.534|-7.180|-7.094|-7.048|-6.966
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00042,1,-8.35093,-7.8106,9,-8.351|-8.149|-8.067|-8.012|-7.600|-7.572|-7.560|-7.559|-7.427
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00043,1,-7.63093,-7.2943,9,-7.631|-7.518|-7.517|-7.473|-7.235|-7.150|-7.119|-7.071|-6.934
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00044,1,-8.11114,-7.6762,9,-8.111|-7.868|-7.832|-7.832|-7.742|-7.594|-7.554|-7.305|-7.248
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00045,1,-8.18103,-7.6314,9,-8.181|-7.884|-7.643|-7.638|-7.609|-7.535|-7.510|-7.371|-7.313
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00046,1,-7.24668,-7.1179,9,-7.247|-7.196|-7.176|-7.163|-7.143|-7.110|-7.036|-7.029|-6.961
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00047,1,-7.59097,-7.3277,9,-7.591|-7.402|-7.400|-7.366|-7.348|-7.251|-7.234|-7.216|-7.141
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00048,1,-6.79412,-6.6294,9,-6.794|-6.750|-6.718|-6.661|-6.637|-6.586|-6.562|-6.493|-6.463
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00049,1,-6.30219,-6.1087,9,-6.302|-6.231|-6.149|-6.133|-6.121|-6.076|-6.003|-5.986|-5.978
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00050,1,-6.81098,-6.7121,9,-6.811|-6.806|-6.784|-6.779|-6.726|-6.717|-6.716|-6.556|-6.513
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00051,1,-6.96209,-6.7022,9,-6.962|-6.889|-6.817|-6.761|-6.705|-6.667|-6.561|-6.491|-6.466
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00052,1,-6.93672,-6.6114,9,-6.937|-6.755|-6.714|-6.705|-6.584|-6.545|-6.452|-6.436|-6.374
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00053,1,-6.95345,-6.8365,9,-6.953|-6.924|-6.895|-6.833|-6.823|-6.816|-6.815|-6.743|-6.726
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00054,1,-4.40753,-4.2133,9,-4.408|-4.272|-4.258|-4.252|-4.233|-4.197|-4.164|-4.085|-4.052
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00055,1,-5.3196,-5.1662,9,-5.320|-5.305|-5.222|-5.155|-5.137|-5.107|-5.096|-5.083|-5.072
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00056,1,-6.10594,-5.8722,9,-6.106|-6.027|-5.921|-5.881|-5.813|-5.806|-5.797|-5.749|-5.748
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00057,1,-7.54847,-7.276,9,-7.548|-7.379|-7.368|-7.354|-7.228|-7.182|-7.162|-7.134|-7.128
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00058,1,-6.32322,-6.0819,9,-6.323|-6.266|-6.110|-6.083|-6.052|-6.050|-5.998|-5.967|-5.888
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00059,1,-6.35542,-6.023,9,-6.355|-6.114|-6.084|-6.036|-6.004|-5.982|-5.918|-5.863|-5.850
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00060,1,-6.99261,-6.8175,9,-6.993|-6.927|-6.899|-6.824|-6.769|-6.768|-6.740|-6.733|-6.706
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00061,1,-6.82227,-6.7046,9,-6.822|-6.802|-6.800|-6.764|-6.715|-6.690|-6.673|-6.549|-6.526
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00062,1,-6.33391,-5.8507,9,-6.334|-6.087|-5.951|-5.885|-5.824|-5.707|-5.677|-5.649|-5.544
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00063,1,-6.99567,-6.692,9,-6.996|-6.817|-6.756|-6.721|-6.695|-6.634|-6.567|-6.555|-6.487
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00064,1,-7.38301,-7.1159,9,-7.383|-7.267|-7.213|-7.171|-7.148|-7.039|-6.969|-6.958|-6.895
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00065,1,-8.6654,-8.2805,9,-8.665|-8.427|-8.308|-8.259|-8.233|-8.180|-8.165|-8.148|-8.138
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00066,1,-7.80048,-7.5776,9,-7.800|-7.749|-7.739|-7.683|-7.647|-7.576|-7.527|-7.258|-7.218
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00067,1,-8.5779,-8.1785,9,-8.578|-8.471|-8.190|-8.152|-8.078|-8.065|-8.062|-8.052|-7.959
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00068,1,-9.20692,-8.9061,9,-9.207|-9.167|-9.082|-8.998|-8.858|-8.758|-8.714|-8.707|-8.664
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00069,1,-7.33804,-7.1737,9,-7.338|-7.301|-7.283|-7.239|-7.196|-7.177|-7.012|-7.010|-7.008
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00070,1,-9.35779,-8.8995,9,-9.358|-9.307|-9.169|-9.098|-8.884|-8.681|-8.574|-8.565|-8.461
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00071,1,-9.34518,-9.0204,9,-9.345|-9.268|-9.098|-8.982|-8.971|-8.961|-8.942|-8.861|-8.755
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00072,1,-7.44301,-7.1119,9,-7.443|-7.385|-7.221|-7.127|-7.092|-6.994|-6.974|-6.888|-6.884
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00073,1,-7.80684,-7.5326,9,-7.807|-7.629|-7.622|-7.558|-7.538|-7.485|-7.464|-7.389|-7.301
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00074,1,-8.01497,-7.6314,9,-8.015|-7.981|-7.781|-7.707|-7.639|-7.607|-7.363|-7.345|-7.244
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00075,1,-7.63992,-7.4414,9,-7.640|-7.484|-7.471|-7.466|-7.418|-7.397|-7.391|-7.370|-7.335
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00076,1,-7.2374,-7.0399,9,-7.237|-7.162|-7.132|-7.115|-7.034|-7.033|-6.987|-6.833|-6.824
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00077,1,-8.25258,-8.1309,9,-8.253|-8.201|-8.181|-8.121|-8.114|-8.104|-8.089|-8.065|-8.050
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00078,1,-6.31404,-6.0905,9,-6.314|-6.118|-6.105|-6.105|-6.104|-6.069|-6.041|-6.025|-5.933
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00079,1,-8.97707,-8.6776,9,-8.977|-8.913|-8.817|-8.746|-8.694|-8.593|-8.515|-8.498|-8.345
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00080,1,-7.57576,-7.1133,9,-7.576|-7.407|-7.186|-7.086|-7.084|-6.981|-6.937|-6.930|-6.833
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00081,1,-8.72385,-8.451,9,-8.724|-8.697|-8.645|-8.568|-8.471|-8.347|-8.243|-8.216|-8.149
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00082,1,-7.78286,-7.2964,9,-7.783|-7.653|-7.489|-7.249|-7.216|-7.206|-7.148|-6.966|-6.958
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00083,1,-7.8479,-7.7227,9,-7.848|-7.838|-7.782|-7.764|-7.680|-7.677|-7.652|-7.641|-7.623
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00084,1,-7.89805,-7.5228,9,-7.898|-7.589|-7.560|-7.519|-7.518|-7.515|-7.418|-7.362|-7.325
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00085,1,-9.60668,-9.2846,9,-9.607|-9.567|-9.540|-9.209|-9.193|-9.183|-9.165|-9.155|-8.944
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00086,0,-6.01607,-5.8276,9,-6.016|-5.988|-5.875|-5.831|-5.809|-5.761|-5.753|-5.737|-5.680
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00087,0,-7.36005,-7.1434,9,-7.360|-7.242|-7.225|-7.198|-7.130|-7.107|-7.046|-7.016|-6.968
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00088,0,-8.05603,-7.7239,9,-8.056|-8.032|-8.010|-7.740|-7.600|-7.554|-7.551|-7.505|-7.467
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00089,0,-8.34675,-7.9893,9,-8.347|-8.337|-8.037|-8.016|-7.928|-7.844|-7.809|-7.794|-7.793
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00090,0,-8.32368,-7.743,9,-8.324|-8.277|-7.774|-7.684|-7.670|-7.620|-7.553|-7.401|-7.385
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00091,0,-8.57557,-8.3819,9,-8.576|-8.541|-8.460|-8.426|-8.352|-8.304|-8.290|-8.277|-8.211
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00092,0,-7.00605,-6.9197,9,-7.006|-6.982|-6.955|-6.955|-6.952|-6.894|-6.880|-6.873|-6.781
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00093,0,-7.67719,-7.4429,9,-7.677|-7.662|-7.640|-7.563|-7.525|-7.382|-7.326|-7.170|-7.041
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00094,0,-7.23405,-6.8361,9,-7.234|-6.945|-6.863|-6.862|-6.808|-6.776|-6.711|-6.693|-6.633
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00095,0,-7.65792,-7.1703,9,-7.658|-7.573|-7.335|-7.242|-7.186|-6.972|-6.869|-6.859|-6.839
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00096,0,-7.48573,-7.1781,9,-7.486|-7.430|-7.216|-7.144|-7.122|-7.110|-7.095|-7.023|-6.978
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00097,0,-7.73762,-7.3675,9,-7.738|-7.559|-7.525|-7.344|-7.297|-7.274|-7.263|-7.190|-7.118
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00098,0,-8.00301,-7.7395,9,-8.003|-7.971|-7.825|-7.736|-7.731|-7.701|-7.649|-7.595|-7.444
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00099,0,-8.98418,-8.6363,9,-8.984|-8.726|-8.722|-8.714|-8.576|-8.561|-8.542|-8.508|-8.393
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00100,0,-7.30672,-7.0455,9,-7.307|-7.261|-7.209|-7.152|-7.113|-6.914|-6.890|-6.803|-6.761
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00101,0,-6.429,-6.0457,9,-6.429|-6.159|-6.104|-6.074|-5.998|-5.976|-5.920|-5.887|-5.864
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00102,0,-8.41537,-7.999,9,-8.415|-8.318|-8.277|-8.148|-8.080|-7.788|-7.778|-7.608|-7.578
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00103,0,-7.02548,-6.6708,9,-7.025|-6.846|-6.796|-6.711|-6.614|-6.601|-6.556|-6.469|-6.419
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00104,0,-7.16753,-6.5083,9,-7.168|-6.748|-6.709|-6.520|-6.405|-6.398|-6.296|-6.168|-6.163
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00105,0,-7.24431,-6.7817,9,-7.244|-6.956|-6.764|-6.761|-6.698|-6.688|-6.679|-6.626|-6.618
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00106,0,-8.77419,-7.841,9,-8.774|-7.885|-7.856|-7.802|-7.732|-7.691|-7.632|-7.627|-7.570
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00107,0,-7.31015,-7.0159,9,-7.310|-7.164|-7.119|-7.046|-7.029|-6.938|-6.909|-6.815|-6.813
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00108,0,-7.38132,-7.289,9,-7.381|-7.360|-7.354|-7.327|-7.281|-7.276|-7.271|-7.208|-7.143
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00109,0,-7.2371,-6.8053,9,-7.237|-7.221|-6.993|-6.863|-6.762|-6.598|-6.568|-6.514|-6.490
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00110,0,-7.62154,-7.078,9,-7.622|-7.344|-7.303|-7.111|-6.913|-6.913|-6.904|-6.807|-6.784
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00111,0,-9.21136,-8.3709,9,-9.211|-8.621|-8.573|-8.486|-8.464|-8.097|-8.038|-7.950|-7.897
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00112,0,-5.06326,-4.9165,9,-5.063|-5.014|-4.992|-4.989|-4.987|-4.919|-4.906|-4.783|-4.595
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00113,0,-8.33226,-7.9263,9,-8.332|-8.332|-8.282|-7.981|-7.749|-7.695|-7.692|-7.663|-7.610
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00114,0,-6.20479,-6.0368,9,-6.205|-6.134|-6.123|-6.057|-6.023|-6.013|-5.950|-5.922|-5.903
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00115,0,-9.53593,-8.7065,9,-9.536|-8.986|-8.855|-8.757|-8.599|-8.520|-8.460|-8.333|-8.312
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00116,0,-8.59392,-8.1114,9,-8.594|-8.569|-8.422|-8.051|-8.013|-7.925|-7.879|-7.778|-7.771
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00117,0,-7.73878,-7.4215,9,-7.739|-7.684|-7.588|-7.369|-7.322|-7.321|-7.279|-7.246|-7.246
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00118,0,-6.87754,-6.5753,9,-6.878|-6.733|-6.705|-6.649|-6.557|-6.469|-6.452|-6.396|-6.339
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00119,0,-9.08096,-8.8244,9,-9.081|-9.034|-8.965|-8.898|-8.848|-8.779|-8.642|-8.594|-8.578
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00120,0,-8.7159,-8.4182,9,-8.716|-8.622|-8.533|-8.507|-8.389|-8.321|-8.233|-8.225|-8.218
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00121,0,-7.28183,-7.0899,9,-7.282|-7.180|-7.120|-7.108|-7.071|-7.041|-7.030|-7.013|-6.965
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00122,0,-7.037,-6.8584,9,-7.037|-6.927|-6.866|-6.861|-6.856|-6.824|-6.808|-6.787|-6.759
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00123,0,-9.31029,-8.5304,9,-9.310|-8.797|-8.534|-8.532|-8.479|-8.419|-8.247|-8.235|-8.221
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00124,0,-7.19296,-7.0288,9,-7.193|-7.165|-7.098|-7.081|-7.051|-6.987|-6.924|-6.883|-6.878
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00125,0,-4.81118,-4.4787,9,-4.811|-4.796|-4.676|-4.409|-4.362|-4.346|-4.319|-4.294|-4.294
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00126,0,-6.8098,-6.3585,9,-6.810|-6.430|-6.391|-6.311|-6.285|-6.280|-6.247|-6.238|-6.236
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00127,0,-7.18095,-7.0138,9,-7.181|-7.062|-7.042|-7.042|-7.035|-6.996|-6.949|-6.918|-6.899
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00128,0,-7.87605,-7.6245,9,-7.876|-7.809|-7.787|-7.672|-7.628|-7.532|-7.481|-7.423|-7.412
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00129,0,-7.63372,-7.4,9,-7.634|-7.482|-7.466|-7.439|-7.418|-7.381|-7.366|-7.276|-7.138
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00130,0,-8.43416,-8.0344,9,-8.434|-8.272|-8.168|-8.157|-8.031|-7.892|-7.853|-7.822|-7.682
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00131,0,-9.08838,-8.8433,9,-9.088|-8.965|-8.940|-8.897|-8.887|-8.771|-8.755|-8.656|-8.632
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00132,0,-7.54252,-7.3694,9,-7.543|-7.448|-7.424|-7.388|-7.343|-7.325|-7.313|-7.274|-7.268
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00133,0,-8.05761,-7.7251,9,-8.058|-7.976|-7.904|-7.811|-7.665|-7.631|-7.531|-7.519|-7.433
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00134,0,-7.30728,-7.1382,9,-7.307|-7.245|-7.242|-7.217|-7.147|-7.088|-7.075|-7.006|-6.915
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00135,0,-8.47665,-7.8658,9,-8.477|-8.054|-7.905|-7.892|-7.762|-7.738|-7.706|-7.684|-7.574
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00136,0,-8.02859,-7.8967,9,-8.029|-7.974|-7.916|-7.913|-7.897|-7.895|-7.828|-7.810|-7.808
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00137,0,-8.28565,-7.935,9,-8.286|-8.268|-8.087|-8.066|-7.939|-7.795|-7.769|-7.649|-7.556
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00138,0,-7.42305,-7.2326,9,-7.423|-7.323|-7.246|-7.216|-7.213|-7.200|-7.183|-7.146|-7.143
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00139,0,-6.67908,-6.4848,9,-6.679|-6.669|-6.614|-6.602|-6.549|-6.392|-6.331|-6.271|-6.255
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00140,0,-7.39202,-6.888,9,-7.392|-6.962|-6.919|-6.842|-6.809|-6.789|-6.772|-6.759|-6.749
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00141,0,-6.67451,-6.3675,9,-6.675|-6.482|-6.468|-6.380|-6.280|-6.273|-6.258|-6.255|-6.237
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00142,0,-7.5159,-7.2916,9,-7.516|-7.434|-7.388|-7.342|-7.315|-7.229|-7.185|-7.129|-7.087
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00143,0,-6.69652,-6.5732,9,-6.697|-6.681|-6.632|-6.624|-6.590|-6.522|-6.504|-6.478|-6.432
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00144,0,-6.58241,-6.2528,9,-6.582|-6.445|-6.320|-6.235|-6.201|-6.164|-6.127|-6.107|-6.095
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00145,0,-6.99902,-6.7493,9,-6.999|-6.921|-6.828|-6.802|-6.727|-6.659|-6.653|-6.614|-6.541
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00146,0,-8.45829,-8.0528,9,-8.458|-8.384|-8.256|-8.145|-7.885|-7.859|-7.843|-7.832|-7.812
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00147,0,-7.55189,-7.2042,9,-7.552|-7.526|-7.290|-7.280|-7.214|-7.033|-7.026|-6.985|-6.932
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00148,0,-7.62065,-7.3382,9,-7.621|-7.427|-7.351|-7.337|-7.335|-7.256|-7.253|-7.243|-7.223
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00149,0,-7.01626,-6.603,9,-7.016|-6.739|-6.678|-6.662|-6.528|-6.504|-6.444|-6.436|-6.420
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00150,0,-7.61234,-7.4121,9,-7.612|-7.587|-7.481|-7.464|-7.402|-7.350|-7.307|-7.275|-7.232
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00151,0,-8.94755,-8.6821,9,-8.948|-8.753|-8.737|-8.681|-8.680|-8.645|-8.603|-8.586|-8.507
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00152,0,-7.43029,-7.0687,9,-7.430|-7.425|-7.255|-7.162|-7.035|-7.013|-6.908|-6.769|-6.621
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00153,0,-6.02656,-5.8482,9,-6.027|-6.014|-5.915|-5.815|-5.815|-5.812|-5.801|-5.732|-5.703
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00154,0,-8.4217,-7.8765,9,-8.422|-8.209|-7.997|-7.960|-7.796|-7.729|-7.599|-7.596|-7.581
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00155,0,-8.78524,-8.3275,9,-8.785|-8.562|-8.458|-8.366|-8.329|-8.161|-8.160|-8.093|-8.032
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00156,0,-8.55398,-8.2525,9,-8.554|-8.346|-8.303|-8.290|-8.270|-8.146|-8.145|-8.116|-8.103
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00157,0,-7.40118,-7.2151,9,-7.401|-7.395|-7.278|-7.276|-7.234|-7.179|-7.146|-7.025|-7.002
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00158,0,-7.08661,-6.9011,9,-7.087|-7.051|-6.984|-6.967|-6.843|-6.809|-6.801|-6.789|-6.779
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00159,0,-6.65878,-6.2839,9,-6.659|-6.489|-6.375|-6.299|-6.286|-6.267|-6.112|-6.074|-5.995
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00160,0,-8.02166,-7.9154,9,-8.022|-7.956|-7.954|-7.919|-7.909|-7.885|-7.879|-7.870|-7.846
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00161,0,-6.26813,-6.0696,9,-6.268|-6.173|-6.105|-6.075|-6.064|-6.064|-5.971|-5.954|-5.952
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00162,0,-8.17051,-7.9889,9,-8.171|-8.168|-8.095|-8.081|-8.059|-8.053|-7.841|-7.754|-7.678
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00163,0,-8.77805,-8.5454,9,-8.778|-8.598|-8.568|-8.567|-8.524|-8.494|-8.482|-8.469|-8.429
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00164,0,-7.33135,-6.8879,9,-7.331|-6.943|-6.902|-6.855|-6.832|-6.830|-6.804|-6.790|-6.704
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00165,0,-8.60995,-8.3128,9,-8.610|-8.560|-8.524|-8.432|-8.431|-8.424|-8.340|-7.829|-7.666
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00166,0,-6.47945,-6.1032,9,-6.479|-6.272|-6.256|-6.156|-6.044|-6.000|-5.952|-5.913|-5.855
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00167,0,-7.19842,-6.8504,9,-7.198|-7.010|-6.952|-6.951|-6.937|-6.832|-6.686|-6.657|-6.431
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00168,0,-7.83791,-7.4997,9,-7.838|-7.765|-7.601|-7.586|-7.431|-7.371|-7.323|-7.321|-7.261
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00169,0,-7.54202,-7.2483,9,-7.542|-7.500|-7.380|-7.227|-7.211|-7.172|-7.142|-7.074|-6.987
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00170,0,-7.77295,-7.388,9,-7.773|-7.568|-7.454|-7.420|-7.408|-7.273|-7.248|-7.179|-7.169
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00171,0,-8.85487,-8.3338,9,-8.855|-8.553|-8.493|-8.480|-8.320|-8.313|-8.236|-7.914|-7.841
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00172,0,-8.72906,-8.3921,9,-8.729|-8.729|-8.552|-8.517|-8.368|-8.227|-8.193|-8.168|-8.046
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00173,0,-7.08187,-6.8032,9,-7.082|-6.882|-6.837|-6.804|-6.790|-6.780|-6.776|-6.679|-6.599
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00174,0,-8.45616,-8.1175,9,-8.456|-8.384|-8.290|-8.121|-8.120|-8.104|-8.025|-7.976|-7.579
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00175,0,-5.68724,-5.5198,9,-5.687|-5.612|-5.608|-5.555|-5.545|-5.489|-5.437|-5.436|-5.309
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00176,0,-7.32706,-6.8853,9,-7.327|-6.963|-6.899|-6.859|-6.854|-6.840|-6.835|-6.710|-6.681
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00177,0,-7.01236,-6.5484,9,-7.012|-6.725|-6.584|-6.564|-6.520|-6.485|-6.422|-6.321|-6.303
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00178,0,-8.22366,-7.8089,9,-8.224|-8.111|-8.031|-7.881|-7.815|-7.791|-7.527|-7.467|-7.432
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00179,0,-6.34167,-6.1152,9,-6.342|-6.322|-6.157|-6.122|-6.105|-6.051|-6.000|-5.992|-5.947
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00180,0,-7.18594,-7.0072,9,-7.186|-7.149|-7.091|-7.043|-6.970|-6.950|-6.936|-6.897|-6.843
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00181,0,-7.62759,-7.4052,9,-7.628|-7.517|-7.503|-7.499|-7.404|-7.381|-7.317|-7.240|-7.158
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00182,0,-8.60077,-8.1257,9,-8.601|-8.436|-8.397|-8.263|-8.181|-8.138|-8.028|-7.668|-7.419
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00183,0,-7.85016,-7.4803,9,-7.850|-7.737|-7.646|-7.638|-7.448|-7.281|-7.275|-7.247|-7.200
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00184,0,-9.05608,-8.8088,9,-9.056|-8.870|-8.841|-8.836|-8.786|-8.762|-8.756|-8.748|-8.624
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00185,0,-7.01897,-6.7328,9,-7.019|-6.844|-6.825|-6.749|-6.674|-6.638|-6.629|-6.620|-6.598
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00186,0,-9.70618,-9.1698,9,-9.706|-9.495|-9.293|-9.240|-9.238|-9.066|-8.979|-8.894|-8.617
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00187,0,-8.53513,-8.051,9,-8.535|-8.304|-8.291|-8.254|-8.090|-7.858|-7.776|-7.688|-7.661
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00188,0,-8.65377,-8.1542,9,-8.654|-8.256|-8.206|-8.120|-8.071|-8.044|-8.025|-8.017|-7.996
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00189,0,-8.63291,-8.4947,9,-8.633|-8.595|-8.551|-8.523|-8.513|-8.509|-8.466|-8.361|-8.302
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00190,0,-8.49601,-8.2122,9,-8.496|-8.491|-8.416|-8.300|-8.215|-8.053|-7.996|-7.977|-7.966
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00191,0,-7.35739,-7.0117,9,-7.357|-7.315|-7.308|-7.148|-7.032|-6.804|-6.749|-6.717|-6.676
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00192,0,-7.74596,-7.4248,9,-7.746|-7.729|-7.519|-7.417|-7.349|-7.309|-7.299|-7.252|-7.204
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00193,0,-7.08566,-6.8505,9,-7.086|-6.961|-6.911|-6.882|-6.838|-6.834|-6.765|-6.703|-6.674
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00194,0,-8.26719,-7.5481,9,-8.267|-7.697|-7.555|-7.522|-7.522|-7.377|-7.352|-7.326|-7.315
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00195,0,-7.04913,-6.7485,9,-7.049|-7.047|-6.767|-6.744|-6.715|-6.642|-6.636|-6.619|-6.518
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00196,0,-8.70455,-8.3043,9,-8.705|-8.610|-8.382|-8.308|-8.218|-8.166|-8.131|-8.122|-8.097
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00197,0,-8.21086,-7.8702,9,-8.211|-8.153|-7.901|-7.851|-7.777|-7.748|-7.739|-7.730|-7.723
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00198,0,-8.11683,-7.2699,9,-8.117|-7.624|-7.522|-7.414|-7.128|-7.062|-6.999|-6.833|-6.731
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00199,0,-8.04788,-7.9028,9,-8.048|-7.999|-7.989|-7.971|-7.933|-7.806|-7.798|-7.794|-7.787
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00200,0,-7.46743,-7.2017,9,-7.467|-7.391|-7.287|-7.164|-7.149|-7.112|-7.090|-7.081|-7.072
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00201,0,-8.26152,-8.0213,9,-8.262|-8.111|-8.108|-8.065|-8.056|-7.969|-7.894|-7.870|-7.856
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00202,0,-8.997,-8.4582,9,-8.997|-8.846|-8.625|-8.585|-8.434|-8.294|-8.159|-8.101|-8.082
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00203,0,-8.57764,-8.2851,9,-8.578|-8.470|-8.424|-8.342|-8.190|-8.156|-8.140|-8.135|-8.131
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00204,0,-7.04813,-6.7257,9,-7.048|-6.914|-6.778|-6.742|-6.689|-6.627|-6.611|-6.586|-6.537
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00205,0,-6.88552,-6.6491,9,-6.886|-6.857|-6.801|-6.714|-6.703|-6.568|-6.484|-6.430|-6.399
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00206,0,-8.11912,-7.7858,9,-8.119|-8.086|-7.891|-7.801|-7.759|-7.730|-7.710|-7.636|-7.340
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00207,0,-8.86124,-8.5288,9,-8.861|-8.812|-8.798|-8.511|-8.412|-8.362|-8.352|-8.340|-8.310
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00208,0,-6.99318,-6.7618,9,-6.993|-6.986|-6.902|-6.892|-6.722|-6.699|-6.599|-6.564|-6.499
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00209,0,-7.41555,-7.2385,9,-7.416|-7.374|-7.288|-7.221|-7.203|-7.203|-7.188|-7.133|-7.122
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00210,0,-8.38461,-8.1071,9,-8.385|-8.214|-8.173|-8.169|-8.061|-8.030|-8.011|-7.977|-7.944
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00211,0,-6.84195,-6.531,9,-6.842|-6.789|-6.599|-6.512|-6.511|-6.407|-6.395|-6.363|-6.362
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00212,0,-7.33751,-6.9754,9,-7.338|-7.061|-7.021|-6.998|-6.983|-6.898|-6.896|-6.833|-6.752
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00213,0,-7.69423,-7.4497,9,-7.694|-7.604|-7.522|-7.483|-7.444|-7.392|-7.377|-7.283|-7.247
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00214,0,-8.16477,-7.6328,9,-8.165|-7.893|-7.755|-7.585|-7.539|-7.485|-7.476|-7.469|-7.327
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00215,0,-7.74601,-7.4497,9,-7.746|-7.640|-7.538|-7.512|-7.511|-7.305|-7.278|-7.266|-7.250
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00216,0,-8.15636,-7.894,9,-8.156|-8.125|-8.073|-7.970|-7.897|-7.818|-7.788|-7.697|-7.523
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00217,0,-8.02566,-7.4696,9,-8.026|-8.014|-7.917|-7.733|-7.601|-7.463|-6.939|-6.783|-6.751
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00218,0,-9.18359,-8.8712,9,-9.184|-8.926|-8.900|-8.878|-8.825|-8.824|-8.793|-8.768|-8.742
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00219,0,-8.28867,-8.1128,9,-8.289|-8.214|-8.195|-8.144|-8.132|-8.068|-8.062|-7.959|-7.953
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00220,0,-8.61663,-8.308,9,-8.617|-8.365|-8.317|-8.305|-8.275|-8.273|-8.247|-8.196|-8.178
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00221,0,-8.71493,-8.28,9,-8.715|-8.453|-8.367|-8.271|-8.222|-8.157|-8.144|-8.116|-8.075
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00222,0,-6.75875,-6.4145,9,-6.759|-6.573|-6.512|-6.486|-6.426|-6.399|-6.267|-6.182|-6.128
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00223,0,-8.40389,-8.2095,9,-8.404|-8.377|-8.250|-8.207|-8.192|-8.184|-8.169|-8.079|-8.022
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00224,0,-7.42368,-6.9679,9,-7.424|-7.147|-7.073|-7.034|-6.916|-6.824|-6.771|-6.766|-6.757
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00225,0,-7.13547,-6.5233,9,-7.135|-6.643|-6.619|-6.470|-6.440|-6.429|-6.371|-6.306|-6.296
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00226,0,-7.86869,-7.6543,9,-7.869|-7.725|-7.719|-7.710|-7.696|-7.582|-7.553|-7.534|-7.501
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00227,0,-8.4564,-8.2515,9,-8.456|-8.435|-8.403|-8.290|-8.247|-8.142|-8.129|-8.119|-8.043
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00228,0,-8.20613,-8.024,9,-8.206|-8.170|-8.117|-8.111|-8.052|-7.985|-7.895|-7.841|-7.838
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00229,0,-7.45823,-7.2885,9,-7.458|-7.402|-7.385|-7.329|-7.291|-7.257|-7.195|-7.151|-7.127
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00230,0,-7.00908,-6.731,9,-7.009|-6.958|-6.865|-6.842|-6.728|-6.614|-6.547|-6.522|-6.495
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00231,0,-5.83157,-5.5716,9,-5.832|-5.710|-5.651|-5.578|-5.503|-5.488|-5.466|-5.464|-5.454
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00232,0,-7.83772,-7.4853,9,-7.838|-7.766|-7.642|-7.506|-7.476|-7.355|-7.342|-7.237|-7.206
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00233,0,-7.64869,-7.2968,9,-7.649|-7.463|-7.351|-7.306|-7.270|-7.269|-7.159|-7.107|-7.097
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00234,0,-8.14699,-7.867,9,-8.147|-8.118|-8.117|-8.087|-7.904|-7.635|-7.609|-7.600|-7.585
+kras_1csl_vina_s1,KRAS,1CSL,vina,1,DECOY receptor control,L00235,0,-6.53869,-6.3662,9,-6.539|-6.451|-6.427|-6.415|-6.404|-6.382|-6.242|-6.222|-6.214
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00000,1,-5.5174,-4.9865,9,-5.517|-5.316|-5.191|-4.990|-4.896|-4.868|-4.748|-4.709|-4.643
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00001,1,-4.21831,-3.9573,9,-4.218|-4.136|-4.108|-4.077|-4.014|-3.820|-3.755|-3.750|-3.737
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00002,1,-5.36421,-5.1677,9,-5.364|-5.269|-5.202|-5.171|-5.162|-5.150|-5.129|-5.046|-5.016
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00003,1,-7.0755,-6.0883,9,-7.075|-6.514|-6.257|-5.922|-5.900|-5.852|-5.788|-5.777|-5.711
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00004,1,-5.45787,-4.1721,9,-5.458|-5.022|-4.127|-4.018|-3.891|-3.859|-3.836|-3.674|-3.663
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00005,1,-4.5746,-4.0462,9,-4.575|-4.539|-4.157|-4.034|-3.898|-3.852|-3.829|-3.776|-3.756
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00006,1,-6.93078,-6.4262,9,-6.931|-6.743|-6.685|-6.414|-6.356|-6.283|-6.271|-6.160|-5.993
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00007,1,-7.99299,-7.1103,9,-7.993|-7.613|-7.438|-7.304|-7.239|-7.009|-6.636|-6.507|-6.253
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00008,1,-7.00771,-6.1743,9,-7.008|-6.698|-6.369|-6.106|-6.097|-5.875|-5.842|-5.806|-5.768
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00009,1,-5.15237,-4.8485,9,-5.152|-5.104|-4.966|-4.915|-4.911|-4.744|-4.699|-4.576|-4.569
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00010,1,-4.26704,-3.3586,9,-4.267|-4.104|-3.670|-3.192|-3.173|-3.123|-2.955|-2.890|-2.854
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00011,1,-4.32333,-3.5816,9,-4.323|-3.943|-3.623|-3.548|-3.451|-3.389|-3.382|-3.366|-3.209
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00012,1,-5.92485,-5.4152,9,-5.925|-5.842|-5.674|-5.594|-5.190|-5.180|-5.179|-5.115|-5.038
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00013,1,-5.57494,-4.7607,9,-5.575|-4.887|-4.867|-4.663|-4.652|-4.640|-4.639|-4.501|-4.422
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00014,1,-5.65171,-5.2209,9,-5.652|-5.548|-5.452|-5.434|-5.327|-5.076|-4.974|-4.823|-4.704
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00015,1,-5.78919,-5.17,9,-5.789|-5.720|-5.489|-5.277|-5.080|-4.886|-4.829|-4.749|-4.712
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00016,1,-5.46804,-4.9151,9,-5.468|-5.421|-5.252|-5.199|-4.988|-4.801|-4.708|-4.234|-4.165
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00017,1,-5.259,-4.693,9,-5.259|-4.933|-4.787|-4.777|-4.769|-4.591|-4.399|-4.364|-4.358
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00018,1,-7.21703,-6.0167,9,-7.217|-6.304|-6.242|-6.163|-6.018|-6.018|-5.456|-5.377|-5.355
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00019,1,-5.32201,-4.7486,9,-5.322|-5.156|-4.819|-4.794|-4.737|-4.632|-4.540|-4.399|-4.337
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00020,1,-4.07126,-3.5396,9,-4.071|-3.946|-3.646|-3.590|-3.455|-3.447|-3.268|-3.233|-3.201
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00021,1,-4.69268,-4.1956,9,-4.693|-4.571|-4.427|-4.328|-4.020|-4.018|-3.964|-3.928|-3.812
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00022,1,-4.03714,-3.4086,9,-4.037|-3.967|-3.477|-3.447|-3.223|-3.207|-3.169|-3.090|-3.060
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00023,1,-6.61544,-5.5728,9,-6.615|-6.179|-5.677|-5.461|-5.373|-5.332|-5.178|-5.177|-5.162
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00024,1,-5.70957,-5.2012,9,-5.710|-5.496|-5.248|-5.222|-5.201|-5.196|-5.005|-4.943|-4.791
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00025,1,-5.76532,-5.6238,9,-5.765|-5.758|-5.736|-5.683|-5.641|-5.607|-5.516|-5.459|-5.449
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00026,1,-5.72201,-5.3021,9,-5.722|-5.693|-5.597|-5.498|-5.351|-5.293|-5.275|-4.649|-4.642
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00027,1,-5.47412,-5.1441,9,-5.474|-5.460|-5.456|-5.231|-5.006|-4.972|-4.954|-4.918|-4.825
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00028,1,-5.03423,-4.7483,9,-5.034|-5.026|-4.822|-4.817|-4.688|-4.679|-4.595|-4.574|-4.500
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00029,1,-5.72786,-4.4745,9,-5.728|-4.707|-4.642|-4.393|-4.200|-4.193|-4.183|-4.128|-4.097
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00030,1,-5.20228,-4.953,9,-5.202|-5.058|-5.053|-5.006|-4.961|-4.953|-4.880|-4.757|-4.707
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00031,1,-5.44844,-4.7659,9,-5.448|-5.171|-4.983|-4.769|-4.715|-4.617|-4.477|-4.381|-4.331
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00032,1,-6.01133,-5.3485,9,-6.011|-5.747|-5.709|-5.593|-5.298|-5.061|-5.030|-4.865|-4.822
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00033,1,-5.28223,-4.4538,9,-5.282|-4.541|-4.487|-4.476|-4.409|-4.377|-4.209|-4.203|-4.100
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00034,1,-3.2766,-3.0454,9,-3.277|-3.164|-3.120|-3.031|-3.023|-3.018|-2.981|-2.902|-2.893
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00035,1,-5.27456,-4.7491,9,-5.275|-5.239|-4.789|-4.636|-4.609|-4.592|-4.585|-4.512|-4.505
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00036,1,-4.34236,-3.7252,9,-4.342|-4.068|-3.947|-3.892|-3.780|-3.396|-3.377|-3.364|-3.361
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00037,1,-6.59104,-6.2073,9,-6.591|-6.352|-6.331|-6.295|-6.222|-6.095|-6.039|-5.980|-5.960
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00038,1,-3.87622,-3.2829,9,-3.876|-3.540|-3.503|-3.264|-3.165|-3.143|-3.031|-3.023|-2.999
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00039,1,-4.55012,-4.2743,9,-4.550|-4.411|-4.366|-4.279|-4.264|-4.256|-4.167|-4.107|-4.069
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00040,1,-4.87661,-4.1257,9,-4.877|-4.441|-4.252|-4.217|-4.014|-4.007|-3.851|-3.775|-3.698
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00041,1,-4.64577,-4.1654,9,-4.646|-4.445|-4.412|-4.231|-4.046|-3.991|-3.947|-3.910|-3.861
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00042,1,-6.99198,-6.3576,9,-6.992|-6.784|-6.703|-6.317|-6.216|-6.213|-6.054|-6.001|-5.938
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00043,1,-6.85484,-6.3063,9,-6.855|-6.717|-6.677|-6.506|-6.454|-6.069|-6.057|-5.731|-5.690
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00044,1,-5.27724,-5.1791,9,-5.277|-5.246|-5.241|-5.228|-5.201|-5.160|-5.132|-5.095|-5.032
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00045,1,-4.48736,-3.9244,9,-4.487|-4.378|-4.227|-4.033|-4.027|-3.649|-3.532|-3.517|-3.470
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00046,1,-7.0718,-5.6335,9,-7.072|-6.055|-5.911|-5.570|-5.308|-5.305|-5.223|-5.206|-5.052
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00047,1,-6.90826,-6.0409,9,-6.908|-6.888|-6.357|-6.248|-5.753|-5.673|-5.638|-5.459|-5.444
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00048,1,-5.74272,-5.0622,9,-5.743|-5.520|-5.197|-5.170|-5.082|-4.939|-4.729|-4.633|-4.548
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00049,1,-6.47796,-5.9667,9,-6.478|-6.378|-6.259|-6.095|-5.860|-5.830|-5.783|-5.514|-5.502
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00050,1,-5.10278,-4.3246,9,-5.103|-4.929|-4.539|-4.482|-4.102|-3.998|-3.937|-3.920|-3.911
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00051,1,-4.73671,-4.1911,9,-4.737|-4.521|-4.369|-4.292|-4.210|-3.928|-3.916|-3.906|-3.840
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00052,1,-5.06651,-3.8268,9,-5.067|-4.122|-3.808|-3.687|-3.659|-3.648|-3.523|-3.493|-3.435
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00053,1,-4.58405,-4.105,9,-4.584|-4.534|-4.155|-4.144|-4.138|-3.984|-3.950|-3.839|-3.617
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00054,1,-6.11845,-5.707,9,-6.118|-6.026|-5.747|-5.728|-5.714|-5.573|-5.549|-5.490|-5.417
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00055,1,-6.17034,-5.4746,9,-6.170|-5.601|-5.526|-5.446|-5.420|-5.374|-5.371|-5.210|-5.152
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00056,1,-6.46396,-5.2346,9,-6.464|-5.759|-5.272|-5.266|-5.217|-4.830|-4.827|-4.745|-4.730
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00057,1,-4.75249,-4.2538,9,-4.752|-4.410|-4.343|-4.270|-4.230|-4.218|-4.125|-3.978|-3.958
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00058,1,-4.91126,-4.2846,9,-4.911|-4.504|-4.422|-4.252|-4.163|-4.117|-4.098|-4.059|-4.036
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00059,1,-4.93379,-3.9573,9,-4.934|-4.497|-4.450|-4.428|-3.682|-3.557|-3.394|-3.356|-3.317
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00060,1,-6.53555,-5.7093,9,-6.536|-6.050|-5.751|-5.730|-5.695|-5.429|-5.414|-5.413|-5.366
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00061,1,-4.59805,-4.052,9,-4.598|-4.325|-4.048|-4.043|-4.035|-4.010|-3.913|-3.752|-3.742
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00062,1,-6.19127,-5.5266,9,-6.191|-5.738|-5.543|-5.501|-5.417|-5.391|-5.344|-5.340|-5.272
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00063,1,-5.96881,-5.7268,9,-5.969|-5.772|-5.751|-5.737|-5.736|-5.654|-5.645|-5.640|-5.637
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00064,1,-6.24157,-4.7775,9,-6.242|-5.656|-5.561|-4.736|-4.529|-4.252|-4.119|-3.959|-3.943
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00065,1,-5.85348,-4.6821,9,-5.853|-5.073|-4.958|-4.759|-4.728|-4.349|-4.228|-4.161|-4.029
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00066,1,-6.21719,-5.3624,9,-6.217|-5.780|-5.444|-5.414|-5.219|-5.086|-5.036|-5.034|-5.030
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00067,1,-5.93914,-5.1311,9,-5.939|-5.263|-5.131|-5.110|-5.087|-5.067|-5.046|-4.850|-4.687
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00068,1,-6.17503,-5.3839,9,-6.175|-6.052|-5.670|-5.339|-5.334|-5.019|-5.008|-4.941|-4.917
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00069,1,-5.41281,-4.6367,9,-5.413|-4.906|-4.715|-4.636|-4.609|-4.393|-4.383|-4.361|-4.315
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00070,1,-4.25878,-3.8237,9,-4.259|-4.176|-3.800|-3.798|-3.770|-3.730|-3.694|-3.667|-3.520
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00071,1,-3.84958,-3.5723,9,-3.850|-3.753|-3.717|-3.544|-3.526|-3.465|-3.464|-3.416|-3.415
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00072,1,-6.21355,-5.2591,9,-6.214|-5.483|-5.431|-5.112|-5.098|-5.068|-4.994|-4.991|-4.941
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00073,1,-4.23332,-3.8092,9,-4.233|-3.989|-3.860|-3.817|-3.746|-3.740|-3.723|-3.606|-3.567
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00074,1,-5.2077,-4.3606,9,-5.208|-4.380|-4.375|-4.329|-4.267|-4.243|-4.200|-4.129|-4.115
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00075,1,-4.25998,-3.8538,9,-4.260|-4.234|-4.218|-4.064|-3.728|-3.586|-3.584|-3.573|-3.438
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00076,1,-3.9536,-2.8752,9,-3.954|-2.988|-2.903|-2.886|-2.738|-2.637|-2.634|-2.573|-2.564
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00077,1,-5.59938,-5.2517,9,-5.599|-5.493|-5.449|-5.439|-5.277|-5.171|-5.022|-4.953|-4.861
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00078,1,-5.08666,-4.3769,9,-5.087|-4.669|-4.498|-4.402|-4.237|-4.234|-4.151|-4.113|-4.001
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00079,1,-6.4044,-5.0077,9,-6.404|-5.188|-5.068|-4.967|-4.900|-4.796|-4.716|-4.540|-4.490
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00080,1,-6.70226,-5.5836,9,-6.702|-6.008|-5.979|-5.692|-5.560|-5.284|-5.067|-4.986|-4.974
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00081,1,-6.47994,-6.0327,9,-6.480|-6.428|-6.336|-6.235|-5.957|-5.955|-5.853|-5.526|-5.525
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00082,1,-6.05898,-5.6633,9,-6.059|-5.908|-5.863|-5.862|-5.843|-5.620|-5.359|-5.317|-5.138
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00083,1,-5.28188,-4.719,9,-5.282|-5.068|-4.897|-4.802|-4.640|-4.595|-4.451|-4.424|-4.313
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00084,1,-7.36319,-6.516,9,-7.363|-7.097|-6.737|-6.668|-6.613|-6.354|-6.135|-5.839|-5.838
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00085,1,-5.66837,-5.1937,9,-5.668|-5.347|-5.334|-5.251|-5.234|-5.092|-5.000|-4.971|-4.845
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00086,1,-5.93276,-4.8915,9,-5.933|-5.186|-5.049|-4.820|-4.815|-4.739|-4.645|-4.446|-4.392
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00087,1,-6.61304,-5.7294,9,-6.613|-6.483|-5.718|-5.610|-5.469|-5.460|-5.437|-5.408|-5.367
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00088,1,-7.2798,-6.8768,9,-7.280|-7.191|-7.135|-6.974|-6.919|-6.833|-6.717|-6.583|-6.261
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00089,1,-5.51007,-5.1633,9,-5.510|-5.418|-5.404|-5.302|-5.151|-5.140|-5.051|-4.809|-4.685
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00090,1,-6.94271,-5.9938,9,-6.943|-6.246|-5.933|-5.856|-5.819|-5.807|-5.804|-5.773|-5.763
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00091,1,-5.53422,-5.0422,9,-5.534|-5.180|-5.137|-5.094|-5.033|-4.961|-4.860|-4.832|-4.748
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00092,1,-5.08534,-4.6843,9,-5.085|-4.965|-4.865|-4.792|-4.553|-4.546|-4.509|-4.454|-4.390
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00093,1,-6.79784,-6.2527,9,-6.798|-6.753|-6.740|-6.346|-6.102|-6.018|-5.956|-5.802|-5.759
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00094,1,-6.4916,-5.9701,9,-6.492|-6.265|-6.137|-5.978|-5.820|-5.807|-5.789|-5.763|-5.679
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00095,1,-6.21268,-5.5838,9,-6.213|-6.090|-5.803|-5.422|-5.410|-5.393|-5.379|-5.321|-5.223
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00096,1,-7.39698,-6.8461,9,-7.397|-7.199|-6.944|-6.800|-6.743|-6.720|-6.706|-6.566|-6.539
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00097,1,-6.32843,-5.6815,9,-6.328|-5.847|-5.845|-5.839|-5.695|-5.584|-5.572|-5.218|-5.205
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00098,0,-5.81675,-4.8585,9,-5.817|-5.538|-5.061|-5.016|-4.650|-4.503|-4.466|-4.362|-4.313
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00099,0,-6.19774,-5.1051,9,-6.198|-5.580|-5.160|-5.094|-4.964|-4.796|-4.759|-4.745|-4.649
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00100,0,-6.1787,-5.5092,9,-6.179|-5.596|-5.577|-5.574|-5.430|-5.352|-5.352|-5.267|-5.256
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00101,0,-7.49579,-6.1533,9,-7.496|-6.656|-6.087|-5.965|-5.914|-5.895|-5.831|-5.795|-5.740
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00102,0,-6.35226,-5.2492,9,-6.352|-5.843|-5.329|-5.162|-5.041|-4.945|-4.891|-4.850|-4.830
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00103,0,-6.69931,-5.6588,9,-6.699|-5.929|-5.878|-5.813|-5.516|-5.379|-5.358|-5.181|-5.176
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00104,0,-7.11679,-6.2429,9,-7.117|-6.965|-6.539|-6.359|-6.261|-6.030|-5.759|-5.637|-5.519
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00105,0,-7.57585,-6.8135,9,-7.576|-7.329|-7.289|-7.055|-6.783|-6.477|-6.322|-6.252|-6.239
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00106,0,-5.22318,-4.7573,9,-5.223|-5.151|-5.110|-4.741|-4.565|-4.534|-4.529|-4.504|-4.459
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00107,0,-6.52262,-5.7507,9,-6.523|-6.142|-5.953|-5.816|-5.754|-5.543|-5.495|-5.268|-5.263
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00108,0,-3.99838,-3.5261,9,-3.998|-3.996|-3.676|-3.609|-3.366|-3.350|-3.324|-3.279|-3.136
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00109,0,-6.82904,-6.186,9,-6.829|-6.541|-6.516|-6.120|-6.069|-5.931|-5.922|-5.911|-5.835
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00110,0,-4.60416,-4.1208,9,-4.604|-4.537|-4.412|-4.065|-4.030|-3.913|-3.888|-3.864|-3.775
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00111,0,-6.49815,-6.0318,9,-6.498|-6.442|-6.148|-6.079|-6.001|-5.935|-5.812|-5.730|-5.641
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00112,0,-6.20966,-5.5671,9,-6.210|-5.691|-5.690|-5.644|-5.550|-5.451|-5.316|-5.310|-5.242
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00113,0,-5.23163,-5.0743,9,-5.232|-5.150|-5.139|-5.127|-5.086|-5.067|-4.993|-4.954|-4.921
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00114,0,-7.58703,-6.5217,9,-7.587|-7.460|-7.077|-6.390|-6.372|-6.021|-6.014|-5.929|-5.847
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00115,0,-7.24643,-6.7709,9,-7.246|-7.151|-7.132|-6.642|-6.635|-6.617|-6.577|-6.492|-6.447
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00116,0,-5.65522,-4.9786,9,-5.655|-5.232|-5.164|-5.093|-4.849|-4.745|-4.724|-4.721|-4.624
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00117,0,-5.89719,-5.5723,9,-5.897|-5.752|-5.746|-5.650|-5.570|-5.563|-5.421|-5.297|-5.255
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00118,0,-6.27038,-5.9259,9,-6.270|-6.046|-5.956|-5.938|-5.921|-5.853|-5.852|-5.835|-5.662
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00119,0,-6.27534,-5.8179,9,-6.275|-6.261|-6.176|-5.696|-5.672|-5.608|-5.605|-5.563|-5.505
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00120,0,-5.12484,-4.7713,9,-5.125|-5.012|-4.851|-4.850|-4.768|-4.740|-4.708|-4.445|-4.442
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00121,0,-7.64195,-6.8107,9,-7.642|-7.151|-6.803|-6.802|-6.768|-6.611|-6.529|-6.517|-6.473
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00122,0,-5.63895,-5.07,9,-5.639|-5.306|-5.197|-5.147|-4.946|-4.938|-4.875|-4.849|-4.732
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00123,0,-5.50352,-4.7557,9,-5.504|-4.962|-4.958|-4.916|-4.571|-4.560|-4.464|-4.463|-4.404
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00124,0,-5.74809,-4.7801,9,-5.748|-5.745|-4.783|-4.648|-4.646|-4.627|-4.442|-4.339|-4.044
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00125,0,-6.07007,-5.5118,9,-6.070|-5.973|-5.922|-5.917|-5.369|-5.361|-5.016|-5.013|-4.967
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00126,0,-3.98508,-3.5298,9,-3.985|-3.936|-3.758|-3.426|-3.401|-3.395|-3.380|-3.307|-3.179
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00127,0,-6.83811,-5.9377,9,-6.838|-6.681|-6.095|-5.794|-5.727|-5.703|-5.561|-5.536|-5.502
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00128,0,-8.0123,-7.063,9,-8.012|-7.834|-7.335|-7.327|-7.045|-6.941|-6.444|-6.361|-6.269
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00129,0,-5.6384,-5.1701,9,-5.638|-5.305|-5.183|-5.142|-5.092|-5.075|-5.071|-5.022|-5.004
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00130,0,-7.23554,-6.651,9,-7.236|-6.743|-6.738|-6.724|-6.691|-6.603|-6.593|-6.284|-6.248
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00131,0,-5.74893,-5.3554,9,-5.749|-5.685|-5.540|-5.284|-5.232|-5.209|-5.202|-5.156|-5.143
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00132,0,-7.03234,-6.6585,9,-7.032|-6.867|-6.861|-6.667|-6.645|-6.630|-6.466|-6.418|-6.341
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00133,0,-6.6169,-5.7385,9,-6.617|-6.189|-6.003|-5.923|-5.664|-5.625|-5.301|-5.227|-5.097
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00134,0,-6.19001,-5.7296,9,-6.190|-5.781|-5.769|-5.757|-5.685|-5.619|-5.611|-5.579|-5.575
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00135,0,-5.84991,-5.1247,9,-5.850|-5.782|-5.384|-5.379|-5.102|-5.064|-4.589|-4.493|-4.479
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00136,0,-5.34374,-4.6062,9,-5.344|-4.869|-4.665|-4.658|-4.593|-4.434|-4.394|-4.254|-4.246
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00137,0,-5.76945,-5.0719,9,-5.769|-5.366|-5.360|-5.259|-5.155|-4.918|-4.868|-4.527|-4.425
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00138,0,-5.43351,-4.9679,9,-5.434|-5.290|-5.288|-5.097|-5.071|-4.803|-4.607|-4.572|-4.551
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00139,0,-6.23945,-5.538,9,-6.239|-6.013|-5.558|-5.544|-5.507|-5.443|-5.342|-5.207|-4.991
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00140,0,-6.97241,-6.06,9,-6.972|-6.503|-6.326|-6.232|-5.916|-5.753|-5.730|-5.631|-5.478
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00141,0,-5.93786,-5.4932,9,-5.938|-5.619|-5.584|-5.517|-5.404|-5.372|-5.344|-5.338|-5.323
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00142,0,-6.75861,-5.6874,9,-6.759|-6.337|-6.017|-5.647|-5.481|-5.273|-5.249|-5.243|-5.182
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00143,0,-6.2596,-5.819,9,-6.260|-6.182|-6.111|-5.822|-5.766|-5.760|-5.651|-5.429|-5.391
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00144,0,-5.92053,-5.0079,9,-5.921|-5.321|-5.194|-4.911|-4.779|-4.773|-4.751|-4.730|-4.692
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00145,0,-5.88558,-5.6207,9,-5.886|-5.798|-5.775|-5.603|-5.572|-5.570|-5.486|-5.460|-5.436
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00146,0,-5.24967,-4.8986,9,-5.250|-5.125|-5.095|-5.063|-5.045|-4.740|-4.613|-4.607|-4.550
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00147,0,-4.30851,-3.6388,9,-4.309|-4.191|-3.691|-3.518|-3.446|-3.442|-3.402|-3.392|-3.358
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00148,0,-4.12695,-3.6451,9,-4.127|-4.063|-4.015|-3.670|-3.464|-3.400|-3.386|-3.369|-3.312
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00149,0,-5.91403,-5.5732,9,-5.914|-5.751|-5.697|-5.649|-5.564|-5.499|-5.486|-5.310|-5.288
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00150,0,-7.05253,-6.2702,9,-7.053|-6.842|-6.521|-6.494|-6.303|-6.020|-5.805|-5.773|-5.623
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00151,0,-5.88007,-5.4092,9,-5.880|-5.639|-5.560|-5.419|-5.411|-5.307|-5.193|-5.162|-5.112
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00152,0,-6.80494,-5.8855,9,-6.805|-6.496|-6.199|-6.148|-6.005|-5.505|-5.388|-5.218|-5.207
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00153,0,-4.13079,-3.5694,9,-4.131|-3.961|-3.936|-3.824|-3.298|-3.287|-3.285|-3.226|-3.178
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00154,0,-6.15472,-5.1473,9,-6.155|-5.455|-5.300|-5.282|-4.958|-4.819|-4.792|-4.787|-4.779
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00155,0,-5.83172,-5.3274,9,-5.832|-5.617|-5.432|-5.331|-5.289|-5.241|-5.238|-4.987|-4.980
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00156,0,-4.98393,-4.5794,9,-4.984|-4.653|-4.590|-4.576|-4.497|-4.496|-4.485|-4.476|-4.458
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00157,0,-5.04576,-4.5234,9,-5.046|-4.940|-4.570|-4.455|-4.432|-4.426|-4.337|-4.256|-4.249
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00158,0,-7.10585,-6.3873,9,-7.106|-7.037|-6.454|-6.337|-6.277|-6.258|-6.153|-6.006|-5.858
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00159,0,-7.1004,-5.2818,9,-7.100|-5.989|-5.626|-4.977|-4.881|-4.880|-4.832|-4.645|-4.606
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00160,0,-4.59036,-4.3248,9,-4.590|-4.524|-4.517|-4.386|-4.339|-4.218|-4.157|-4.150|-4.043
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00161,0,-5.2416,-4.5032,9,-5.242|-4.503|-4.444|-4.436|-4.435|-4.420|-4.385|-4.333|-4.332
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00162,0,-7.1326,-5.9478,9,-7.133|-6.166|-6.110|-6.040|-5.768|-5.766|-5.520|-5.520|-5.508
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00163,0,-4.06962,-3.7489,9,-4.070|-3.886|-3.883|-3.743|-3.723|-3.711|-3.636|-3.550|-3.539
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00164,0,-6.69634,-6.2742,9,-6.696|-6.679|-6.511|-6.306|-6.279|-6.070|-6.019|-5.987|-5.921
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00165,0,-5.89131,-5.6009,9,-5.891|-5.752|-5.746|-5.643|-5.543|-5.503|-5.491|-5.432|-5.407
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00166,0,-4.74376,-4.0536,9,-4.744|-4.478|-4.341|-4.061|-3.970|-3.756|-3.729|-3.707|-3.696
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00167,0,-7.04518,-6.5605,9,-7.045|-6.793|-6.517|-6.501|-6.491|-6.480|-6.477|-6.452|-6.289
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00168,0,-5.39931,-4.8688,9,-5.399|-5.250|-5.200|-4.974|-4.874|-4.780|-4.618|-4.370|-4.354
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00169,0,-4.31138,-3.7977,9,-4.311|-4.281|-4.185|-3.841|-3.791|-3.639|-3.462|-3.358|-3.311
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00170,0,-5.50733,-4.8434,9,-5.507|-5.289|-5.011|-4.956|-4.928|-4.598|-4.520|-4.411|-4.370
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00171,0,-6.45057,-5.7501,9,-6.451|-6.281|-5.887|-5.676|-5.666|-5.526|-5.467|-5.425|-5.373
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00172,0,-6.74504,-5.8771,9,-6.745|-6.651|-6.133|-5.843|-5.692|-5.583|-5.495|-5.393|-5.360
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00173,0,-5.12862,-4.4147,9,-5.129|-4.626|-4.622|-4.406|-4.278|-4.238|-4.225|-4.116|-4.093
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00174,0,-5.69143,-4.767,9,-5.691|-5.203|-5.038|-4.738|-4.558|-4.550|-4.460|-4.335|-4.328
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00175,0,-6.26626,-5.6633,9,-6.266|-6.249|-5.731|-5.680|-5.571|-5.465|-5.380|-5.364|-5.262
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00176,0,-5.90116,-5.127,9,-5.901|-5.507|-5.109|-5.079|-5.062|-4.961|-4.886|-4.836|-4.801
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00177,0,-6.49592,-6.2553,9,-6.496|-6.453|-6.448|-6.402|-6.334|-6.244|-6.058|-5.985|-5.878
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00178,0,-7.25354,-6.5564,9,-7.254|-6.972|-6.631|-6.621|-6.564|-6.543|-6.274|-6.158|-5.990
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00179,0,-5.72827,-5.1817,9,-5.728|-5.497|-5.398|-5.267|-5.086|-5.017|-4.934|-4.893|-4.815
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00180,0,-5.87545,-4.9568,9,-5.875|-5.319|-5.147|-5.009|-4.904|-4.873|-4.623|-4.458|-4.403
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00181,0,-5.85219,-5.3363,9,-5.852|-5.727|-5.408|-5.339|-5.338|-5.270|-5.048|-5.033|-5.013
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00182,0,-5.40705,-4.734,9,-5.407|-5.183|-5.149|-4.996|-4.611|-4.384|-4.357|-4.279|-4.241
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00183,0,-5.56707,-5.0563,9,-5.567|-5.411|-5.295|-5.206|-5.113|-4.995|-4.763|-4.690|-4.467
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00184,0,-6.18792,-5.5364,9,-6.188|-5.994|-5.788|-5.656|-5.402|-5.254|-5.249|-5.149|-5.147
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00185,0,-6.50612,-5.7852,9,-6.506|-6.253|-6.108|-5.873|-5.666|-5.569|-5.555|-5.296|-5.240
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00186,0,-7.28322,-6.4324,9,-7.283|-7.003|-6.540|-6.467|-6.367|-6.220|-6.149|-5.976|-5.887
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00187,0,-4.25621,-4.0816,9,-4.256|-4.223|-4.218|-4.179|-4.114|-4.098|-4.055|-3.799|-3.793
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00188,0,-5.34874,-5.1301,9,-5.349|-5.293|-5.195|-5.194|-5.181|-5.047|-5.003|-4.956|-4.955
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00189,0,-4.58956,-4.0498,9,-4.590|-4.466|-4.364|-4.055|-3.932|-3.805|-3.784|-3.727|-3.726
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00190,0,-6.56816,-5.9171,9,-6.568|-6.086|-5.990|-5.979|-5.970|-5.719|-5.703|-5.656|-5.582
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00191,0,-5.88712,-5.1577,9,-5.887|-5.571|-5.537|-5.314|-5.062|-4.929|-4.711|-4.705|-4.702
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00192,0,-5.28606,-5.0151,9,-5.286|-5.254|-5.206|-5.181|-5.069|-4.937|-4.923|-4.656|-4.623
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00193,0,-5.8995,-5.5214,9,-5.899|-5.700|-5.563|-5.534|-5.482|-5.463|-5.407|-5.332|-5.312
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00194,0,-6.89467,-6.0692,9,-6.895|-6.593|-6.104|-6.041|-5.868|-5.843|-5.826|-5.735|-5.717
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00195,0,-5.86982,-5.4376,9,-5.870|-5.771|-5.721|-5.715|-5.404|-5.237|-5.206|-5.055|-4.959
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00196,0,-7.16471,-6.7658,9,-7.165|-7.072|-7.068|-7.032|-6.731|-6.546|-6.540|-6.384|-6.354
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00197,0,-5.89717,-5.4206,9,-5.897|-5.566|-5.555|-5.350|-5.339|-5.338|-5.281|-5.264|-5.194
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00198,0,-5.76349,-5.2068,9,-5.763|-5.444|-5.375|-5.341|-5.096|-5.024|-5.021|-4.909|-4.888
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00199,0,-4.94209,-4.5109,9,-4.942|-4.670|-4.502|-4.481|-4.451|-4.448|-4.391|-4.362|-4.351
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00200,0,-6.37575,-5.4046,9,-6.376|-5.941|-5.719|-5.519|-5.361|-4.998|-4.927|-4.923|-4.877
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00201,0,-6.19767,-5.9079,9,-6.198|-6.057|-6.002|-5.983|-5.883|-5.836|-5.817|-5.708|-5.687
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00202,0,-5.68527,-4.9295,9,-5.685|-5.316|-5.166|-4.977|-4.879|-4.825|-4.725|-4.456|-4.336
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00203,0,-6.40719,-5.1481,9,-6.407|-5.413|-5.376|-5.272|-4.935|-4.797|-4.777|-4.724|-4.633
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00204,0,-4.96963,-4.0631,9,-4.970|-4.230|-4.222|-4.042|-3.913|-3.884|-3.815|-3.764|-3.729
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00205,0,-5.20704,-4.9333,9,-5.207|-5.100|-5.030|-4.947|-4.921|-4.907|-4.877|-4.856|-4.555
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00206,0,-7.72658,-6.2385,9,-7.727|-7.499|-6.537|-5.889|-5.760|-5.749|-5.701|-5.650|-5.635
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00207,0,-6.37107,-5.6596,9,-6.371|-6.356|-6.224|-5.427|-5.405|-5.336|-5.309|-5.272|-5.238
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00208,0,-7.39915,-6.4891,9,-7.399|-7.123|-6.855|-6.417|-6.364|-6.190|-6.087|-6.022|-5.945
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00209,0,-6.44266,-5.8377,9,-6.443|-5.989|-5.897|-5.873|-5.800|-5.652|-5.640|-5.633|-5.612
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00210,0,-7.5427,-6.8407,9,-7.543|-7.458|-7.372|-6.722|-6.698|-6.691|-6.454|-6.407|-6.222
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00211,0,-5.82605,-5.1933,9,-5.826|-5.294|-5.271|-5.250|-5.057|-5.043|-5.031|-4.997|-4.970
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00212,0,-6.34793,-5.8255,9,-6.348|-5.889|-5.848|-5.840|-5.838|-5.807|-5.712|-5.710|-5.438
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00213,0,-6.47644,-6.0707,9,-6.476|-6.141|-6.131|-6.120|-6.080|-5.963|-5.933|-5.927|-5.866
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00214,0,-7.1007,-6.1195,9,-7.101|-6.878|-6.825|-6.177|-5.826|-5.608|-5.558|-5.554|-5.550
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00215,0,-5.87053,-5.142,9,-5.871|-5.851|-5.390|-5.081|-5.013|-4.845|-4.779|-4.728|-4.719
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00216,0,-5.42094,-5.1461,9,-5.421|-5.364|-5.218|-5.146|-5.094|-5.087|-5.035|-4.974|-4.974
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00217,0,-5.54274,-5.1064,9,-5.543|-5.467|-5.365|-5.170|-4.954|-4.906|-4.892|-4.858|-4.803
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00218,0,-6.30701,-5.7379,9,-6.307|-6.212|-5.886|-5.719|-5.627|-5.622|-5.619|-5.328|-5.322
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00219,0,-4.25263,-4.0493,9,-4.253|-4.151|-4.137|-4.123|-4.107|-4.073|-3.997|-3.805|-3.798
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00220,0,-6.67765,-6.0077,9,-6.678|-6.137|-6.006|-5.941|-5.908|-5.897|-5.860|-5.831|-5.812
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00221,0,-6.75053,-6.0048,9,-6.751|-6.283|-6.264|-5.989|-5.854|-5.794|-5.722|-5.722|-5.664
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00222,0,-5.17456,-4.8855,9,-5.175|-5.023|-4.882|-4.858|-4.853|-4.840|-4.820|-4.788|-4.731
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00223,0,-5.69296,-4.8496,9,-5.693|-5.118|-5.045|-5.038|-4.848|-4.640|-4.597|-4.353|-4.314
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00224,0,-4.33674,-3.8729,9,-4.337|-4.290|-4.158|-4.100|-3.844|-3.681|-3.584|-3.508|-3.355
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00225,0,-6.44349,-6.164,9,-6.443|-6.304|-6.192|-6.173|-6.165|-6.117|-6.056|-6.028|-5.997
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00226,0,-5.43565,-5.0464,9,-5.436|-5.214|-5.167|-5.139|-5.016|-5.005|-4.906|-4.817|-4.718
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00227,0,-4.96052,-3.8656,9,-4.961|-4.106|-4.001|-3.977|-3.927|-3.500|-3.479|-3.424|-3.416
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00228,0,-5.24662,-4.9485,9,-5.247|-5.245|-5.153|-5.043|-4.922|-4.771|-4.735|-4.726|-4.694
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00229,0,-4.33687,-3.7767,9,-4.337|-4.047|-3.836|-3.796|-3.722|-3.602|-3.576|-3.560|-3.516
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00230,0,-5.74258,-5.124,9,-5.743|-5.563|-5.292|-5.180|-5.177|-5.106|-4.882|-4.599|-4.574
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00231,0,-5.69314,-5.2675,9,-5.693|-5.520|-5.405|-5.374|-5.255|-5.238|-5.009|-4.979|-4.934
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00232,0,-6.04873,-5.2581,9,-6.049|-5.405|-5.344|-5.316|-5.208|-5.061|-5.054|-4.980|-4.906
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00233,0,-6.86367,-6.3573,9,-6.864|-6.803|-6.438|-6.421|-6.277|-6.234|-6.147|-6.118|-5.915
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00234,0,-5.53018,-4.9078,9,-5.530|-5.498|-5.028|-4.772|-4.770|-4.689|-4.639|-4.627|-4.617
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00235,0,-4.19319,-3.5125,9,-4.193|-3.623|-3.619|-3.553|-3.546|-3.469|-3.219|-3.199|-3.192
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00236,0,-6.34937,-6.0588,9,-6.349|-6.265|-6.239|-6.101|-6.031|-6.028|-6.022|-5.757|-5.737
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00237,0,-6.35337,-5.5502,9,-6.353|-6.148|-5.823|-5.466|-5.388|-5.248|-5.240|-5.205|-5.079
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00238,0,-7.32096,-6.7409,9,-7.321|-7.081|-7.027|-6.755|-6.574|-6.542|-6.506|-6.443|-6.419
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00239,0,-5.80301,-5.1145,9,-5.803|-5.448|-5.407|-5.161|-5.010|-4.873|-4.811|-4.777|-4.741
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00240,0,-6.17117,-5.8314,9,-6.171|-6.121|-6.060|-5.989|-5.821|-5.794|-5.744|-5.399|-5.383
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00241,0,-6.55017,-6.2061,9,-6.550|-6.451|-6.384|-6.326|-6.237|-6.180|-6.020|-5.865|-5.841
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00242,0,-5.31411,-5.0505,9,-5.314|-5.292|-5.169|-5.088|-5.062|-5.043|-4.862|-4.817|-4.806
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00243,0,-6.45245,-5.665,9,-6.452|-5.946|-5.834|-5.823|-5.445|-5.392|-5.382|-5.380|-5.332
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00244,0,-6.9618,-6.6348,9,-6.962|-6.764|-6.704|-6.703|-6.613|-6.548|-6.490|-6.465|-6.463
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00245,0,-6.53,-5.9788,9,-6.530|-6.502|-6.126|-5.942|-5.942|-5.813|-5.768|-5.660|-5.527
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00246,0,-6.80075,-5.6291,9,-6.801|-5.769|-5.704|-5.614|-5.528|-5.493|-5.317|-5.236|-5.199
+terra_3ibk_vinardo_s1,TERRA,3IBK,vinardo,1,multi-structure stability,L00247,0,-4.43721,-3.4979,9,-4.437|-3.942|-3.465|-3.434|-3.350|-3.334|-3.235|-3.152|-3.132

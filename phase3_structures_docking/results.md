@@ -5,10 +5,21 @@ Run 2026-12-21. Pre-registered in `prereg.md`, which was committed before anythi
 provenance tag: `[VERIFIED]` computed in this phase, `[INHERITED]` taken from an earlier phase or
 a publication, `[INFERRED]` reasoned rather than measured.
 
-**Status: the pre-registered gate FAILED, and failed harder than predicted.** The docking score
-does not rank ROBIN's G-quadruplex hits above non-hits; on the primary cell it ranks them
-*below* non-hits, significantly so. Phases 4, 4b and 4c therefore do not run on docked-pose
-scores. That consequence was written into `prereg.md` §4 before the run, not chosen afterwards.
+**Status: the pre-registered gate FAILED, on every cell, and failed harder than predicted.**
+
+In the words `prereg.md` §4 required in advance if the control came out this way: **heavy-atom
+count ranks the hits as well as the docking score does — on CKIT, to the fourth decimal place —
+so the docking contributed nothing.** On the primary cell the score is worse than that: it ranks
+ROBIN's TERRA hits *below* non-hits, below the permutation null at two-sided p = 0.0010. Swapping
+the receptor for a non-quadruplex RNA changes the ranking less than swapping one scoring function
+for the other does. Phases 4, 4b and 4c therefore do not run on docked-pose scores.
+
+**Pose geometry is a separate claim, and it partly survives.** 47 of 48 redocked poses land on
+the deposited ligand's own region, and on one receptor — the KRAS NMR complex 7X8M — `vina`
+reproduces the deposited pose to 0.6 Å while its score on that same receptor still cannot rank
+that target's hits. Both consequences were written into `prereg.md` §4 before the run, not chosen
+afterwards: geometry may serve Phase 4b **as a hypothesis generator, never as evidence**, and
+scores may not serve it at all.
 
 ---
 
@@ -45,12 +56,12 @@ used, derived in-script rather than hard-coded, and reproducing Phase 2's per-ta
 exactly. For each scored target: every ROBIN hit plus a seeded random sample of 150 non-hits.
 Desalted with `LargestFragmentChooser`, one ETKDGv3 conformer, MMFF94s-minimised.
 
-| Target | A2 grade | Receptor(s) docked | Ligands | Hits | Base rate in the docked set | Screen's own base rate |
+| Target | A2 grade | Receptor(s) with a scored cell | Ligands | Hits | Base rate in the docked set | Screen's own base rate |
 |---|---|---|---|---|---|---|
-| TERRA | E2 | 2M18 (NMR, exact 10-mer), 3IBK (X-ray, close variant) | 248 | 98 | 0.3952 | 98/19,190 = 0.0051 |
-| CKIT | E3 | 2O3M (NMR, exact construct), 4WO2 (X-ray, native, K⁺) | 218 | 68 | 0.3119 | 68/19,190 = 0.0035 |
-| KRAS | E2 | 6T2G (NMR, same-gene partial overlap, K⁺) | 236 | 86 | 0.3644 | 86/19,190 = 0.0045 |
-| RRE2B (decoy) | — | 1CSL (X-ray, a **non**-quadruplex ROBIN RNA target) | same sets | — | — | — |
+| TERRA | E2 | **2M18** (NMR, exact 10-mer) and **3IBK** (X-ray, close variant) | 248 | 98 | 0.3952 | 98/19,190 = 0.0051 |
+| CKIT | E3 | **2O3M** (NMR, exact construct) | 218 | 68 | 0.3119 | 68/19,190 = 0.0035 |
+| KRAS | E2 | **7X8M** (NMR, same gene, the receptor redocking validated) | 236 | 86 | 0.3644 | 86/19,190 = 0.0045 |
+| RRE2B (decoy) | — | **1CSL** (X-ray, a **non**-quadruplex ROBIN RNA target) | the same three sets | — | — | — |
 
 **The two base-rate columns are both printed everywhere a ranking metric appears.** By
 construction every hit was docked and only a sample of non-hits, so the docked set's base rate is
@@ -64,8 +75,9 @@ rather than quietly dropped.
 
 **Programs** `[VERIFIED]` — smina (Oct 15 2019 build, AutoDock Vina 1.1.2 lineage), scoring
 functions `vinardo` and `vina`, exhaustiveness 8, 9 modes, box = the whole nucleic acid + 8 Å
-(`--autobox_ligand <receptor> --autobox_add 8`), i.e. **blind to the binding site**, three fixed
-seeds. AutoDock Vina 1.2.5 is also installed and was not needed.
+(`--autobox_ligand <receptor> --autobox_add 8`), i.e. **blind to the binding site**. Redocking ran
+three fixed seeds per complex per scoring function; each scored cell ran one (see §7). AutoDock
+Vina 1.2.5 is also installed and was not needed.
 
 **Declared method deviations, both limitations and not satisfied requirements:**
 
@@ -163,9 +175,22 @@ rate** *and* its AUROC exceeds that cell's **seed maximum**, not its mean.
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | **TERRA (primary)** | E2 | 2M18 | vinardo | 248 | 0.3952 | **0.3563** [0.284, 0.428] | **below**, p=0.0010 | 0.3347 | **0.847×** | 20.0% | 0.5396 | 1.082× | **FAIL** |
 | TERRA | E2 | 2M18 | vina | 248 | 0.3952 | **0.3428** [0.271, 0.413] | **below**, p=0.0010 | 0.3123 | **0.790×** | 20.0% | 0.5396 | 1.082× | **FAIL** |
+| TERRA | E2 | 3IBK | vinardo | 248 | 0.3952 | **0.3900** [0.318, 0.464] | **below**, p=0.0040 | 0.3376 | **0.854×** | 24.0% | 0.5396 | 1.082× | **FAIL** |
 | CKIT | E3 | 2O3M | vinardo | 218 | 0.3119 | 0.5407 [0.454, 0.623] | inside, p=0.32 | 0.3320 | 1.064× | 31.8% | 0.6286 | 1.365× | **FAIL** |
+| KRAS | E2 | 7X8M | vina | 236 | 0.3644 | 0.4575 [0.378, 0.540] | inside, p=0.28 | 0.3883 | 1.065× | 37.5% | 0.5448 | 1.099× | **FAIL** |
 
-GATE_EXTRA_ROWS
+95% CIs are 2,000-sample bootstraps over ligands; nulls are 2,000 label permutations, reported
+two-sided because an AUROC *below* the null is a real result here and the pre-registered
+one-sided test in docking's favour would have reported it as p = 1.
+
+`[VERIFIED]` **The KRAS cell is the one that separates pose accuracy from ranking, and it was
+placed there on purpose.** 7X8M is the receptor on which redocking *succeeded* — `vina`
+reproduced the deposited berberine pose to 0.59–0.62 Å on five of six runs (§2) — so the search
+and the placement are demonstrably right on this system. The same program's score on the same
+receptor still cannot rank ROBIN's 86 KRAS hits: AUROC 0.4575, inside the permutation null, lift
+1.065×, against Phase 2's ligand-only 0.5448 with no structure at all. **Getting the pose right
+does not make the score informative.** KRAS carries a scored cell because scope Amendment 2 makes
+the gene the unit of scope; it earned its place in the argument as well.
 
 Read in order:
 
@@ -187,9 +212,10 @@ Read in order:
   deposited poses five times better than `vinardo` (§2), ranks very slightly *worse*: 0.3428
   against 0.3563.
 - `[VERIFIED, prediction scored]` `prereg.md` §4 pre-stated **lift 1.0–1.3× and AUROC 0.50–0.57**.
-  The observed lift (0.790–1.064×) and AUROC (0.343–0.541) fall **below the bottom of both stated
-  ranges** on two of the three cells. The prediction was right about the direction of the verdict
-  and **too generous about its size**; it is recorded as such, not as met.
+  Observed: lift 0.790–1.065× — **below the bottom of the stated range on all three TERRA cells**,
+  inside it on CKIT and KRAS; AUROC 0.343–0.541 — **below the stated range on four of the five
+  cells**, with only CKIT's 0.5407 inside it. The prediction was right about the direction of the
+  verdict and **too generous about its size**; it is recorded as such, not as met.
 
 ---
 
@@ -208,7 +234,9 @@ the docking contributed nothing, and that sentence goes in the abstract of `resu
 |---|---|---|---|---|
 | TERRA 2M18 vinardo | 0.3563 | 0.4054 | 0.3819 | 0.379 |
 | TERRA 2M18 vina | 0.3428 | 0.4054 | 0.3683 | 0.565 |
+| TERRA 3IBK vinardo | 0.3900 | 0.4054 | 0.4181 | 0.412 |
 | CKIT 2O3M vinardo | 0.5407 | **0.5407** | 0.5301 | 0.368 |
+| KRAS 7X8M vina | 0.4575 | 0.4174 | 0.4959 | 0.396 |
 
 `[VERIFIED]` **On CKIT, counting the ligand's heavy atoms ranks the hits exactly as well as
 docking them does: AUROC 0.540686 either way.** The two are not the same ranking — they correlate
@@ -219,36 +247,78 @@ though both are below 0.5.
 
 `[VERIFIED, declared post hoc]` Because the size control came back below 0.5 — the hits are
 *smaller* than the sampled non-hits, which was not anticipated — three further trivial properties
-were scored on the identical split. On TERRA: molecular weight 0.4113, **rotatable-bond count
-0.5566**, ligand efficiency (−affinity per heavy atom) 0.4665. **Counting rotatable bonds
-out-ranks the docking score by 0.20 AUROC**, and is the only score in the phase that puts TERRA
-hits above chance at all. These four are not part of the gate and do not change it; they are
-labelled post hoc in the CSV with a `post_hoc` column.
+were scored on the identical split: molecular weight, rotatable-bond count, and ligand efficiency
+(−affinity per heavy atom). `tables/phase3_property_baselines.csv`, where they carry a `post_hoc`
+column. They are not part of the gate and do not change it.
+
+**`[VERIFIED]` On all three targets, some property a chemist could count on a napkin out-ranks the
+docking score:**
+
+| Target | Docking score AUROC | Best trivial property | Its AUROC |
+|---|---|---|---|
+| TERRA | 0.3563 / 0.3428 / 0.3900 | rotatable-bond count | **0.5566** |
+| CKIT | 0.5407 | molecular weight | **0.5690** |
+| KRAS | 0.4575 | ligand efficiency | **0.5704** |
+
+On TERRA, rotatable-bond count out-ranks the docking score by 0.20 AUROC and is the **only** score
+in the whole phase that puts TERRA hits above chance at all. None of these three properties is
+impressive in absolute terms — 0.55–0.57 — and that is the point: the docking score does not
+reach even that.
 
 ### Control 2 — the decoy receptor
 
 The same ligands docked into **1CSL, the Rev-response-element high-affinity site — one of ROBIN's
 own 21 non-quadruplex RNA targets**, so these compounds were screened against it too.
 
-| Comparison | AUROC into the quadruplex | AUROC into the decoy | Gap | ρ between the two score sets |
+| Comparison | AUROC, quadruplex | AUROC, decoy | Gap | ρ between the two score sets |
 |---|---|---|---|---|
-| TERRA, vinardo, 2M18 vs 1CSL | 0.3563 | 0.3518 | **0.0045** | **0.721** |
-| TERRA, vinardo vs vina, both into 2M18 | 0.3563 | 0.3428 | 0.0135 | **0.562** |
+| TERRA, **vinardo**, 2M18 vs 1CSL | 0.3563 | 0.3518 | **0.0045** | **0.721** |
+| TERRA, **vina**, 2M18 vs 1CSL | 0.3428 | 0.3337 | **0.0091** | **0.858** |
+| KRAS, **vina**, 7X8M vs 1CSL | 0.4575 | 0.4087 | **0.0488** | **0.655** |
+| *for comparison:* vinardo vs vina, **both into 2M18** | 0.3563 | 0.3428 | 0.0135 | **0.562** |
 
 `[VERIFIED]` **The sharpest single result in this phase: changing the receptor from a
 G-quadruplex to a non-quadruplex RNA duplex perturbs the ranking *less* than changing the scoring
-function on the same receptor** — ρ = 0.721 against ρ = 0.562. A score that moves more when you
-swap `vinardo` for `vina` than when you swap the quadruplex for something that is not a
-quadruplex is a property of the ligands, not a recognition event. The AUROC gap between target and
-decoy is 0.0045, inside any reasonable noise band.
+function on the same receptor.** Swapping the receptor leaves ρ = 0.721 (`vinardo`) or 0.858
+(`vina`); swapping the scoring function on the same receptor leaves only ρ = 0.562. A score that
+moves more when you change the function than when you change what you are docking into is a
+property of the ligands, not a recognition event. The AUROC gap between target and decoy is
+0.0045–0.0488 — inside or barely outside any reasonable noise band, and in every pair the decoy is
+below chance as well. KRAS shows the largest gap of the three (0.0488) and the lowest
+target-vs-decoy correlation (0.655); it is still a gap between two cells that both sit inside or
+below the null.
 
-CONTROLS_EXTRA
+A second reading of the same two tables, worth keeping separate: `[VERIFIED]` **the docking score's
+dependence on ligand size varies more between receptors than its ranking does.** ρ(score, heavy
+atoms) is 0.379 for TERRA into 2M18 but 0.715 for the same ligands and scoring function into
+1CSL; for KRAS, 0.396 into 7X8M and 0.711 into 1CSL. The receptor changes *how much of the score
+is size*, and still does not change *which compounds come out on top*.
 
 ---
 
 ## 5. Multi-structure stability
 
-RESULTS_STABILITY_PLACEHOLDER
+`prereg.md` §5 asked for the Spearman correlation between per-ligand scores across two structures
+of the same target, **reported next to the same correlation against the decoy receptor**, because
+"only the gap between them says anything about the target". It pre-stated ρ ≈ 0.6–0.85 and warned
+that the number would look reassuring and would not be.
+
+`[VERIFIED]` TERRA's 248 ligands, `vinardo`, scored against both retained TERRA structures:
+
+| Pair | What differs | ρ |
+|---|---|---|
+| 2M18 vs **3IBK** | two structures of the **same target** | **0.728** |
+| 2M18 vs **1CSL** | quadruplex vs a **non-quadruplex RNA** | **0.721** |
+| | **gap** | **0.007** |
+
+`[VERIFIED, prediction scored]` **ρ = 0.728 falls inside the pre-stated 0.6–0.85, and the gap
+against the decoy is 0.007.** Two different experimental structures of the same quadruplex agree
+with each other no better than one of them agrees with a non-quadruplex RNA duplex. The warning
+written into `prereg.md` before the run was the right one: the correlation is carried by what the
+ligands are, not by what they are docked into.
+
+`[VERIFIED]` 3IBK's own gate cell is in §3: AUROC 0.3900, below the null (p = 0.0040), lift
+0.854×. The second structure neither rescues the target nor contradicts the first.
 
 ---
 
@@ -289,6 +359,23 @@ is made for the gate cell.** Labels were computed where the finder matched its r
 DSSR, but **no finding in this phase rests on them**, and Phase 4b must run DSSR rather than
 inherit them.
 
+`[VERIFIED]` For the record, and for Phase 4b to check against DSSR, the labels that were computed
+on the two validated receptors that carry a full docking job
+(`tables/phase3_pose_regions_*.csv`, top pose of each ligand):
+
+| Job | Receptor | Terminal tetrad | Loop | Flank | Groove | Tetrad-face stacked |
+|---|---|---|---|---|---|---|
+| CKIT, 2O3M | c-kit1 NMR | 19.7% | **73.9%** | 4.6% | 1.8% | 33.0% |
+| TERRA, 3IBK | bimolecular crystal | **68.1%** | 1.6% | 29.4% | 0.8% | 83.5% |
+
+`prereg.md` §6 expected "a tetrad-face majority". `[VERIFIED]` **It holds on one receptor and not
+on the other** — 83.5% stacked on 3IBK against 33.0% on 2O3M, where the top pose lands in the loop
+region for three ligands in four. **Nothing is concluded from either column.** `prereg.md` §0 bars
+a tetrad-stacking majority in advance from being cited as support for the mechanism, the finder
+failed its own validation above, and these two receptors disagree with each other by 48
+percentage points — which is itself the caution Phase 4b needs: *which* structure of a target you
+dock into decides where the poses land.
+
 One fault found in the finder's wiring, fixed, and worth carrying forward:
 `[VERIFIED]` **`cmd_validate` was reading `<PDB>.pdb`, Open Babel's protonated output, instead of
 `<PDB>_heavy.pdb`.** Open Babel's PDB writer renames residues — 7SXP's whole chain became `UNL`,
@@ -317,6 +404,18 @@ fails silently rather than loudly.**
 - `[INFERRED]` **One conformer per ligand** was handed to the search. Torsions are searched by the
   program; ring conformation is not. Recorded as a limitation, not hidden.
 - `[VERIFIED]` **No claim here touches an E0 target.** MTOR, RB1 and AKTIP were not docked.
+- `[VERIFIED]` **Three of the eight E2+ targets have no scored cell here.** NRAS, VEGF, BCL2,
+  MYC_Pu22 and MYB carry prepared receptors in `tables/phase3_receptors.csv` but no docking job:
+  the gate asked for the target with the most hits, and when it failed on that one, on the one E3
+  target, and on KRAS, docking five more targets would have bought a longer table and no new
+  verdict. Compute was spent on the controls instead, which is where the pre-registration put the
+  weight. The remaining cells are in `scripts/phase3_dock.py`'s job list, in priority order, for
+  anyone who wants them.
+- `[VERIFIED]` **The seed-to-seed check is thin on the ranking side.** Redocking ran three seeds
+  on every complex and showed the search is reproducible (§2). The scored cells ran one seed each,
+  with the second and third TERRA seeds left at the end of the queue. The permutation null and the
+  bootstrap CI in §3 bound the sampling error of the *metric*; they do not bound the docking
+  program's own run-to-run variation on 248 ligands.
 
 ---
 
@@ -352,4 +451,18 @@ fails silently rather than loudly.**
 | `tables/phase3_property_baselines.csv` | trivial-property baselines on the same split |
 | `tables/phase3_controls.csv` | the pre-registered controls |
 | `tables/phase3_gate.csv` | the gate decision per target |
-| `tables/phase3_redock_rmsd.csv` | redocking RMSDs |
+| `tables/phase3_redock_rmsd.csv` | redocking RMSDs, with the matched copy and region labels |
+| `tables/phase3_redock_pose_shift.csv` | centroid shift of each redocked top pose |
+| `tables/phase3_pose_regions_*.csv` | pose region labels, validated receptors only |
+
+The derived structure, ligand and pose files are **not committed** — 27 MB of poses alone. Each is
+regenerated by one command:
+
+```
+python3 -I scripts/phase3_prep_receptors.py <struct_cache_dir> .
+python3 -I scripts/phase3_prep_ligands.py <robin_repo_dir> ligands <TARGET> 150 0
+python3 -I scripts/phase3_dock.py . <path-to-smina> [job_id_substring]
+python3 -I scripts/phase3_redock.py . <path-to-smina>
+python3 -I scripts/phase3_regions.py validate receptors
+python3 -I scripts/phase3_analyse.py . ../phase2_ligand_only_baselines/tables/phase2_cells.csv
+```
