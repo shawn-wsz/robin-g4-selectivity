@@ -80,17 +80,30 @@ def cell_key(job_id):
     return "%s_%s" % (p[0], p[1])
 
 
+def is_repeat(job_id):
+    """True for a cell that repeats another with one thing changed (a second
+    seed, or the 50-runs-per-ligand convergence cell).  A repeat shares its
+    cell_key with the cell it repeats, so without this test it would silently
+    overwrite it in any dict keyed that way, and would be counted as a seventh
+    independent cell in any count of rows."""
+    return job_id.endswith("_s2") or "_n50_" in job_id
+
+
 # ----------------------------------------------------------------- figure 1
 def fig_rdock():
     cav = rows(os.path.join(RDOCK, "phase3_rdock_cavities.csv"))
     gate_r = rows(os.path.join(TAB, "phase3_rdock_gate.csv"))
     gate_v = rows(os.path.join(TAB, "phase3_score_validation.csv"))
     agree = rows(os.path.join(TAB, "phase3_rdock_agreement.csv"))
+    ctl = rows(os.path.join(TAB, "phase3_rdock_controls.csv"))
+    size_auroc = {cell_key(r["job_id"]): f(r, "auroc") for r in ctl
+                  if r["score"] == "heavy_atoms_negated"
+                  and not is_repeat(r["job_id"])}
     if not gate_r:
         print("no rDock gate table yet -- figure 1 skipped")
         return None
 
-    fig, axes = plt.subplots(2, 2, figsize=(6.7, 5.8))
+    fig, axes = plt.subplots(2, 2, figsize=(7.1, 5.8))
     (ax1, ax2), (ax3, ax4) = axes
 
     # (a) cavity volume per receptor, quadruplex against the non-quadruplex decoy
@@ -122,6 +135,8 @@ def fig_rdock():
     def gate_points(gr, gv):
         pts = []
         for r in gr:
+            if is_repeat(r["job_id"]):
+                continue
             pts.append((cell_key(r["job_id"]), "rDock", f(r, "auroc"),
                         f(r, "auroc_ci_lo"), f(r, "auroc_ci_hi"),
                         f(r, "perm_null_lo"), f(r, "perm_null_hi"),
@@ -144,6 +159,11 @@ def fig_rdock():
         return pts
 
     pts = gate_points(gate_r, gate_v)
+    # the repeat cells, drawn beside the cell they repeat rather than as cells
+    # of their own
+    reps = [(cell_key(r["job_id"]), f(r, "auroc"), f(r, "auprc_lift"),
+             "D" if "_n50_" in r["job_id"] else "o")
+            for r in gate_r if is_repeat(r["job_id"])]
     keys = []
     for k, *_ in pts:
         if k not in keys:
@@ -164,20 +184,44 @@ def fig_rdock():
         if prog == "rDock" and thr == thr:
             ax2.plot([xpos[k] - 0.36, xpos[k] + 0.36], [thr, thr], color=META,
                      lw=1.0, ls=(0, (3, 2)), zorder=2)
+        if prog == "rDock" and g == "PASS":
+            ax2.annotate("passes", (x, hi), ha="center", va="bottom",
+                         xytext=(0, 4), textcoords="offset points",
+                         fontsize=7, color=RED)
+    for k, a, lift, marker in reps:
+        if k in xpos:
+            ax2.plot([xpos[k] + off["rDock"] - 0.15], [a], marker, ms=5,
+                     markerfacecolor="none", markeredgecolor=RED,
+                     markeredgewidth=1.1, zorder=3)
+    for k in keys:
+        if k in size_auroc:
+            ax2.plot([xpos[k]], [size_auroc[k]], "v", color=ORANGE, ms=5,
+                     zorder=3, markeredgecolor="white", markeredgewidth=0.5)
     ax2.axhline(0.5, color=META, lw=0.7, ls=":")
     ax2.set_xticks(range(len(keys)))
     ax2.set_xticklabels([CELL_LABEL.get(k, k) + ("\n(decoy)" if k.endswith("1csl")
                                                  else "") for k in keys], fontsize=7)
     ax2.set_ylabel("AUROC (ROBIN hit vs non-hit)")
-    ax2.set_title("No cell reaches its threshold")
+    cells = [r for r in gate_r if not is_repeat(r["job_id"])]
+    npass = sum(1 for r in cells if r.get("gate") == "PASS")
+    ax2.set_title("%d of %d rDock cells clears its threshold"
+                  % (npass, len(cells)) if npass else "No cell reaches its threshold")
     ax2.legend(handles=[
         Line2D([], [], marker="o", color=RED, ls="none", ms=5, label="rDock"),
         Line2D([], [], marker="s", color=BLUE, ls="none", ms=5, label="Vina family"),
         Line2D([], [], color=META, lw=1.0, ls=(0, (3, 2)),
                label="Phase 2 threshold"),
         Line2D([], [], color="#d8d8d8", lw=5, label="null, 95%"),
+        Line2D([], [], marker="v", color=ORANGE, ls="none", ms=5,
+               label="prefer smaller molecules"),
+        Line2D([], [], marker="o", color=RED, ls="none", ms=5,
+               markerfacecolor="none", markeredgewidth=1.1,
+               label="same cell, 2nd seed"),
+        Line2D([], [], marker="D", color=RED, ls="none", ms=5,
+               markerfacecolor="none", markeredgewidth=1.1,
+               label="same cell, 50 runs/ligand"),
     ], loc="upper left", fontsize=7, ncol=2, handlelength=1.4, columnspacing=1.0)
-    ax2.set_ylim(0.25, 0.92)
+    ax2.set_ylim(0.25, 0.95)
     panel_letter(ax2, "b")
 
     # (c) the same cells as enrichment over their own base rate
@@ -189,6 +233,11 @@ def fig_rdock():
         if prog == "rDock" and lthr == lthr:
             ax3.plot([xpos[k] - 0.36, xpos[k] + 0.36], [lthr, lthr], color=META,
                      lw=1.0, ls=(0, (3, 2)), zorder=2)
+    for k, a, lift, marker in reps:
+        if k in xpos and lift == lift:
+            ax3.plot([xpos[k] + off["rDock"] - 0.15], [lift], marker, ms=5,
+                     markerfacecolor="none", markeredgecolor=RED,
+                     markeredgewidth=1.1, zorder=3)
     ax3.axhline(1.0, color=META, lw=0.7, ls=":")
     _lv = [v for _, _, _, _, _, _, _, _, lv, lt, _ in pts for v in (lv, lt) if v == v]
     if _lv:
@@ -207,7 +256,7 @@ def fig_rdock():
     labs, rr, rh, vh = [], [], [], []
     for r in agree:
         k = cell_key(r["rdock_job"])
-        if k.endswith("1csl"):
+        if k.endswith("1csl") or is_repeat(r["rdock_job"]):
             continue
         labs.append(CELL_LABEL.get(k, k))
         rr.append(f(r, "rho_rdock_vs_vina"))
@@ -221,6 +270,11 @@ def fig_rdock():
     ax4.set_xticks(list(idx))
     ax4.set_xticklabels(labs, fontsize=7)
     ax4.axhline(0.0, color="#444", lw=0.8)
+    for i, (a_, b_) in enumerate(zip(rr, vh)):
+        if a_ != a_ or b_ != b_:          # no matched Vina cell on this receptor
+            ax4.annotate("no Vina\ncell here", (i, 0.0), ha="center", va="bottom",
+                         xytext=(0, 3), textcoords="offset points",
+                         fontsize=7, color=META)
     ax4.set_ylabel("Spearman ρ between rankings")
     ax4.set_title("The two rankings disagree")
     ax4.legend(loc="upper left", fontsize=7, handlelength=1.2)

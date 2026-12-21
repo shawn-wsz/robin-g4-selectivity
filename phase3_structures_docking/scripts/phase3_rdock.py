@@ -49,6 +49,9 @@ JOBS = [
      "KRAS second structure, blind as pre-registered"),
     ("ckit_4wo2_rdock_blind_s1", "CKIT", "4WO2", "blind", None,
      "CKIT second structure, blind"),
+    ("kras_6t2g_rdock_blind_s2", "KRAS", "6T2G", "blind", None,
+     "second seed on the one cell that cleared the gate, on the precedent "
+     "section 3 set for the Vina gate cell"),
     ("ckit_2o3m_rdock_blind_n50_s1", "CKIT", "2O3M", "blind", None,
      "convergence check: the same cell at 50 runs per ligand (C.2.3)"),
     ("ckit_1csl_rdock_blind_s1", "CKIT", "1CSL", "blind", None,
@@ -344,9 +347,10 @@ def main(phase3_dir, prefix, job_filter=None):
                 stem = os.path.basename(s)[:-4]
                 out = os.path.join(odir, stem + ".sd")
                 nruns = (N_RUNS_CONVERGENCE if "_n50_" in job_id else N_RUNS)
+                seed = int(job_id.rsplit("_s", 1)[1]) if job_id.rsplit("_s", 1)[-1].isdigit() else SEED
                 cmd = [rxcmd(prefix), "dock", "-i", s, "-o", out,
                        "-r", prm, "-p", "dock.json", "-n", str(nruns),
-                       "-s", str(SEED)]
+                       "-s", str(seed)]
                 running.append((subprocess.Popen(
                     cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
                     env=env_for(prefix), cwd=os.path.dirname(prm)), stem, odir))
@@ -380,12 +384,27 @@ def main(phase3_dir, prefix, job_filter=None):
         print("    %d ligands scored -> %s  (%.1f min)" %
               (len(rows), os.path.basename(csv_path), (time.time() - t0) / 60.0),
               flush=True)
-    with open(os.path.join(root, "phase3_rdock_cavities.csv"), "w", newline="") as fh:
-        w = csv.DictWriter(fh, fieldnames=["receptor", "mode", "n_cavities",
-                                           "total_volume_A3", "largest_cavity_A3"])
+    # Merge with whatever earlier invocations recorded, keyed by receptor and
+    # cavity mode: a resumed run rebuilds no cavity it already has, so writing
+    # only this invocation's rows would leave a file that looks like the whole
+    # cavity table and is not.  (The authority for cavity volumes is the
+    # committed phase3_rdock_cavity_probe.csv, written by the cavity-probe
+    # subcommand on every receptor in one pass.)
+    cav_path = os.path.join(root, "phase3_rdock_cavities.csv")
+    fields = ["receptor", "mode", "n_cavities", "total_volume_A3",
+              "largest_cavity_A3"]
+    merged = {}
+    if os.path.exists(cav_path):
+        with open(cav_path, newline="") as fh:
+            for r in csv.DictReader(fh):
+                merged[(r["receptor"], r["mode"])] = r
+    for r in cav_rows:
+        merged[(str(r["receptor"]), str(r["mode"]))] = r
+    with open(cav_path, "w", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=fields)
         w.writeheader()
-        for r in cav_rows:
-            w.writerow(r)
+        for key in sorted(merged):
+            w.writerow(merged[key])
 
 
 if __name__ == "__main__":

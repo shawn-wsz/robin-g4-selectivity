@@ -1,5 +1,8 @@
 rdock_job,target,receptor,n,rho_rdock_vs_heavy_atoms,vina_job,vina_scoring,n_shared,rho_rdock_vs_vina,rho_vina_vs_heavy_atoms
 ckit_2o3m_rdock_blind_s1,CKIT,2O3M,218,-0.6189,ckit_2o3m_vinardo_s1,vinardo,218,-0.1718,0.3675
+ckit_4wo2_rdock_blind_s1,CKIT,4WO2,218,-0.0765,,,,,
+kras_6t2g_rdock_blind_s1,KRAS,6T2G,236,-0.6593,kras_6t2g_vinardo_s1,vinardo,236,-0.0787,0.2345
+kras_6t2g_rdock_blind_s2,KRAS,6T2G,236,-0.6697,,,,,
 kras_7x8m_rdock_ref_s1,KRAS,7X8M,236,0.1437,kras_7x8m_vina_s1,vina,236,0.4258,0.3959
 terra_1csl_rdock_blind_s1,TERRA,1CSL,248,-0.2491,terra_1csl_vina_s1,vina,248,0.011,0.7153
 terra_3ibk_rdock_face_s1,TERRA,3IBK,248,0.218,terra_3ibk_vinardo_s1,vinardo,248,0.4718,0.4122

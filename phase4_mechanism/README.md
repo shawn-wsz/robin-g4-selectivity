@@ -73,12 +73,21 @@ fixes for this phase, per `../phase3_structures_docking/prereg.md` §4, written 
 Full account in `../phase3_structures_docking/results.md` §9–§11, one page in that folder's
 `brief_notes.md`.
 
-5. **Point 1 now covers two scoring-function families, not one.** rDock — whose intermolecular
-   function was parameterised for nucleic acids, with an explicit stacking term — fails the same
-   unchanged gate on every cell (best: KRAS/7X8M, AUROC 0.535, lift 1.12×, and that cell sits
-   inside its own permutation null). The branch that would have narrowed the verdict to
-   "Vina-family scoring" did not open. The two programs' rankings share at most a fifth of their
-   variance and on CKIT lean in opposite directions.
+5. **Point 1 now covers two scoring-function families, and it has one exception.** rDock —
+   whose intermolecular function was parameterised for nucleic acids, with an explicit stacking
+   term — fails the same unchanged gate on five of six cells. **The sixth passes**: KRAS on
+   6T2G, the G25T mutant conformer, AUROC 0.613, lift 1.37×, permutation p = 0.006. The
+   pre-registered branch for that case is open, so **Phase 4 may not state "docking cannot rank
+   these labels" without naming this cell**. What goes with it: preferring smaller molecules
+   alone gives 0.583 and ligand efficiency 0.619 on the same ligands, the same receptor fails
+   under `vinardo` (0.509), 6T2G's tetrad count disagrees with its publication so it carries no
+   region claim, and it is one cell of six with no multiplicity correction. The ban on
+   docked-pose **scores** in Phases 4, 4b and 4c therefore stands as the working rule, with this
+   cell named as the single place a re-test would start. A second seed on that cell passes too
+   (0.587, rank correlation 0.85 with the first), so the pass is not a seed artifact — but on
+   that seed size alone (0.583) matches the docking score, and removing size leaves 0.479. The
+   two programs' rankings share at most a fifth of their variance and on CKIT lean in opposite
+   directions.
 6. **Point 3 is now measured, and it is stronger than stated.** Two structures of the same target
    agree on 67% of ligands' region tags — against a shuffled baseline of 68%. **Per-ligand
    placement carries no information across structures.** So a geometry hypothesis must name the

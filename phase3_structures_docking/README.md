@@ -1,7 +1,7 @@
 # Phase 3 — Structures and docking — GATE
 
-**Status: run 2026-12-21, re-run the same day with a second scoring function. The gate FAILED
-under both.** Results in
+**Status: run 2026-12-21, re-run the same day with a second scoring function. The gate FAILED on
+every Vina cell and on five of six rDock cells; one rDock cell passed.** Results in
 [`results.md`](results.md); pre-registration in [`prereg.md`](prereg.md), committed before
 anything ran.
 
@@ -17,9 +17,13 @@ partly survives** — 47 of 48 redocked poses land on the deposited ligand's own
 generator, never as evidence**, while docked-pose *scores* may not be used at all.
 
 **Re-run, same day (`prereg.md` Addendum C, `results.md` §9–§11, one page in
-[`brief_notes.md`](brief_notes.md)).** Three additions: rDock, whose scoring function was built
-for nucleic acids, fails the same gate on every cell, so the verdict is about docking and not
-only about Vina; rDock's pocket finder finds **no cavity at all** on three of six quadruplexes
+[`brief_notes.md`](brief_notes.md)).** Three additions. rDock, whose scoring function was
+built for nucleic acids, fails the same gate on five of six cells; **the sixth — KRAS on the
+G25T mutant structure 6T2G — passes** (AUROC 0.613, lift 1.37×, p = 0.006), so the verdict is
+now about docking in general *and* has to name that cell. Beside it: preferring smaller
+molecules alone gives 0.583 on the same ligands and ligand efficiency gives 0.619, the same
+receptor fails under `vinardo`, and it is one cell of six with no multiplicity correction.
+Also: rDock's pocket finder finds **no cavity at all** on three of six quadruplexes
 while the non-quadruplex control has the largest cavity in the set; and per-ligand pose placement
 **does not reproduce between two structures of the same target** (67% region agreement against a
 68% shuffled baseline), which narrows the "geometry survives" claim to within one structure.

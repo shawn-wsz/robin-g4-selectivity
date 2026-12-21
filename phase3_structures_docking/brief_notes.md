@@ -6,14 +6,22 @@ Plain-language notes, one or two sentences each. Every number, caveat and proven
 Figures: `panels/phase3_panel_rdock.png`, `panels/phase3_panel_pose.png`,
 `panels/phase3_panel_phase4b.png`. The CSV behind each panel is named under it.
 
+**The one thing to know:** the gate still fails, but not cleanly — one of six rDock cells passes,
+and the thing that comes closest to passing everywhere is counting a molecule's atoms.
+
 ---
 
 ## Experiment 1 — rDock, the second scoring function
 
 **What it was.** Re-ran the three docking targets with rDock, a program whose scoring function
 was built for nucleic acids (the Vina family was not), keeping the original pass/fail bar.
-**What it means.** The Phase 3 verdict is no longer "Vina can't do this" — it is "docking can't
-do this", which is the stronger and more defensible claim for the board.
+**What it means.** Five of six cells fail exactly as before, so the verdict is about docking and
+not only about Vina — but **one cell passes** (KRAS on the mutant structure 6T2G), and the board
+has to name it rather than claim a clean sweep. Preferring smaller molecules alone gets most of
+the way to that same cell, which is the honest reading and is a better story than a clean
+sweep would have been. Running that one cell again with a different random seed passes again,
+so it is real and not a fluke of the search — but on the second seed "prefer smaller molecules"
+scores the same as the docking score does.
 
 ### Figure `phase3_panel_rdock.png`
 
@@ -27,16 +35,19 @@ CSV: `rdock/phase3_rdock_cavity_probe.csv`
 
 **(b) AUROC for every docking cell, against the bar it had to beat.**
 Describes: how well each program's score separates ROBIN binders from non-binders, with the
-ligand-only Phase 2 bar as a dashed line and the chance band in grey.
-Implies: no cell clears the bar and most sit inside the chance band, so the structural arm stays
-closed to docking scores and Phase 4b keeps using geometry only.
+ligand-only Phase 2 bar dashed, the chance band in grey, and an orange triangle for what you get
+by simply preferring smaller molecules.
+Implies: one cell of six clears the bar (KRAS/6T2G) and the rest sit in the chance band, while
+the orange triangle clears the bar on TERRA where no docking score does — so docked-pose scores
+stay out of Phase 4b as the working rule, with that one cell named as where a re-test would
+start.
 CSV: `tables/phase3_rdock_gate.csv`, `tables/phase3_score_validation.csv`
 
 **(c) The same cells as enrichment over their own hit rate.**
 Describes: how much better than random guessing each cell's top of the list actually is.
-Implies: the best cell is 1.12× and the decoy beats the real receptor, so there is no version of
-this analysis where docking adds screening value — worth saying once, clearly, rather than
-hedging.
+Implies: enrichment runs from 0.82× to 1.37×, and on TERRA the non-quadruplex decoy beats the
+real receptor, so outside the one KRAS cell there is no version of this where docking adds
+screening value.
 CSV: `tables/phase3_rdock_gate.csv`
 
 **(d) Do the two programs agree with each other, or with ligand size?**
@@ -45,7 +56,7 @@ heavy-atom count.
 Implies: the two programs share at most a fifth of their variance and on CKIT point in opposite
 directions, so "the docking score" is not one quantity — a useful cautionary slide, and the
 reason the project does not rest anything on it.
-CSV: `tables/phase3_rdock_agreement.csv`
+CSV: `tables/phase3_rdock_agreement.csv`, `tables/phase3_rdock_controls.csv`
 
 ---
 

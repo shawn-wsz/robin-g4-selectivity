@@ -11,6 +11,7 @@ Writes to <phase3_dir>/tables/:
     phase3_rdock_agreement.csv     rDock vs Vina family vs heavy-atom count
     phase3_pose_stability.csv      top-pose region agreement between structures
     phase3_region_occupancy.csv    region mix per cell, and hits vs non-hits
+    phase3_rdock_replicates.csv    same cell, second seed and 50 runs per ligand
 """
 import csv
 import os
@@ -20,7 +21,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from phase3_analyse import (auroc, auprc, ef_at, auprc_from_auroc, perm_null,
-                            boot_ci, spearman, load, phase2_wtarget)
+                            boot_ci, spearman, load, phase2_wtarget, residualise)
 
 TOP_FRACTIONS = (0.01, 0.05, 0.10)
 
@@ -36,6 +37,15 @@ VINA_MATCH = {
     "ckit_1csl_rdock_blind_s1": "ckit_1csl_vinardo_s1",
     "kras_1csl_rdock_blind_s1": "kras_1csl_vinardo_s1",
 }
+# Repeats of one cell with a single thing changed: a second seed on the cell
+# that passed, on the precedent section 3 set for the Vina gate cell, and the
+# 50-runs-per-ligand convergence check that C.2.3 promised when the search was
+# cut to 5.  Each entry is (reference cell, repeat cell, what differs).
+REPLICATE_PAIRS = [
+    ("kras_6t2g_rdock_blind_s1", "kras_6t2g_rdock_blind_s2", "random seed"),
+    ("ckit_2o3m_rdock_blind_s1", "ckit_2o3m_rdock_blind_n50_s1",
+     "runs per ligand, 5 -> 50"),
+]
 # Phase 2's W-target unit name for each docked target.
 P2_UNIT = {"TERRA": "TERRA", "CKIT": "CKIT", "KRAS": "KRAS"}
 # Cavity mode per cell, from the prereg; carried into every table so that a
@@ -93,7 +103,7 @@ def metrics(y, s):
     return row
 
 
-def part_a_gate(phase3_dir, cells_csv, rdock):
+def part_a_gate(phase3_dir, cells_csv, rdock, props=None):
     p2 = phase2_wtarget(cells_csv)
     out = []
     for job_id, j in sorted(rdock.items()):
@@ -118,10 +128,31 @@ def part_a_gate(phase3_dir, cells_csv, rdock):
             row["phase2_lift_at_this_base_rate"] = round(conv, 4)
             row["gate"] = ("PASS" if (row["auroc"] > ref["auroc_max"]
                                       and row["auprc_lift"] > conv) else "FAIL")
+            # POST HOC, and labelled so everywhere: the same two thresholds
+            # re-applied to the score with its linear dependence on heavy-atom
+            # count removed.  This is context for how much a pass means.  It does
+            # NOT re-decide the gate -- a pre-registered threshold is not raised
+            # after a cell has cleared it.  The pre-registered verdict is `gate`.
+            if props is not None:
+                keep = [i for i in ids if i in props[j["target"]]]
+                yy = [j["rows"][i][1] for i in keep]
+                sr = residualise([-j["rows"][i][0] for i in keep],
+                                 [props[j["target"]][i]["n_heavy"] for i in keep])
+                if 0 < sum(yy) < len(yy):
+                    ar = auroc(yy, sr)
+                    br = sum(yy) / float(len(yy))
+                    lr = auprc(yy, sr) / br
+                    row["post_hoc_auroc_size_removed"] = round(ar, 4)
+                    row["post_hoc_lift_size_removed"] = round(lr, 4)
+                    row["post_hoc_clears_same_thresholds"] = (
+                        "yes" if (ar > ref["auroc_max"] and lr > conv) else "no")
         else:
             row["phase2_auroc_seed_max"] = ""
             row["phase2_lift_at_this_base_rate"] = ""
             row["gate"] = "n/a"
+            row["post_hoc_auroc_size_removed"] = ""
+            row["post_hoc_lift_size_removed"] = ""
+            row["post_hoc_clears_same_thresholds"] = "n/a"
         out.append(row)
     return out
 
@@ -151,6 +182,69 @@ def part_b_agreement(phase3_dir, rdock, vina, props):
                 row["n_shared"] = len(shared)
                 row["rho_rdock_vs_vina"] = round(spearman(a, b), 4)
                 row["rho_vina_vs_heavy_atoms"] = round(spearman(b, hv), 4)
+        out.append(row)
+    return out
+
+
+def part_e_controls(rdock, props):
+    """Section 4's controls, applied to every rDock cell: can a trivial ligand
+    property reproduce the cell, and does the cell survive removing size?"""
+    out = []
+    for job_id, j in sorted(rdock.items()):
+        ids = [i for i in sorted(j["rows"]) if i in props[j["target"]]]
+        y = [j["rows"][i][1] for i in ids]
+        if sum(y) in (0, len(y)):
+            continue
+        s_ = [-j["rows"][i][0] for i in ids]
+        heavy = [props[j["target"]][i]["n_heavy"] for i in ids]
+        mw = [props[j["target"]][i]["mw"] for i in ids]
+        rot = [props[j["target"]][i]["n_rot"] for i in ids]
+        # ligand efficiency: rxdock.score per heavy atom, same orientation
+        le = [a / h if h else 0.0 for a, h in zip(s_, heavy)]
+        base = sum(y) / float(len(y))
+        rows = [("rxdock.score", s_, 0), ("heavy_atoms", heavy, 0),
+                ("heavy_atoms_negated", [-h for h in heavy], 0),
+                ("mol_weight_negated", [-m for m in mw], 1),
+                ("rotatable_bonds_negated", [-r for r in rot], 1),
+                ("ligand_efficiency", le, 1),
+                ("rxdock.score_minus_size", residualise(s_, heavy), 0)]
+        for name, sc, post in rows:
+            a = auroc(y, sc)
+            ap = auprc(y, sc)
+            out.append({"job_id": job_id, "target": j["target"],
+                        "receptor": j["receptor"], "score": name,
+                        "post_hoc": post, "n": len(y), "n_pos": sum(y),
+                        "base_rate": round(base, 4), "auroc": round(a, 4),
+                        "auprc_lift": round(ap / base, 4),
+                        "ef10": round(ef_at(y, sc, 0.10), 4)})
+    return out
+
+
+def part_f_replicates(rdock):
+    """One cell run twice with a single thing changed (C.2.3; section 3).  Reports
+    the rank correlation between the two score vectors on the shared ligands, in
+    the same form section 3 used for the Vina gate cell's seed check."""
+    out = []
+    for ref, rep, what in REPLICATE_PAIRS:
+        row = {"reference_cell": ref, "repeat_cell": rep, "changed": what}
+        if ref in rdock and rep in rdock:
+            a_rows, b_rows = rdock[ref]["rows"], rdock[rep]["rows"]
+            shared = sorted(set(a_rows) & set(b_rows))
+            if len(shared) > 10:
+                a = [-a_rows[i][0] for i in shared]
+                b = [-b_rows[i][0] for i in shared]
+                y = [a_rows[i][1] for i in shared]
+                row.update({"n_shared": len(shared),
+                            "rho": round(spearman(a, b), 4),
+                            "auroc_reference": round(auroc(y, a), 4),
+                            "auroc_repeat": round(auroc(y, b), 4),
+                            "top_decile_precision_reference":
+                                round(ef_at(y, a, 0.10) * sum(y) / len(y), 4),
+                            "top_decile_precision_repeat":
+                                round(ef_at(y, b, 0.10) * sum(y) / len(y), 4)})
+        else:
+            row["n_shared"] = ""
+            row["note"] = "not scored yet" if rep not in rdock else "reference missing"
         out.append(row)
     return out
 
@@ -274,19 +368,40 @@ def main(phase3_dir, cells_csv):
     regions = read_regions(phase3_dir)
     print("rDock cells with scores: %s" % (sorted(rdock) or "none yet"))
 
-    gate = part_a_gate(phase3_dir, cells_csv, rdock)
+    gate = part_a_gate(phase3_dir, cells_csv, rdock, props)
     write(os.path.join(tab, "phase3_rdock_gate.csv"), gate,
           ["job_id", "program", "scoring", "target", "receptor", "cavity_mode",
            "role", "n", "n_pos", "base_rate", "auroc", "auroc_ci_lo",
            "auroc_ci_hi", "auprc", "auprc_lift", "top_decile_precision",
-           "phase2_auroc_seed_max", "phase2_lift_at_this_base_rate", "gate"])
+           "phase2_auroc_seed_max", "phase2_lift_at_this_base_rate", "gate",
+           "post_hoc_auroc_size_removed", "post_hoc_lift_size_removed",
+           "post_hoc_clears_same_thresholds"])
     for g in gate:
-        print("  %-28s %-22s n=%3d base=%.3f AUROC=%.4f lift=%.3fx  %s"
+        print("  %-28s %-30s n=%3d base=%.3f AUROC=%.4f lift=%.3fx  gate=%s  "
+              "post hoc, size removed, clears=%s"
               % (g["job_id"], g["cavity_mode"], g["n"], g["base_rate"],
-                 g["auroc"], g["auprc_lift"], g["gate"]))
+                 g["auroc"], g["auprc_lift"], g["gate"],
+                 g.get("post_hoc_clears_same_thresholds", "")))
 
     write(os.path.join(tab, "phase3_rdock_agreement.csv"),
           part_b_agreement(phase3_dir, rdock, vina, props))
+    ctl = part_e_controls(rdock, props)
+    write(os.path.join(tab, "phase3_rdock_controls.csv"), ctl)
+    for r in ctl:
+        if r["score"] in ("rxdock.score", "heavy_atoms_negated",
+                          "rxdock.score_minus_size"):
+            print("    %-30s %-24s AUROC=%.4f lift=%.3fx"
+                  % (r["job_id"], r["score"], r["auroc"], r["auprc_lift"]))
+    rep = part_f_replicates(rdock)
+    write(os.path.join(tab, "phase3_rdock_replicates.csv"), rep,
+          ["reference_cell", "repeat_cell", "changed", "n_shared", "rho",
+           "auroc_reference", "auroc_repeat",
+           "top_decile_precision_reference", "top_decile_precision_repeat",
+           "note"])
+    for r in rep:
+        print("    repeat: %-30s changed %-22s rho=%s  AUROC %s -> %s"
+              % (r["repeat_cell"], r["changed"], r.get("rho", "n/a"),
+                 r.get("auroc_reference", "n/a"), r.get("auroc_repeat", "n/a")))
     write(os.path.join(tab, "phase3_pose_stability.csv"), part_c_stability(regions))
     write(os.path.join(tab, "phase3_region_occupancy.csv"),
           part_d_occupancy(phase3_dir, regions, vina))
