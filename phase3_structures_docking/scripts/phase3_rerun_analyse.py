@@ -82,8 +82,11 @@ def metrics(y, s):
            "auroc": round(a, 4), "auroc_ci_lo": round(lo, 4),
            "auroc_ci_hi": round(hi, 4),
            "auprc": round(ap, 4), "auprc_lift": round(ap / base, 4),
-           "perm_null_lo": round(null["lo"], 4), "perm_null_hi": round(null["hi"], 4),
-           "perm_p_two_sided": null["p_two_sided"], "perm_direction": null["direction"]}
+           "perm_null_lo": round(null["perm_p05"], 4),
+           "perm_null_hi": round(null["perm_p95"], 4),
+           "perm_null_median": round(null["perm_median"], 4),
+           "perm_p_two_sided": round(null["perm_p_two_sided"], 4),
+           "perm_direction": null["direction"]}
     for f in TOP_FRACTIONS:
         row["ef%d" % int(f * 100)] = round(ef_at(y, s, f), 4)
     row["top_decile_precision"] = round(row["ef10"] * base, 4)

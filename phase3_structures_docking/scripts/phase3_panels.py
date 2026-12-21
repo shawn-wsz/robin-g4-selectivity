@@ -84,13 +84,13 @@ def cell_key(job_id):
 def fig_rdock():
     cav = rows(os.path.join(RDOCK, "phase3_rdock_cavities.csv"))
     gate_r = rows(os.path.join(TAB, "phase3_rdock_gate.csv"))
-    gate_v = rows(os.path.join(TAB, "phase3_gate.csv"))
+    gate_v = rows(os.path.join(TAB, "phase3_score_validation.csv"))
     agree = rows(os.path.join(TAB, "phase3_rdock_agreement.csv"))
     if not gate_r:
         print("no rDock gate table yet -- figure 1 skipped")
         return None
 
-    fig, axes = plt.subplots(2, 2, figsize=(7.2, 6.0))
+    fig, axes = plt.subplots(2, 2, figsize=(6.7, 5.8))
     (ax1, ax2), (ax3, ax4) = axes
 
     # (a) cavity volume per receptor, quadruplex against the non-quadruplex decoy
@@ -110,10 +110,10 @@ def fig_rdock():
             ax1.annotate("none", (i, 40), ha="center", va="bottom",
                          fontsize=7, color=META)
     ax1.set_xticks(range(len(order)))
-    ax1.set_xticklabels(["%s\n%s" % (p_, t) for p_, t in zip(order, tgt)],
-                        fontsize=7)
+    ax1.set_xticklabels(["%s\n%s" % (p_, "decoy" if t.startswith("non-G4") else t)
+                         for p_, t in zip(order, tgt)], fontsize=7)
     ax1.set_ylabel("detected cavity volume (Å$^3$)")
-    ax1.set_title("rDock finds no cavity on %d of %d quadruplexes"
+    ax1.set_title("No cavity on %d of %d quadruplexes"
                   % (nzero, sum(1 for q in isq if q)))
     ax1.set_ylim(0, max(vals) * 1.18 if vals else 1.0)
     panel_letter(ax1, "a")
@@ -127,15 +127,20 @@ def fig_rdock():
                         f(r, "perm_null_lo"), f(r, "perm_null_hi"),
                         f(r, "phase2_auroc_seed_max"), f(r, "auprc_lift"),
                         f(r, "phase2_lift_at_this_base_rate"), r.get("gate", "")))
+        have = {p[0] for p in pts}
+        seen = set()
         for r in gv:
             k = cell_key(r["job_id"])
-            if k in {p[0] for p in pts}:
-                pts.append((k, "Vina family", f(r, "auroc"),
-                            f(r, "auroc_ci_lo"), f(r, "auroc_ci_hi"),
-                            f(r, "perm_null_lo"), f(r, "perm_null_hi"),
-                            f(r, "phase2_auroc_seed_max"), f(r, "auprc_lift"),
-                            f(r, "phase2_lift_converted_to_this_base_rate"),
-                            r.get("gate", "")))
+            # one Vina cell per receptor: the seed-1 cell of the first scoring
+            # function listed, so the two arms are compared like for like.
+            if k not in have or k in seen:
+                continue
+            seen.add(k)
+            pts.append((k, "Vina family", f(r, "auroc"),
+                        f(r, "auroc_ci_lo"), f(r, "auroc_ci_hi"),
+                        f(r, "auroc_perm_p05"), f(r, "auroc_perm_p95"),
+                        float("nan"), f(r, "auprc_lift"), float("nan"),
+                        ""))
         return pts
 
     pts = gate_points(gate_r, gate_v)
@@ -161,16 +166,17 @@ def fig_rdock():
                      lw=1.0, ls=(0, (3, 2)), zorder=2)
     ax2.axhline(0.5, color=META, lw=0.7, ls=":")
     ax2.set_xticks(range(len(keys)))
-    ax2.set_xticklabels([CELL_LABEL.get(k, k) for k in keys], fontsize=7)
+    ax2.set_xticklabels([CELL_LABEL.get(k, k) + ("\n(decoy)" if k.endswith("1csl")
+                                                 else "") for k in keys], fontsize=7)
     ax2.set_ylabel("AUROC (ROBIN hit vs non-hit)")
-    ax2.set_title("No cell reaches its pre-registered threshold")
+    ax2.set_title("No cell reaches its threshold")
     ax2.legend(handles=[
         Line2D([], [], marker="o", color=RED, ls="none", ms=5, label="rDock"),
         Line2D([], [], marker="s", color=BLUE, ls="none", ms=5, label="Vina family"),
         Line2D([], [], color=META, lw=1.0, ls=(0, (3, 2)),
-               label="Phase 2 ligand-only, seed max"),
-        Line2D([], [], color="#d8d8d8", lw=5, label="permutation null, 95%"),
-    ], loc="upper left", fontsize=7, ncol=2, handlelength=1.6)
+               label="Phase 2 threshold"),
+        Line2D([], [], color="#d8d8d8", lw=5, label="null, 95%"),
+    ], loc="upper left", fontsize=7, ncol=2, handlelength=1.4, columnspacing=1.0)
     ax2.set_ylim(0.25, 0.92)
     panel_letter(ax2, "b")
 
@@ -184,12 +190,17 @@ def fig_rdock():
             ax3.plot([xpos[k] - 0.36, xpos[k] + 0.36], [lthr, lthr], color=META,
                      lw=1.0, ls=(0, (3, 2)), zorder=2)
     ax3.axhline(1.0, color=META, lw=0.7, ls=":")
-    ax3.annotate("1.0 = the cell's own base rate", (0.02, 1.0 ), xycoords=("axes fraction", "data"),
-                 xytext=(0, 3), textcoords="offset points", fontsize=7, color=META)
+    _lv = [v for _, _, _, _, _, _, _, _, lv, lt, _ in pts for v in (lv, lt) if v == v]
+    if _lv:
+        ax3.set_ylim(min(_lv) - 0.03, max(_lv) + 0.03)
     ax3.set_xticks(range(len(keys)))
     ax3.set_xticklabels([CELL_LABEL.get(k, k) for k in keys], fontsize=7)
-    ax3.set_ylabel("enrichment (AUPRC ÷ base rate)")
-    ax3.set_title("Enrichment sits at or below the base rate")
+    ax3.set_xticklabels([CELL_LABEL.get(k, k) + ("\n(decoy)" if k.endswith("1csl")
+                                                 else "") for k in keys], fontsize=7)
+    ax3.set_ylabel("enrichment (AUPRC ÷ base rate;\n1.0 = no enrichment)")
+    _lifts = [lv for _, _, _, _, _, _, _, _, lv, _, _ in pts if lv == lv]
+    ax3.set_title("Enrichment spans %.2fx to %.2fx" % (min(_lifts), max(_lifts))
+                  if _lifts else "Enrichment over the base rate")
     panel_letter(ax3, "c")
 
     # (d) what each score agrees with
@@ -200,8 +211,8 @@ def fig_rdock():
             continue
         labs.append(CELL_LABEL.get(k, k))
         rr.append(f(r, "rho_rdock_vs_vina"))
-        rh.append(abs(f(r, "rho_rdock_vs_heavy_atoms")))
-        vh.append(abs(f(r, "rho_vina_vs_heavy_atoms")))
+        rh.append(f(r, "rho_rdock_vs_heavy_atoms"))
+        vh.append(f(r, "rho_vina_vs_heavy_atoms"))
     idx = range(len(labs))
     w = 0.26
     ax4.bar([i - w for i in idx], rr, w, color=PURPLE, label="rDock vs Vina")
@@ -209,10 +220,12 @@ def fig_rdock():
     ax4.bar([i + w for i in idx], vh, w, color=BLUE, label="Vina vs heavy atoms")
     ax4.set_xticks(list(idx))
     ax4.set_xticklabels(labs, fontsize=7)
-    ax4.set_ylabel("|Spearman ρ| between rankings")
-    ax4.set_title("The two programs agree with size, not with each other")
+    ax4.axhline(0.0, color="#444", lw=0.8)
+    ax4.set_ylabel("Spearman ρ between rankings")
+    ax4.set_title("The two rankings disagree")
     ax4.legend(loc="upper left", fontsize=7, handlelength=1.2)
-    ax4.set_ylim(0, 1.0)
+    lim = max([abs(v) for v in rr + rh + vh if v == v] + [0.5])
+    ax4.set_ylim(-lim * 1.15, lim * 1.45)
     panel_letter(ax4, "d")
 
     for ax in (ax1, ax2, ax3, ax4):
@@ -233,7 +246,7 @@ def fig_pose():
     if not occ:
         print("no occupancy table -- figure 2 skipped")
         return None
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(7.2, 3.3),
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(6.9, 3.3),
                                    gridspec_kw={"width_ratios": [1.5, 1.0]})
 
     keys = [cell_key(r["job_id"]) for r in occ]
@@ -268,8 +281,8 @@ def fig_pose():
     for r in stab:
         if "n_shared" not in r or not r.get("agreement"):
             continue
-        labs.append("%s\n%s vs %s" % (r["target"], r.get("receptor_a", "?"),
-                                     r.get("receptor_b", "?")))
+        labs.append("%s vs\n%s" % (r.get("receptor_a", "?"),
+                                   r.get("receptor_b", "?")))
         obs.append(f(r, "agreement"))
         nul.append(f(r, "null_median"))
     if labs:

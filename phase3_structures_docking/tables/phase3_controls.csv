@@ -1,6 +1,7 @@
 job_id,target,control,n,base_rate,docking_auroc,docking_auprc_lift,heavy_atom_auroc,heavy_atom_auprc_lift,size_residual_auroc,size_residual_auprc_lift,spearman_score_vs_heavy,note
 ckit_1csl_vinardo_s1,CKIT,ligand_size,218,0.3119,0.5077,1.0719,0.5407,1.1199,0.4931,1.0424,0.4505,score = -affinity; heavy-atom count used as the score directly (larger = predicted binder)
 ckit_2o3m_vinardo_s1,CKIT,ligand_size,218,0.3119,0.5407,1.0643,0.5407,1.1199,0.5301,1.0381,0.3675,score = -affinity; heavy-atom count used as the score directly (larger = predicted binder)
+ckit_4wo2_vinardo_s1,CKIT,ligand_size,218,0.3119,0.5277,1.2494,0.5407,1.1199,0.5183,1.2,0.3826,score = -affinity; heavy-atom count used as the score directly (larger = predicted binder)
 kras_1csl_vina_s1,KRAS,ligand_size,236,0.3644,0.4087,0.8989,0.4174,0.8988,0.4409,0.8914,0.711,score = -affinity; heavy-atom count used as the score directly (larger = predicted binder)
 kras_6t2g_vinardo_s1,KRAS,ligand_size,236,0.3644,0.5088,1.0847,0.4174,0.8988,0.5283,1.1405,0.2345,score = -affinity; heavy-atom count used as the score directly (larger = predicted binder)
 kras_7x8m_vina_s1,KRAS,ligand_size,236,0.3644,0.4575,1.0655,0.4174,0.8988,0.4959,1.1217,0.3959,score = -affinity; heavy-atom count used as the score directly (larger = predicted binder)
@@ -11,6 +12,7 @@ terra_2m18_vinardo_s1,TERRA,ligand_size,248,0.3952,0.3563,0.847,0.4054,0.9352,0.
 terra_2m18_vinardo_s2,TERRA,ligand_size,248,0.3952,0.3566,0.7888,0.4054,0.9352,0.3782,0.801,0.4085,score = -affinity; heavy-atom count used as the score directly (larger = predicted binder)
 terra_3ibk_vinardo_s1,TERRA,ligand_size,248,0.3952,0.39,0.8543,0.4054,0.9352,0.4181,0.9075,0.4122,score = -affinity; heavy-atom count used as the score directly (larger = predicted binder)
 ckit_2o3m_vinardo_s1,CKIT,decoy_receptor,218,0.3119,0.5407,1.0643,0.5077,1.0719,,,0.6569,columns headed heavy_atom_* hold the DECOY (ckit_1csl_vinardo_s1) numbers here; spearman column is target vs decoy score
+ckit_4wo2_vinardo_s1,CKIT,decoy_receptor,218,0.3119,0.5277,1.2494,0.5077,1.0719,,,0.6197,columns headed heavy_atom_* hold the DECOY (ckit_1csl_vinardo_s1) numbers here; spearman column is target vs decoy score
 kras_7x8m_vina_s1,KRAS,decoy_receptor,236,0.3644,0.4575,1.0655,0.4087,0.8989,,,0.6549,columns headed heavy_atom_* hold the DECOY (kras_1csl_vina_s1) numbers here; spearman column is target vs decoy score
 terra_2m18_vina_s1,TERRA,decoy_receptor,248,0.3952,0.3428,0.7904,0.3337,0.8179,,,0.8581,columns headed heavy_atom_* hold the DECOY (terra_1csl_vina_s1) numbers here; spearman column is target vs decoy score
 terra_2m18_vinardo_s1,TERRA,decoy_receptor,248,0.3952,0.3563,0.847,0.3518,0.8045,,,0.721,columns headed heavy_atom_* hold the DECOY (terra_1csl_vinardo_s1) numbers here; spearman column is target vs decoy score
@@ -19,3 +21,4 @@ terra_3ibk_vinardo_s1,TERRA,decoy_receptor,248,0.3952,0.39,0.8543,0.3518,0.8045,
 terra_2m18_vinardo_s1 vs terra_3ibk_vinardo_s1,TERRA,multi_structure,248,,,,,,,,0.7282,spearman column is the two jobs' scores against each other
 terra_2m18_vinardo_s1 vs terra_2m18_vinardo_s2,TERRA,seed_agreement,248,,,,,,,,0.8801,spearman column is the two jobs' scores against each other
 terra_2m18_vinardo_s1 vs terra_2m18_vina_s1,TERRA,scoring_function,248,,,,,,,,0.5624,spearman column is the two jobs' scores against each other
+ckit_2o3m_vinardo_s1 vs ckit_4wo2_vinardo_s1,CKIT,multi_structure,218,,,,,,,,0.5647,spearman column is the two jobs' scores against each other

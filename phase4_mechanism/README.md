@@ -67,3 +67,27 @@ fixes for this phase, per `../phase3_structures_docking/prereg.md` §4, written 
 4. **Region labels do not come from Phase 3.** Its geometric tetrad finder matched only 7 of 10
    published tetrad counts, so Phase 3's region analysis is reported as failed and **Phase 4b
    must run DSSR or ElTetrado itself**, not inherit those labels.
+
+### Re-run of 2026-12-21 — three amendments to the list above
+
+Full account in `../phase3_structures_docking/results.md` §9–§11, one page in that folder's
+`brief_notes.md`.
+
+5. **Point 1 now covers two scoring-function families, not one.** rDock — whose intermolecular
+   function was parameterised for nucleic acids, with an explicit stacking term — fails the same
+   unchanged gate on every cell (best: KRAS/7X8M, AUROC 0.535, lift 1.12×, and that cell sits
+   inside its own permutation null). The branch that would have narrowed the verdict to
+   "Vina-family scoring" did not open. The two programs' rankings share at most a fifth of their
+   variance and on CKIT lean in opposite directions.
+6. **Point 3 is now measured, and it is stronger than stated.** Two structures of the same target
+   agree on 67% of ligands' region tags — against a shuffled baseline of 68%. **Per-ligand
+   placement carries no information across structures.** So a geometry hypothesis must name the
+   single structure it came from and must never be stated as a property of the target. Point 2
+   stands: that claim was about redocking a deposited ligand into its own structure, which is a
+   different thing.
+7. **Region tags do not separate binders from non-binders**, on any validated receptor: the
+   largest gap is 10 percentage points (TERRA 3IBK flank) and on KRAS the two classes match to
+   0.2 points. The one lead worth carrying into Phase 4b is that TERRA's only non-trivial gap is
+   at the **flank**, not a tetrad face — the opposite of a stacking-driven expectation. Point 4
+   is unchanged: run DSSR or ElTetrado, do not inherit Phase 3's labels. 7X8M did pass the
+   finder's published-count check and so is the one KRAS receptor these tags exist for.

@@ -25,6 +25,13 @@ scores may not serve it at all.
 
 ## 0. What this phase had to settle, and what had to happen first
 
+> **Re-run, 2026-12-21.** §§1–8 are the original run and are unchanged. §9–§11 add the three
+> pieces that were missing or newly asked for: the **rDock arm** the session context always
+> specified (§9), **pose geometry across a target's structures** (§10), and the **Phase 4b
+> region tags** under the pre-registered failure branch (§11). The gate verdict does not change;
+> it now covers two scoring-function families instead of one. `brief_notes.md` is the
+> plain-language version.
+
 Phase 3 as written in `README.md` reads the Phase 4x audit A2 table — per-target structural
 evidence grades E0–E3 — and docks only E1-or-better targets. **Audit A2 had never been run.**
 Project memory and `../phase4x_binding_site_verification/README.md` both record A2 as the open
@@ -346,6 +353,13 @@ function: 7X8M vs 1CSL, both `vina`, ρ = 0.655 — *higher* than the cross-stru
 
 ## 6. Pose region classification — reported as FAILED
 
+> **Added in the re-run:** 7X8M was put to the same test and **passed** — Wang et al. 2022
+> (Nat Commun 13:6016, doi:10.1038/s41467-022-33761-4) describe each berberine stacking over one
+> of "the two external G-tetrads", i.e. a three-layer fold, and the finder returns 3. 7X8M
+> therefore joins the validated set, which is what lets KRAS carry a region claim at all
+> (§10, §11). 2M18, 6T2G and 1MYQ still disagree and stay barred, with no region claim made for
+> any of them. The criteria were not touched.
+
 `prereg.md` §6 fixed this in advance: the geometric tetrad finder is validated against entries
 whose tetrad count is independently known from their own publications, and **"if it disagrees
 with any of them, the region analysis is reported as failed rather than patched until it
@@ -456,9 +470,194 @@ fails silently rather than loudly.**
   preference, and the headline stays the mechanism as a declared case study (decided 2026-12-16,
   not reopened here).
 
+**After the re-run, two of these need a word added** (§9–§11):
+
+- The score consequence now rests on **two scoring-function families**, Vina and rDock, the
+  second of them parameterised for nucleic acids. The pre-registered branch that would have
+  narrowed the verdict to "Vina-family scoring" (E-C2) did not open.
+- "Contact geometry may still be used" stands, with a measured limit it did not have before:
+  per-ligand placement **does not reproduce between two structures of the same target**
+  (§10). A geometry hypothesis for Phase 4b must therefore name the single structure it came
+  from, and must not be stated as a property of the target.
+
 ---
 
-## 9. Files
+## 9. The rDock arm — the second scoring function the plan always called for
+
+Pre-registered in `prereg.md` Addendum C, committed before RxDock was installed, with C.2.1 and
+C.2.3 added before any rDock score existed. **The §4 gate threshold is unchanged**: a cell passes
+only if it beats Phase 2's per-target `W-target` ECFP4 AUROC **seed maximum** *and* that model's
+lift converted to the docked set's base rate.
+
+### 9.1 Why this arm exists, and the correction behind it
+
+`ROBIN_session_context.md` §5b asks for two scoring functions, "rDock and Vina, both reported".
+The 2026-12-21 run used only the Vina family, because rDock had been recorded here as
+unbuildable. **That record was wrong**: the network allowlist reaches `conda.anaconda.org`, and
+RxDock 0.1.0 (bioconda, the rDock 2013.1.1 lineage) installs and runs in this container. Until
+now the Phase 3 verdict was a claim about Vina-family scores, not about docking. [VERIFIED]
+
+rDock is the right second program and not an arbitrary one: its intermolecular function was
+parameterised for **nucleic-acid** targets, with an explicit aromatic-stacking term — the very
+interaction the mechanism arm is about (Morley & Afshar 2004; Ruiz-Carmona et al. 2014,
+doi:10.1371/journal.pcbi.1003571).
+
+### 9.2 Before any ligand was docked: rDock cannot find a cavity on half these structures
+
+rDock needs a cavity; it cannot be handed a box. Running its blind two-sphere mapper at the
+documented defaults over each whole receptor gives: [VERIFIED]
+
+| receptor | target | cavities | total volume |
+|---|---|---|---|
+| 2M18 | TERRA | 0 | **none** |
+| 3IBK | TERRA | 0 | **none** |
+| 7X8M | KRAS | 0 | **none** |
+| 6T2G | KRAS | 1 | 276 Å³ |
+| 2O3M | CKIT | 4 | 585 Å³ |
+| 4WO2 | CKIT | 8 | 1695 Å³ |
+| 1CSL | non-G4 decoy | 1 | 1031 Å³ |
+
+Raising `large-sphere-radius` through 5, 6 and 8 Å leaves 2M18 at zero, so this is not a
+threshold to nudge: the two-sphere method finds no enclosed volume on a convex quadruplex rod.
+**The single largest cavity in the set belongs to 1CSL, the non-quadruplex decoy** — consistent
+with these quadruplex surfaces not being pockets, and reported as a cavity observation, not as
+evidence about binding (E-C6).
+
+Two consequences, both fixed in writing before the run (C.2.1):
+
+- **2M18, the pre-registered primary receptor, is unscorable under rDock.** It has no cavity, and
+  §6 bars deriving a site from its tetrads because the finder disagreed with its published count.
+  TERRA's rDock cell runs on **3IBK** instead, whose `vinardo` cell already exists, so the two
+  arms meet on the same receptor.
+- Cells on a receptor with no cavity use a **declared site-placement cavity** at rDock's own
+  documented reference-ligand recipe, and are labelled that way everywhere: `kras_7x8m` on the
+  **deposited berberine**, `terra_3ibk` on the four guanines of its **terminal tetrad**. Those
+  sites are *larger* than the blind ones (3,015 Å³ and 1,445 Å³), which if anything favours them.
+
+### 9.3 The gate under rDock: every cell fails
+
+`-n 5` runs per ligand, rDock's documented virtual-screening setting (C.2.3; the cut from 50 was
+made on measured run time alone, before any score existed, and carries its own convergence cell).
+Ranking variable `rxdock.score`, best of the runs, declared before any output was read. [VERIFIED]
+
+| cell | cavity | n | base rate | AUROC (95% CI) | permutation null | lift | Phase 2 bar | gate |
+|---|---|---|---|---|---|---|---|---|
+| CKIT 2O3M | blind cavity | 218 | 0.312 | **0.4501** (0.369–0.536) | 0.432–0.569, p=0.25 | 1.023× | 0.6286 / 1.2715× | FAIL |
+| KRAS 7X8M | placed (deposited ligand) | 236 | 0.364 | **0.5352** (0.460–0.608) | 0.437–0.563, p=0.35 | 1.122× | 0.5448 / 1.055× | FAIL |
+| TERRA 3IBK | placed (terminal tetrad) | 248 | 0.395 | **0.4595** (0.386–0.538) | 0.440–0.561, p=0.27 | 1.031× | 0.5396 / 1.0376× | FAIL |
+| TERRA 1CSL | blind cavity | 248 | 0.395 | **0.5044** (0.428–0.579) | 0.442–0.564, p=0.90 | 1.052× | 0.5396 / 1.0376× | FAIL |
+
+Read it this way:
+
+- **Every scored cell fails**, inside the band E-C1 pre-stated (AUROC 0.45–0.60, lift 0.9–1.2×).
+  E-C2's branch — "if rDock clears the gate anywhere, the verdict narrows to Vina-family
+  scoring" — does not open.
+- **The best docking cell in the whole phase is KRAS/7X8M with its cavity placed on the published
+  berberine site: AUROC 0.5352, lift 1.122×.** It *clears* the lift half of the gate (1.055× required) and
+  misses the AUROC half (0.5448 required), and the gate needs both. It also sits **inside its own
+  permutation null** (0.4367–0.5632, p=0.3518), so it is not distinguishable from chance even on its own.
+  Putting the search exactly where the published ligand binds is the most favourable thing that
+  can be done to a docking score here, and it is still not enough.
+- **The decoy out-scores the real receptor.** rDock on TERRA's non-quadruplex decoy 1CSL reaches
+  AUROC 0.5044 against 0.4595 on TERRA's own 3IBK. Same ligands, same program, same settings.
+- Three of the four cells sit **below** their null's median; none is significantly displaced from
+  it (all p > 0.25, two-sided).
+
+### 9.4 E-C3 is contradicted on two cells of three
+
+E-C3 predicted that the two programs would agree with each other **less** than either agrees with
+heavy-atom count. Measured on the same ligands and the same receptor: [VERIFIED]
+
+| receptor | ρ(rDock, Vina) | ρ(rDock, heavy atoms) | ρ(Vina, heavy atoms) | E-C3 |
+|---|---|---|---|---|
+| CKIT 2O3M | -0.172 | -0.619 | +0.367 | held |
+| KRAS 7X8M | +0.426 | +0.144 | +0.396 | **contradicted** |
+| TERRA 3IBK | +0.472 | +0.218 | +0.412 | **contradicted** |
+
+The prediction's first half holds everywhere — ρ(rDock, Vina) is below 0.6 on every cell — but its
+second half fails on KRAS and TERRA, where the two programs track each other better than either
+tracks size. **Reported as a failed prediction, not softened.** What survives is narrower and
+still useful: two docking programs that were built for different targets, searching sites that
+differ in volume by fivefold, produce rankings that share at most a fifth of their variance
+(ρ ≤ 0.47) — and on CKIT they lean in **opposite** directions (ρ = −0.17). A quantity that two
+careful implementations of the same physics disagree about this much is not measuring the thing
+the labels record.
+
+## 10. Pose geometry across a target's structures — E-C4 falsified
+
+§5 asked whether two structures of one target give the same score *ranking*, and found the gap
+over the decoy baseline to be 0.007. Addendum C.4 asked the separate question: do they put the
+**same ligand in the same place**? E-C4 predicted yes — within-target region agreement ≥ 0.60
+against ≤ 0.45 for a decoy — as the falsifiable form of Phase 3's "pose geometry partly
+survives".
+
+`ckit_4wo2_vinardo_s1` was run to completion for this (218 ligands, 2,553 s), giving CKIT two
+structures under the same scoring function, and 7X8M was validated against its published
+three-tetrad fold so that KRAS could be tagged at all. [VERIFIED]
+
+**Where the top pose lands, per receptor** (share of each cell's ligands):
+
+| receptor | terminal tetrad face | loop | 5′/3′ flank | groove / backbone |
+|---|---|---|---|---|
+| KRAS 7X8M | **94.1 %** | 3.8 % | 1.7 % | 0.4 % |
+| TERRA 3IBK | **68.2 %** | 1.6 % | 29.4 % | 0.8 % |
+| CKIT 2O3M | 19.7 % | **73.9 %** | 4.6 % | 1.8 % |
+| CKIT 4WO2 | **0 %** | **91.7 %** | 0 % | 8.3 % |
+| 1CSL (decoy) | — | — | — | — (100 % no tetrad) |
+
+**The agreement test:**
+
+| pair | n | observed agreement | labels shuffled (median) | p |
+|---|---|---|---|---|
+| CKIT 2O3M vs 4WO2 | 218 | **0.674** | **0.679** | 0.79 |
+
+**E-C4 is falsified.** The two CKIT structures agree on 67 % of ligands, which sounds high and is
+exactly what the two cells' own region mixes produce by chance: both are dominated by `loop`
+(74 % and 92 %), so shuffling which ligand is which changes nothing (null median 0.679, 95th
+percentile 0.693, observed 0.674). **Ligand by ligand, the placement is not reproducible between
+two structures of the same target.** The decoy pairs are reported in the table for completeness
+and carry nothing: 1CSL has no tetrad, so its only available tag is "no tetrad in receptor" and
+agreement is 0 by construction, not by measurement.
+
+What this does **not** overturn: §2's redocking result stands as written. Reproducing a
+*deposited* ligand's own pose in its *own* structure is a different claim from reproducing a
+screening library's placement across two structures, and the second now has a measured answer
+where the first did not. The clean illustration is KRAS 7X8M, the one receptor where redocking
+recovered the deposited berberine pose to 0.59–0.62 Å on 5 of 6 runs: **94 % of the library's top
+poses land on its terminal tetrad face, and the score on that same receptor still cannot rank the
+86 KRAS hits** (§3, and §9.3 under rDock). Consistent placement and useless ranking are not in
+tension here; they are the phase's result.
+
+## 11. Phase 4b region tags — the hypothesis generator, and E-C5
+
+Run under §4's pre-registered failure branch: contact geometry may generate hypotheses for Phase
+4b and docked-pose scores may not be used at all. **This is not evidence and is labelled so
+wherever it appears**, because the pose being tagged was chosen by the score the gate failed on.
+
+Top-pose region, split by ROBIN label, on validated receptors only: [VERIFIED]
+
+| receptor | region | hits | non-hits | difference |
+|---|---|---|---|---|
+| CKIT 2O3M | loop | 79.4 % (n=68) | 71.3 % (n=150) | +8.1 pp |
+| CKIT 2O3M | terminal tetrad face | 17.6 % | 20.7 % | −3.0 pp |
+| KRAS 7X8M | terminal tetrad face | 94.2 % (n=86) | 94.0 % (n=150) | **+0.2 pp** |
+| KRAS 7X8M | loop | 4.7 % | 3.3 % | +1.3 pp |
+| TERRA 3IBK | terminal tetrad face | 64.3 % (n=98) | 70.7 % (n=150) | −6.4 pp |
+| TERRA 3IBK | 5′/3′ flank | 35.7 % | 25.3 % | **+10.4 pp** |
+
+**E-C5 predicted that no region would differ between the classes by more than 10 percentage
+points. The largest observed difference is 10.4 pp (TERRA 3IBK, 5′/3′ flank), so the prediction
+is marginally exceeded and is recorded as such** rather than rounded to "under 10". Every other
+difference is ≤ 8.1 pp, and on KRAS — the receptor with the cleanest pose geometry in the phase —
+the two classes are identical to 0.2 pp.
+
+The deliverable here is the list of regions worth testing with real tools in Phase 4b (DSSR,
+ElTetrado), not a result. One line is worth carrying forward: the only difference approaching a
+real one is at TERRA's **flank**, not at a tetrad face, which is the opposite of what a
+stacking-driven mechanism would predict and is exactly the kind of lead that needs a tool that
+was not chosen by a failed score.
+
+## 12. Files
 
 | File | What it holds |
 |---|---|
@@ -478,6 +677,16 @@ fails silently rather than loudly.**
 | `tables/phase3_redock_rmsd.csv` | redocking RMSDs, with the matched copy and region labels |
 | `tables/phase3_redock_pose_shift.csv` | centroid shift of each redocked top pose |
 | `tables/phase3_pose_regions_*.csv` | pose region labels, validated receptors only |
+| `tables/phase3_rdock_gate.csv` | §9, the gate under rDock, one row per cell |
+| `tables/phase3_rdock_agreement.csv` | §9.4, rDock against Vina and against ligand size |
+| `tables/phase3_pose_stability.csv` | §10, region agreement between two structures |
+| `tables/phase3_region_occupancy.csv` | §10 and §11, region mix per cell and per class |
+| `rdock/phase3_rdock_cavity_probe.csv` | §9.2, blind cavity detection per receptor |
+| `rdock/phase3_rdock_<cell>.csv` | per-ligand `rxdock.score`, one file per cell |
+| `panels/phase3_panel_rdock.png` | §9 |
+| `panels/phase3_panel_pose.png` | §10 |
+| `panels/phase3_panel_phase4b.png` | §11 |
+| `brief_notes.md` | the one-page plain-language version of §9-§11 |
 
 The derived structure, ligand and pose files are **not committed** — 27 MB of poses alone. Each is
 regenerated by one command:
@@ -489,4 +698,12 @@ python3 -I scripts/phase3_dock.py . <path-to-smina> [job_id_substring]
 python3 -I scripts/phase3_redock.py . <path-to-smina>
 python3 -I scripts/phase3_regions.py validate receptors
 python3 -I scripts/phase3_analyse.py . ../phase2_ligand_only_baselines/tables/phase2_cells.csv
+python3 -I scripts/phase3_rdock.py . <rxdock_prefix> cavity-probe
+python3 -I scripts/phase3_rdock.py . <rxdock_prefix> [job_id_substring]
+python3 -I scripts/phase3_rerun_analyse.py . ../phase2_ligand_only_baselines/tables/phase2_cells.csv
+python3 -I scripts/phase3_panels.py tables panels rdock
 ```
+
+`<rxdock_prefix>` is a directory holding `env/` (a micromamba environment with bioconda's
+`rxdock`) and `rbtroot/`, whose `data/` points at `env/share/rxdock`. RxDock needs `RBT_ROOT`
+set to that second directory or it cannot read its own parameter files.

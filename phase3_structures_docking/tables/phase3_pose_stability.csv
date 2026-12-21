@@ -1,5 +1,5 @@
-target,cell_a,cell_b,note,receptor_a,receptor_b,n_shared,agreement,null_median,null_p95,p_one_sided
-CKIT,ckit_2o3m_vinardo_s1,ckit_4wo2_vinardo_s1,"same target, same scoring function, two structures [NOT RUN]",,,,,,,
-CKIT,ckit_2o3m_vinardo_s1,ckit_1csl_vinardo_s1,"same ligands, decoy receptor (1CSL has no tetrad, so its region vocabulary is restricted by construction)",2O3M,1CSL,218,0.0,0.0,0.0,1.0
-TERRA,terra_3ibk_vinardo_s1,terra_1csl_vina_s1,"same ligands, decoy receptor; TERRA has no second validated structure because 2M18's tetrad count disagrees with its publication",3IBK,1CSL,248,0.0,0.0,0.0,1.0
-KRAS,kras_7x8m_vina_s1,kras_1csl_vina_s1,"same ligands, decoy receptor; 6T2G's tetrad count disagrees with its publication, so KRAS has no second validated structure",7X8M,1CSL,236,0.0,0.0,0.0,1.0
+target,cell_a,receptor_a,cell_b,receptor_b,note,n_shared,agreement,null_median,null_p95,p_one_sided
+CKIT,ckit_2o3m_vinardo_s1,2O3M,ckit_4wo2_vinardo_s1,4WO2,"same target, same scoring function, two structures",218,0.6743,0.6789,0.6927,0.7881
+CKIT,ckit_2o3m_vinardo_s1,2O3M,ckit_1csl_vinardo_s1,1CSL,"same ligands, decoy receptor (1CSL has no tetrad, so its region vocabulary is restricted by construction)",218,0.0,0.0,0.0,1.0
+TERRA,terra_3ibk_vinardo_s1,3IBK,terra_1csl_vina_s1,1CSL,"same ligands, decoy receptor; TERRA has no second validated structure because 2M18's tetrad count disagrees with its publication",248,0.0,0.0,0.0,1.0
+KRAS,kras_7x8m_vina_s1,7X8M,kras_1csl_vina_s1,1CSL,"same ligands, decoy receptor; 6T2G's tetrad count disagrees with its publication, so KRAS has no second validated structure",236,0.0,0.0,0.0,1.0

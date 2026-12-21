@@ -1,6 +1,7 @@
 # Phase 3 — Structures and docking — GATE
 
-**Status: run 2026-12-21. The gate FAILED.** Results in
+**Status: run 2026-12-21, re-run the same day with a second scoring function. The gate FAILED
+under both.** Results in
 [`results.md`](results.md); pre-registration in [`prereg.md`](prereg.md), committed before
 anything ran.
 
@@ -14,6 +15,14 @@ differently against a non-quadruplex RNA receptor. **Pose geometry is a separate
 partly survives** — 47 of 48 redocked poses land on the deposited ligand's own region — so, as
 `prereg.md` §4 fixed in advance, contact geometry may still be used in Phase 4b **as a hypothesis
 generator, never as evidence**, while docked-pose *scores* may not be used at all.
+
+**Re-run, same day (`prereg.md` Addendum C, `results.md` §9–§11, one page in
+[`brief_notes.md`](brief_notes.md)).** Three additions: rDock, whose scoring function was built
+for nucleic acids, fails the same gate on every cell, so the verdict is about docking and not
+only about Vina; rDock's pocket finder finds **no cavity at all** on three of six quadruplexes
+while the non-quadruplex control has the largest cavity in the set; and per-ligand pose placement
+**does not reproduce between two structures of the same target** (67% region agreement against a
+68% shuffled baseline), which narrows the "geometry survives" claim to within one structure.
 
 **Phase 4x audit A2 was run as part of this phase (2026-12-21)**, because Phase 3 reads its table
 and the audit had never been run. 8 of 20 graded rows reach E2 or better, so the structural arm

@@ -9,6 +9,11 @@ ckit_2o3m_vinardo_s1,CKIT,heavy_atoms,0,218,68,0.3119,0.5407,0.3493,1.1199,1.457
 ckit_2o3m_vinardo_s1,CKIT,mol_weight,1,218,68,0.3119,0.569,0.3579,1.1474,1.3115
 ckit_2o3m_vinardo_s1,CKIT,rotatable_bonds,1,218,68,0.3119,0.5376,0.3525,1.13,1.4572
 ckit_2o3m_vinardo_s1,CKIT,ligand_efficiency,1,218,68,0.3119,0.4884,0.3111,0.9975,0.8743
+ckit_4wo2_vinardo_s1,CKIT,docking_score,0,218,68,0.3119,0.5277,0.3897,1.2494,1.7487
+ckit_4wo2_vinardo_s1,CKIT,heavy_atoms,0,218,68,0.3119,0.5407,0.3493,1.1199,1.4572
+ckit_4wo2_vinardo_s1,CKIT,mol_weight,1,218,68,0.3119,0.569,0.3579,1.1474,1.3115
+ckit_4wo2_vinardo_s1,CKIT,rotatable_bonds,1,218,68,0.3119,0.5376,0.3525,1.13,1.4572
+ckit_4wo2_vinardo_s1,CKIT,ligand_efficiency,1,218,68,0.3119,0.4803,0.3081,0.9877,0.8743
 kras_1csl_vina_s1,KRAS,docking_score,0,236,86,0.3644,0.4087,0.3276,0.8989,0.8004
 kras_1csl_vina_s1,KRAS,heavy_atoms,0,236,86,0.3644,0.4174,0.3275,0.8988,0.9147
 kras_1csl_vina_s1,KRAS,mol_weight,1,236,86,0.3644,0.4203,0.3355,0.9207,0.9147
