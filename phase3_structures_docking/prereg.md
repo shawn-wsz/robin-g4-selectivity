@@ -296,3 +296,15 @@ Consequences, fixed here before the run:
 **E-C6, stated now:** that the only non-quadruplex receptor in the set has the largest detected
 cavity of all is consistent with these surfaces not being pockets, and is reported as a cavity
 observation, not as evidence about binding.
+
+### C.2.2 Site-placement cavity recipe, fixed before the first docked ligand
+
+The two site-placement cells use **rDock's own documented reference-ligand recipe**
+(`LigandSiteMapper`, `region-radius` 5.0 Å, `small-sphere-radius` 1.0 Å,
+`minimum-cavity-volume` 100 Å³, one cavity, 0.5 Å grid), not a radius of this project's
+choosing. The reference molecule is the deposited berberine for `kras_7x8m` and the four
+guanine residues of the terminal tetrad for `terra_3ibk`. Resulting docking-site volumes,
+recorded before any ligand was docked: 3IBK 3,015 Å³, 7X8M 1,445 Å³, against 276–1,695 Å³ for
+the blind cells and 1,031 Å³ for the decoy. The site-placed cells therefore search a **larger**
+volume than the blind ones, which if anything works against them, and that direction is stated
+here rather than after the fact.
