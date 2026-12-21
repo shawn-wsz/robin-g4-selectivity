@@ -158,3 +158,100 @@ Both directions of every prediction above get the same treatment. `results.md` s
 number: what was computed, by which program and scoring function, over how many ligands and
 seeds, with the base rate where a ranking metric appears, and the A2 grade of the target it came
 from. No "proves", no "first", no claim about a target graded E0.
+
+---
+
+# Addendum C — the rDock arm, pose stability across structures, and Phase 4b region tags
+
+Written and committed **2026-12-21, before any rDock receptor was prepared and before any number
+below existed**. Nothing in §0–§7 above is changed: the gate threshold, the controls and the
+"report it either way" rule all stand as written.
+
+## C.1 Why this addendum exists
+
+`ROBIN_session_context.md` §5b pre-specifies **two** scoring functions, "rDock and Vina, both
+reported". The 2026-12-21 run used only the Vina family (smina `vinardo`, smina `vina`,
+AutoDock Vina 1.2.5), because `/topics/robin-g4-docking-gate.md` recorded rDock as unbuildable in
+this container. That record was **wrong**: the network allowlist reaches `conda.anaconda.org`,
+and RxDock 0.1.0 (bioconda, the rDock 2013.1.1 lineage) installs and runs here. So the gate
+verdict as it stands is a claim about **Vina-family scores**, not about docking. This addendum
+runs the missing arm.
+
+rDock matters here for one specific reason: its intermolecular scoring function was parameterised
+for **nucleic-acid** targets (Morley & Afshar 2004; Ruiz-Carmona et al. 2014), including an
+explicit aromatic-stacking term, which is the interaction the mechanism arm is about. If any
+scoring function were going to rank these labels, it is this one.
+
+## C.2 What will run, fixed before the first job
+
+- **Program**: RxDock 0.1.0, `rxcmd dock`, protocol `dock.json` (the shipped three-stage genetic
+  algorithm), **`-n 50` runs per ligand — the tool's own default**, seed 1, no score filter, no
+  early termination. The same settings for every cell. Ranking score: the total
+  **`rxdock.score`**, best (most negative) over the 50 runs, declared here before any output is
+  read; `rxdock.score.inter` is recorded alongside but is not the ranking variable.
+- **Ligands**: the same three prepared sets as the Vina arm, unchanged
+  (TERRA 248, CKIT 218, KRAS 236), same conformers, same labels.
+- **Search space**: rDock requires a cavity; it cannot be handed a box. The closest blind
+  equivalent to §2's whole-molecule Vina box is `SphereSiteMapper` centred on the receptor's
+  heavy-atom centroid with radius = (maximum heavy-atom distance from that centroid) + 5 Å, at
+  rDock's documented two-sphere defaults (1.5 Å / 4.0 Å) and 0.5 Å grid, **every** cavity kept.
+  **Declared difference, not a tuning choice**: rDock's cavity detection can exclude surface
+  that the Vina box included, so the two arms do not search identical volumes. The cavity volume
+  found per receptor is reported.
+- **Cells, in priority order**: `terra_2m18` (the pre-registered primary), `ckit_2o3m` (the one
+  E3 target), `kras_7x8m` (Amendment 2, and the one receptor where redocking succeeded),
+  `kras_7x8m` with a **reference-ligand cavity** (`LigandSiteMapper` on the deposited berberine),
+  then `terra_1csl` / `ckit_1csl` / `kras_1csl` decoys. Cells that do not run are listed as a
+  shortfall, as in §7.
+- **The reference-ligand cell is a site-placement control**, included to separate "rDock cannot
+  rank these ligands" from "rDock searched the wrong part of the molecule". It is scored against
+  the same gate as every other cell.
+- **A blind-cavity hit test, reported either way**: 7X8M is the only scored receptor with a
+  cognate ligand, so for it the deposited berberine centroid is checked against the blind
+  cavity's own volume. If the blind cavity misses the known site, every blind rDock cell is
+  reported with that caveat attached.
+
+## C.3 Expected outcomes, stated before the run
+
+- **E-C1 (the gate): it fails again on every cell.** Point prediction AUROC **0.45–0.60**, lift
+  **0.9–1.2×**, on each of the four scored cells. Reason: §4's controls already showed that
+  trivial size and shape descriptors out-rank the Vina-family score on every target, and
+  `rxdock.score` is size-extensive in the same way.
+- **E-C2**: if rDock **does** clear the gate on any cell, the Phase 3 verdict narrows from
+  "docking cannot rank these labels" to "Vina-family scoring cannot", the mechanism arm's
+  pre-registered branch is re-opened for that cell only, and the result is reported as the
+  finding it would be. This branch is written here, before the run, so that neither outcome is a
+  rescue.
+- **E-C3**: rDock and the Vina family will **agree with each other less than either agrees with
+  heavy-atom count**. Prediction: Spearman ρ(rDock, vinardo) **< 0.6** on the same cell.
+
+## C.4 Pose-geometry stability across a target's structures
+
+§5 compared the *score ranking* between two structures of one target and found the gap over the
+decoy baseline to be 0.007. This addendum asks the separate question §3 left open, now about
+**where the poses land** rather than how they are ranked.
+
+- For each target with two prepared receptors scored under the **same** scoring function, every
+  ligand's top pose is region-tagged in both, and the **agreement rate** between the two
+  structures is compared with the agreement rate between a structure and the **decoy** receptor.
+- `ckit_4wo2_vinardo_s1` is run to completion for this — it is already in `phase3_dock.py`'s job
+  list and gives CKIT a same-scoring-function structure pair, matching TERRA's 2M18/3IBK pair.
+- **E-C4: region agreement separates same-target structures from the decoy even though score
+  correlation did not.** Prediction: within-target agreement ≥ 0.60, decoy agreement ≤ 0.45.
+  This is the falsifiable form of the "pose geometry partly survives" claim.
+- 7X8M is added to the tetrad finder's `REFERENCE_COUNTS` at its **published** three-tetrad
+  parallel fold. §6's rule is unchanged: if the finder disagrees with that published count, no
+  region claim is made for 7X8M, exactly as none is made for 2M18.
+
+## C.5 Phase 4b region tags — hypothesis generator only
+
+Run under §4's pre-registered failure branch: **contact geometry may be used as a hypothesis
+generator for Phase 4b and docked-pose scores may not be used at all.** The output is a region
+occupancy table for ROBIN hits and non-hits on the validated receptors only.
+
+- **This is not evidence and is labelled so in every place it appears**, because the pose being
+  tagged was chosen by the same score the gate just failed on.
+- **E-C5: region occupancy does not separate hits from non-hits.** Prediction: no region's
+  occupancy differs between the two classes by more than 10 percentage points, and any test
+  reported carries the hypothesis-generating label whatever its p-value.
+- The deliverable is the list of regions worth testing with real tools in Phase 4b, not a result.
