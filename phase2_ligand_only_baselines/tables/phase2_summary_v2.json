@@ -1,0 +1,88 @@
+{
+  "F-RNA-primary": {
+    "n": 438.0,
+    "n_pos": 143.0,
+    "base_rate": 0.326484,
+    "auprc": 0.4739,
+    "auprc_lift": 1.4514,
+    "ef1": 2.144,
+    "ef5": 1.6985,
+    "ef10": 1.5941,
+    "auroc": 0.6744,
+    "top_decile_precision": 0.5204
+  },
+  "F-RNA-vs-silent": {
+    "n": 19035.0,
+    "n_pos": 604.0,
+    "base_rate": 0.031731,
+    "auprc": 0.1106,
+    "auprc_lift": 3.4858,
+    "ef1": 7.3646,
+    "ef5": 4.7406,
+    "ef10": 3.4197,
+    "auroc": 0.7026,
+    "top_decile_precision": 0.1085
+  },
+  "F": {
+    "n": 19190.0,
+    "n_pos": 759.0,
+    "base_rate": 0.039552,
+    "auprc": 0.1101,
+    "auprc_lift": 2.7847,
+    "ef1": 5.9127,
+    "ef5": 4.077,
+    "ef10": 3.1292,
+    "auroc": 0.6723,
+    "top_decile_precision": 0.1238
+  },
+  "F_random": {
+    "n": 19190.0,
+    "n_pos": 759.0,
+    "base_rate": 0.039552,
+    "auprc": 0.1299,
+    "auprc_lift": 3.2837,
+    "ef1": 7.5983,
+    "ef5": 4.5167,
+    "ef10": 3.369,
+    "auroc": 0.6915,
+    "top_decile_precision": 0.1333
+  },
+  "W-target": {
+    "units": 14,
+    "median_base_rate": 0.1173,
+    "median_auprc_lift": 1.1644,
+    "median_auroc": 0.5328,
+    "permuted_median_auprc_lift": 1.0307
+  },
+  "W-pair": {
+    "units": 91,
+    "median_base_rate": 0.3929,
+    "median_auprc_lift": 1.0832,
+    "median_auroc": 0.522,
+    "permuted_median_auprc_lift": 1.0125
+  },
+  "W-target-mono": {
+    "units": 11,
+    "median_base_rate": 0.0401,
+    "median_auprc_lift": 1.1339,
+    "median_auroc": 0.4927,
+    "permuted_median_auprc_lift": null
+  },
+  "W_pair_by_stratum": {
+    "DNA-DNA": {
+      "pairs": 28,
+      "median_auprc_lift": 0.9764,
+      "median_auroc": 0.4607
+    },
+    "DNA-RNA": {
+      "pairs": 48,
+      "median_auprc_lift": 1.1691,
+      "median_auroc": 0.5466
+    },
+    "RNA-RNA": {
+      "pairs": 15,
+      "median_auprc_lift": 1.0877,
+      "median_auroc": 0.5674
+    }
+  }
+}
