@@ -56,9 +56,14 @@ before starting any new phase. Phases 1, 1b and 2 were run on the 14-target set 
 
 Two data facts to know before touching the screen: **MYCN was screened on only 5,756
 compounds** against 21k–24.5k for the others, so it alone caps the complete-case set and the
-14-target run is the powered primary analysis; and the library holds **no validated G4 ligand**
-above the project's 0.4 Tanimoto applicability threshold (BRACO-19 0.358, pyridostatin 0.328,
-TMPyP4 0.238).
+14-target run is the powered primary analysis; and **three published G-quadruplex ligands are
+in the library — berberine, mitoxantrone and CX-5461 — and the screen calls all three non-hits
+on every quadruplex it tested them against** (11 of 15 each, KRAS and MYC_Pu22 included).
+BRACO-19 is the nearest neighbour above the project's 0.4 Tanimoto applicability floor, at
+0.413. See [`phase5b_external_validation/results.md`](phase5b_external_validation/results.md)
+§4, which **corrects an earlier claim here** that the library held no validated G4 ligand above
+0.4; the Phase 1 figures of BRACO-19 0.358, pyridostatin 0.328 and TMPyP4 0.238 came from
+uncommitted structures and fingerprint settings and do not reproduce.
 
 ## Phases
 
@@ -77,7 +82,7 @@ One directory per phase. A phase marked **gate** decides whether later phases ru
 | 4b | [`phase4b_physics_interaction_model`](phase4b_physics_interaction_model) | physics terms vs the learned model | not started |
 | 4c | [`phase4c_atom_attribution`](phase4c_atom_attribution) | which atoms carry the signal | not started |
 | 5 | [`phase5_library_composition`](phase5_library_composition) | what the library contains, and the applicability domain | not started |
-| 5b | [`phase5b_external_validation`](phase5b_external_validation) | does it hold outside ROBIN — **external target set is specified here and used from Phase A onward** | prereg written |
+| 5b | [`phase5b_external_validation`](phase5b_external_validation) | does it hold outside ROBIN — **external target set is specified here and used from Phase A onward** | **part 1 run**; the model-based half waits on 4b |
 | 6 | [`phase6_linker_series`](phase6_linker_series) | a designed linker series | not started |
 | 7 | [`phase7_prereg_and_benchmark`](phase7_prereg_and_benchmark) | frozen pre-registration, splits, benchmark deposit | not started |
 

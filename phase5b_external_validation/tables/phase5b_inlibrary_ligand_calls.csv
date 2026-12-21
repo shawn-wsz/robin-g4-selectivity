@@ -1,0 +1,4 @@
+ligand,library_id,g4_screened,g4_hits,g4_hit_targets,g4_not_screened,nonG4_screened,nonG4_hits,nonG4_hit_targets
+mitoxantrone,NCGC00015693-08,11,0,,MTOR|MYCN|NRAS|TERRA,20,2,Pre_miR_21|Pre_miR_31
+berberine,NCGC00016526-11,11,0,,MTOR|MYCN|NRAS|TERRA,20,0,
+CX-5461,NCGC00346627-01,11,0,,MTOR|MYCN|NRAS|TERRA,20,0,

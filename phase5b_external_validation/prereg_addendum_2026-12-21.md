@@ -42,10 +42,11 @@ finding (O/E 0.80, p = 0.002 `[VERIFIED]`), which has never been computed for KR
 
 **Method.** Raw ROBIN only. Complete-case compound set with MYCN excluded, as in Phase 1
 (19,190 compounds), so the numbers are comparable with Phase 1's. For each of the 6 RNA G4
-targets and, as a within-backbone reference arm, each of the other 8 DNA G4 targets: observed
+targets and, as a within-backbone reference arm, each of the other 7 DNA G4 targets (8 DNA
+targets remain once MYCN is excluded, of which KRAS is one): observed
 overlap with the KRAS hit set, expected overlap under a **curveball** null that preserves every
 compound's hit count and every target's hit count, 2,000 shuffles, fixed seed, O/E and a
-two-sided empirical p-value. Benjamini–Hochberg q across the 14 comparisons. One pooled row for
+two-sided empirical p-value. Benjamini–Hochberg q across the 13 comparisons. One pooled row for
 KRAS → **any** RNA G4 and one for KRAS → **any** other DNA G4. Counts printed beside every
 ratio. No external target appears on any axis of this experiment.
 
