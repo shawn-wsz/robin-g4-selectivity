@@ -1,0 +1,964 @@
+job_id,target,receptor_pdb,scoring,seed,role,ligand_id,hit_label,best_score,mean_score,n_poses,all_scores
+job_id,target,receptor_pdb,scoring,seed,role,ligand_id,hit_label,best_score,mean_score,n_poses,all_scores
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00000,1,-3.57583,-3.2906,9,-3.576|-3.433|-3.397|-3.299|-3.286|-3.246|-3.192|-3.190|-2.996
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00001,1,-5.0319,-4.8453,9,-5.032|-4.988|-4.980|-4.919|-4.830|-4.827|-4.754|-4.671|-4.607
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00002,1,-5.68184,-5.3359,9,-5.682|-5.604|-5.453|-5.420|-5.289|-5.194|-5.147|-5.131|-5.103
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00003,1,-6.61536,-6.3573,9,-6.615|-6.572|-6.435|-6.362|-6.354|-6.252|-6.224|-6.207|-6.196
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00004,1,-4.57268,-4.1707,9,-4.573|-4.427|-4.377|-4.121|-4.091|-4.026|-4.018|-3.990|-3.915
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00005,1,-4.64123,-4.3416,9,-4.641|-4.516|-4.489|-4.298|-4.259|-4.254|-4.251|-4.242|-4.124
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00006,1,-6.93718,-6.4082,9,-6.937|-6.603|-6.464|-6.462|-6.393|-6.309|-6.275|-6.230|-6.001
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00007,1,-6.83662,-6.5697,9,-6.837|-6.758|-6.731|-6.701|-6.506|-6.496|-6.424|-6.343|-6.331
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00008,1,-6.58884,-6.0212,9,-6.589|-6.380|-6.077|-5.998|-5.953|-5.891|-5.782|-5.761|-5.760
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00009,1,-6.27382,-5.531,9,-6.274|-5.895|-5.848|-5.549|-5.531|-5.343|-5.201|-5.145|-4.994
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00010,1,-3.46466,-3.2529,9,-3.465|-3.456|-3.257|-3.213|-3.212|-3.207|-3.160|-3.154|-3.154
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00011,1,-3.70114,-3.3252,9,-3.701|-3.536|-3.366|-3.282|-3.249|-3.230|-3.211|-3.178|-3.172
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00012,1,-5.52019,-5.3126,9,-5.520|-5.488|-5.422|-5.369|-5.347|-5.209|-5.198|-5.138|-5.124
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00013,1,-4.807,-4.6107,9,-4.807|-4.764|-4.758|-4.709|-4.692|-4.489|-4.454|-4.425|-4.399
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00014,1,-6.10633,-5.2147,9,-6.106|-5.572|-5.264|-5.176|-5.016|-5.002|-4.962|-4.955|-4.880
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00015,1,-4.82417,-4.5542,9,-4.824|-4.823|-4.720|-4.649|-4.640|-4.425|-4.415|-4.309|-4.183
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00016,1,-5.89097,-5.2976,9,-5.891|-5.552|-5.366|-5.351|-5.241|-5.111|-5.106|-5.062|-4.998
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00017,1,-5.20148,-4.8765,9,-5.201|-5.147|-5.076|-4.940|-4.898|-4.732|-4.648|-4.638|-4.609
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00018,1,-6.60084,-6.2169,9,-6.601|-6.283|-6.252|-6.182|-6.168|-6.142|-6.129|-6.105|-6.090
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00019,1,-5.79202,-5.2597,9,-5.792|-5.749|-5.233|-5.186|-5.152|-5.105|-5.080|-5.070|-4.971
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00020,1,-4.47496,-3.976,9,-4.475|-4.231|-4.169|-3.992|-3.918|-3.894|-3.731|-3.701|-3.673
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00021,1,-5.40402,-4.945,9,-5.404|-5.010|-4.965|-4.945|-4.887|-4.857|-4.839|-4.815|-4.781
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00022,1,-4.36107,-3.9621,9,-4.361|-4.153|-4.019|-3.962|-3.930|-3.860|-3.834|-3.771|-3.769
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00023,1,-6.36632,-6.0186,9,-6.366|-6.206|-6.196|-6.018|-5.986|-5.951|-5.850|-5.849|-5.745
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00024,1,-5.64905,-5.2007,9,-5.649|-5.512|-5.237|-5.235|-5.225|-5.179|-4.929|-4.922|-4.918
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00025,1,-6.42887,-5.9618,9,-6.429|-6.303|-6.246|-5.887|-5.849|-5.787|-5.775|-5.771|-5.608
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00026,1,-6.24966,-5.5102,9,-6.250|-5.955|-5.952|-5.351|-5.346|-5.269|-5.216|-5.147|-5.105
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00027,1,-6.2032,-5.7294,9,-6.203|-5.990|-5.832|-5.712|-5.618|-5.598|-5.590|-5.545|-5.477
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00028,1,-5.84189,-5.1543,9,-5.842|-5.680|-5.423|-5.122|-5.099|-5.085|-4.972|-4.609|-4.556
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00029,1,-7.63971,-7.3853,9,-7.640|-7.533|-7.474|-7.455|-7.423|-7.376|-7.348|-7.150|-7.068
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00030,1,-4.71738,-4.5323,9,-4.717|-4.672|-4.635|-4.592|-4.570|-4.483|-4.468|-4.395|-4.259
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00031,1,-4.60199,-4.0144,9,-4.602|-4.271|-4.210|-4.133|-4.062|-3.963|-3.749|-3.638|-3.501
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00032,1,-5.7842,-5.2026,9,-5.784|-5.694|-5.412|-5.181|-5.120|-5.088|-5.069|-4.809|-4.667
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00033,1,-5.17958,-4.5633,9,-5.180|-4.706|-4.685|-4.631|-4.418|-4.366|-4.365|-4.363|-4.354
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00034,1,-4.63453,-3.7156,9,-4.635|-4.244|-3.813|-3.723|-3.531|-3.426|-3.401|-3.355|-3.313
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00035,1,-5.26325,-5.1552,9,-5.263|-5.207|-5.185|-5.165|-5.146|-5.126|-5.105|-5.105|-5.094
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00036,1,-4.64546,-3.8454,9,-4.645|-4.041|-3.940|-3.736|-3.702|-3.685|-3.638|-3.614|-3.607
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00037,1,-4.51434,-4.2715,9,-4.514|-4.424|-4.322|-4.305|-4.286|-4.273|-4.189|-4.088|-4.041
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00038,1,-3.93622,-3.6221,9,-3.936|-3.883|-3.709|-3.663|-3.576|-3.515|-3.480|-3.426|-3.411
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00039,1,-5.07729,-4.6788,9,-5.077|-4.897|-4.785|-4.762|-4.618|-4.581|-4.498|-4.458|-4.432
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00040,1,-5.08903,-4.4543,9,-5.089|-4.624|-4.609|-4.517|-4.319|-4.312|-4.253|-4.222|-4.144
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00041,1,-4.55141,-4.107,9,-4.551|-4.462|-4.218|-4.130|-4.037|-3.968|-3.909|-3.850|-3.839
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00042,1,-6.45258,-6.1307,9,-6.453|-6.279|-6.275|-6.095|-6.048|-6.045|-6.045|-5.974|-5.962
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00043,1,-4.82546,-4.4574,9,-4.825|-4.708|-4.550|-4.545|-4.430|-4.383|-4.377|-4.151|-4.148
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00044,1,-5.16151,-4.5472,9,-5.162|-4.907|-4.603|-4.559|-4.451|-4.402|-4.346|-4.255|-4.239
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00045,1,-4.70823,-4.4024,9,-4.708|-4.675|-4.619|-4.439|-4.354|-4.345|-4.296|-4.140|-4.046
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00046,1,-6.11926,-5.7381,9,-6.119|-6.068|-5.871|-5.753|-5.689|-5.686|-5.620|-5.513|-5.322
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00047,1,-7.21453,-6.1228,9,-7.215|-6.397|-6.143|-6.041|-6.038|-5.942|-5.801|-5.792|-5.735
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00048,1,-5.58126,-4.8393,9,-5.581|-4.821|-4.802|-4.775|-4.773|-4.745|-4.730|-4.714|-4.612
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00049,1,-6.25281,-5.9334,9,-6.253|-6.113|-6.018|-5.960|-5.912|-5.841|-5.802|-5.759|-5.744
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00050,1,-4.27967,-3.9707,9,-4.280|-4.152|-4.048|-3.997|-3.968|-3.840|-3.831|-3.811|-3.810
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00051,1,-4.57737,-3.8235,9,-4.577|-4.025|-4.013|-3.813|-3.674|-3.658|-3.640|-3.515|-3.495
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00052,1,-3.79523,-3.4691,9,-3.795|-3.681|-3.611|-3.580|-3.563|-3.365|-3.274|-3.233|-3.119
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00053,1,-4.18655,-3.7856,9,-4.187|-4.181|-3.776|-3.714|-3.702|-3.649|-3.639|-3.619|-3.604
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00054,1,-5.9734,-5.4749,9,-5.973|-5.681|-5.575|-5.505|-5.490|-5.425|-5.217|-5.214|-5.194
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00055,1,-5.91136,-5.5726,9,-5.911|-5.900|-5.643|-5.572|-5.508|-5.477|-5.416|-5.408|-5.318
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00056,1,-5.67416,-5.3931,9,-5.674|-5.662|-5.608|-5.537|-5.511|-5.281|-5.205|-5.060|-5.001
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00057,1,-4.84481,-4.5901,9,-4.845|-4.693|-4.665|-4.619|-4.594|-4.525|-4.523|-4.433|-4.414
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00058,1,-4.88883,-4.4549,9,-4.889|-4.595|-4.548|-4.434|-4.402|-4.399|-4.292|-4.278|-4.257
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00059,1,-5.79525,-5.3381,9,-5.795|-5.767|-5.612|-5.406|-5.395|-5.216|-4.989|-4.944|-4.918
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00060,1,-5.86255,-5.6408,9,-5.863|-5.778|-5.720|-5.702|-5.615|-5.542|-5.535|-5.507|-5.506
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00061,1,-5.24195,-4.3255,9,-5.242|-4.683|-4.337|-4.214|-4.212|-4.109|-4.071|-4.069|-3.992
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00062,1,-6.4373,-6.1183,9,-6.437|-6.316|-6.293|-6.188|-6.089|-6.043|-5.970|-5.900|-5.828
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00063,1,-6.15006,-5.6593,9,-6.150|-5.840|-5.775|-5.754|-5.741|-5.541|-5.401|-5.370|-5.361
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00064,1,-5.02141,-4.6998,9,-5.021|-4.928|-4.777|-4.655|-4.643|-4.626|-4.609|-4.536|-4.502
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00065,1,-5.32743,-4.9815,9,-5.327|-5.125|-5.088|-5.068|-5.029|-4.881|-4.837|-4.749|-4.728
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00066,1,-5.63619,-5.1778,9,-5.636|-5.284|-5.147|-5.135|-5.099|-5.095|-5.094|-5.075|-5.035
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00067,1,-6.13083,-5.6009,9,-6.131|-6.013|-5.944|-5.811|-5.528|-5.354|-5.286|-5.210|-5.132
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00068,1,-5.7322,-5.1104,9,-5.732|-5.612|-5.392|-5.294|-5.032|-4.863|-4.728|-4.676|-4.664
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00069,1,-5.03174,-4.8381,9,-5.032|-5.015|-4.887|-4.865|-4.856|-4.745|-4.741|-4.712|-4.690
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00070,1,-4.23359,-3.9423,9,-4.234|-4.207|-4.066|-4.031|-3.943|-3.790|-3.758|-3.731|-3.721
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00071,1,-4.56193,-4.0163,9,-4.562|-4.449|-4.216|-4.037|-3.882|-3.859|-3.733|-3.716|-3.692
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00072,1,-5.35456,-4.885,9,-5.355|-5.130|-5.028|-4.929|-4.823|-4.727|-4.683|-4.665|-4.626
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00073,1,-4.1373,-3.6707,9,-4.137|-3.974|-3.862|-3.710|-3.625|-3.549|-3.485|-3.451|-3.242
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00074,1,-3.94057,-3.4972,9,-3.941|-3.614|-3.555|-3.494|-3.467|-3.451|-3.400|-3.296|-3.257
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00075,1,-3.60238,-3.269,9,-3.602|-3.505|-3.353|-3.243|-3.207|-3.185|-3.152|-3.143|-3.031
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00076,1,-4.15408,-3.8933,9,-4.154|-4.146|-4.109|-3.925|-3.827|-3.818|-3.724|-3.720|-3.617
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00077,1,-5.20035,-5.0859,9,-5.200|-5.172|-5.156|-5.125|-5.094|-5.029|-5.003|-5.001|-4.994
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00078,1,-5.06317,-4.4759,9,-5.063|-4.907|-4.526|-4.493|-4.353|-4.285|-4.249|-4.230|-4.178
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00079,1,-5.45692,-5.1918,9,-5.457|-5.454|-5.323|-5.241|-5.190|-5.105|-5.073|-5.010|-4.874
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00080,1,-5.60132,-5.0226,9,-5.601|-5.263|-5.189|-5.045|-5.028|-4.923|-4.829|-4.675|-4.649
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00081,1,-6.36822,-5.3961,9,-6.368|-6.243|-5.554|-5.549|-5.193|-4.981|-4.939|-4.877|-4.861
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00082,1,-6.02933,-5.8349,9,-6.029|-5.961|-5.871|-5.857|-5.847|-5.788|-5.759|-5.739|-5.664
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00083,1,-5.39964,-5.0583,9,-5.400|-5.282|-5.203|-5.031|-4.990|-4.990|-4.930|-4.852|-4.846
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00084,1,-6.85169,-6.1762,9,-6.852|-6.184|-6.182|-6.130|-6.096|-6.080|-6.051|-6.047|-5.964
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00085,1,-5.17304,-4.9479,9,-5.173|-5.169|-5.123|-4.993|-4.904|-4.878|-4.869|-4.868|-4.556
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00086,1,-5.33241,-4.9733,9,-5.332|-5.313|-5.128|-4.993|-4.927|-4.866|-4.818|-4.732|-4.651
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00087,1,-5.86102,-5.559,9,-5.861|-5.806|-5.726|-5.582|-5.564|-5.498|-5.340|-5.329|-5.324
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00088,1,-6.25311,-6.0144,9,-6.253|-6.189|-6.105|-6.017|-5.997|-5.940|-5.896|-5.872|-5.860
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00089,1,-6.69987,-6.0403,9,-6.700|-6.285|-6.054|-6.046|-6.024|-5.894|-5.802|-5.793|-5.765
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00090,1,-6.82216,-6.21,9,-6.822|-6.537|-6.383|-6.344|-6.130|-6.039|-5.973|-5.869|-5.793
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00091,1,-5.84934,-5.5646,9,-5.849|-5.777|-5.771|-5.703|-5.558|-5.421|-5.370|-5.359|-5.274
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00092,1,-5.59085,-4.9241,9,-5.591|-5.035|-5.019|-4.994|-4.967|-4.797|-4.757|-4.635|-4.521
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00093,1,-7.18153,-6.3386,9,-7.182|-6.940|-6.321|-6.314|-6.251|-6.062|-6.059|-6.057|-5.861
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00094,1,-6.39324,-6.091,9,-6.393|-6.225|-6.210|-6.165|-6.032|-6.020|-5.962|-5.948|-5.864
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00095,1,-6.15923,-5.5595,9,-6.159|-5.973|-5.921|-5.714|-5.504|-5.309|-5.267|-5.111|-5.078
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00096,1,-7.80571,-6.9686,9,-7.806|-7.091|-7.027|-6.977|-6.937|-6.888|-6.746|-6.660|-6.585
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00097,1,-5.34375,-4.8169,9,-5.344|-4.938|-4.840|-4.808|-4.760|-4.705|-4.685|-4.661|-4.611
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00098,0,-5.28406,-5.04,9,-5.284|-5.162|-5.091|-5.067|-5.019|-5.010|-4.962|-4.892|-4.872
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00099,0,-5.48361,-5.1896,9,-5.484|-5.375|-5.270|-5.269|-5.122|-5.118|-5.107|-4.996|-4.965
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00100,0,-6.02407,-5.4928,9,-6.024|-5.968|-5.594|-5.427|-5.407|-5.332|-5.250|-5.235|-5.197
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00101,0,-6.79855,-6.2087,9,-6.799|-6.569|-6.325|-6.228|-6.152|-6.037|-6.022|-5.878|-5.869
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00102,0,-5.84276,-5.3687,9,-5.843|-5.828|-5.589|-5.336|-5.286|-5.211|-5.186|-5.055|-4.984
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00103,0,-6.46759,-5.8023,9,-6.468|-6.406|-5.868|-5.793|-5.628|-5.611|-5.502|-5.484|-5.462
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00104,0,-7.29863,-6.0436,9,-7.299|-6.494|-6.320|-6.308|-5.741|-5.597|-5.585|-5.551|-5.497
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00105,0,-7.06027,-6.5682,9,-7.060|-7.020|-6.789|-6.664|-6.663|-6.341|-6.214|-6.185|-6.178
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00106,0,-5.59905,-5.1905,9,-5.599|-5.576|-5.402|-5.219|-5.138|-5.084|-5.013|-4.942|-4.740
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00107,0,-6.24588,-5.5858,9,-6.246|-5.790|-5.562|-5.517|-5.500|-5.472|-5.467|-5.410|-5.308
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00108,0,-5.712,-5.2502,9,-5.712|-5.647|-5.533|-5.383|-5.063|-5.039|-5.000|-4.946|-4.930
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00109,0,-6.43464,-6.1663,9,-6.435|-6.412|-6.351|-6.167|-6.136|-6.097|-6.060|-5.945|-5.893
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00110,0,-4.95921,-4.4646,9,-4.959|-4.727|-4.615|-4.598|-4.501|-4.262|-4.232|-4.150|-4.138
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00111,0,-6.59592,-6.2368,9,-6.596|-6.558|-6.547|-6.411|-6.135|-6.129|-6.043|-5.973|-5.739
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00112,0,-5.5456,-4.9637,9,-5.546|-5.107|-4.989|-4.978|-4.954|-4.834|-4.828|-4.722|-4.717
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00113,0,-5.74235,-5.3808,9,-5.742|-5.697|-5.432|-5.366|-5.349|-5.309|-5.246|-5.163|-5.122
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00114,0,-7.57366,-7.2519,9,-7.574|-7.521|-7.426|-7.400|-7.390|-7.333|-6.945|-6.886|-6.793
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00115,0,-6.95614,-6.5668,9,-6.956|-6.930|-6.921|-6.698|-6.465|-6.347|-6.298|-6.279|-6.208
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00116,0,-6.17347,-5.7866,9,-6.173|-6.150|-6.002|-5.824|-5.801|-5.757|-5.567|-5.439|-5.367
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00117,0,-6.48125,-5.969,9,-6.481|-6.430|-6.154|-5.953|-5.874|-5.733|-5.706|-5.696|-5.694
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00118,0,-5.77279,-5.4889,9,-5.773|-5.581|-5.574|-5.561|-5.536|-5.433|-5.413|-5.329|-5.202
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00119,0,-6.35261,-5.8421,9,-6.353|-6.149|-6.011|-5.958|-5.780|-5.639|-5.600|-5.584|-5.505
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00120,0,-6.11866,-5.5542,9,-6.119|-6.042|-5.848|-5.844|-5.528|-5.443|-5.164|-5.016|-4.984
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00121,0,-6.92378,-6.5956,9,-6.924|-6.748|-6.619|-6.588|-6.576|-6.560|-6.503|-6.435|-6.409
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00122,0,-5.34555,-5.0965,9,-5.346|-5.243|-5.227|-5.226|-5.070|-5.028|-5.006|-4.892|-4.831
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00123,0,-5.54652,-4.8473,9,-5.547|-5.336|-5.290|-4.810|-4.707|-4.583|-4.563|-4.422|-4.369
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00124,0,-5.14411,-4.7043,9,-5.144|-4.817|-4.771|-4.745|-4.734|-4.588|-4.568|-4.504|-4.467
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00125,0,-5.76301,-5.542,9,-5.763|-5.754|-5.754|-5.523|-5.497|-5.485|-5.416|-5.347|-5.338
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00126,0,-4.61774,-4.3384,9,-4.618|-4.596|-4.389|-4.355|-4.308|-4.292|-4.182|-4.165|-4.141
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00127,0,-7.22267,-6.5771,9,-7.223|-7.081|-6.814|-6.696|-6.425|-6.380|-6.329|-6.222|-6.025
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00128,0,-6.14446,-5.895,9,-6.144|-6.114|-6.103|-5.884|-5.874|-5.844|-5.826|-5.658|-5.608
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00129,0,-6.41285,-5.5801,9,-6.413|-5.861|-5.589|-5.477|-5.426|-5.416|-5.392|-5.338|-5.309
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00130,0,-6.93764,-6.2932,9,-6.938|-6.789|-6.737|-6.303|-6.240|-6.191|-5.962|-5.754|-5.725
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00131,0,-6.06532,-5.6591,9,-6.065|-5.810|-5.750|-5.649|-5.587|-5.555|-5.547|-5.485|-5.483
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00132,0,-6.79455,-6.5044,9,-6.795|-6.789|-6.650|-6.464|-6.427|-6.415|-6.366|-6.356|-6.278
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00133,0,-5.9325,-5.3102,9,-5.933|-5.770|-5.443|-5.257|-5.239|-5.056|-5.033|-5.032|-5.029
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00134,0,-6.67268,-5.8906,9,-6.673|-6.311|-5.924|-5.806|-5.786|-5.737|-5.617|-5.595|-5.567
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00135,0,-5.52768,-4.6919,9,-5.528|-4.886|-4.742|-4.664|-4.656|-4.549|-4.482|-4.432|-4.289
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00136,0,-5.35093,-4.8477,9,-5.351|-5.203|-5.102|-4.990|-4.714|-4.704|-4.649|-4.529|-4.386
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00137,0,-5.14353,-4.924,9,-5.144|-5.064|-5.050|-5.006|-4.998|-4.869|-4.858|-4.717|-4.612
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00138,0,-5.17177,-5.0392,9,-5.172|-5.162|-5.124|-5.080|-5.069|-5.062|-4.920|-4.904|-4.861
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00139,0,-6.14507,-5.7297,9,-6.145|-6.125|-6.016|-6.012|-5.617|-5.463|-5.412|-5.412|-5.365
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00140,0,-6.66226,-6.2865,9,-6.662|-6.620|-6.400|-6.268|-6.262|-6.244|-6.079|-6.078|-5.966
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00141,0,-5.7393,-5.2514,9,-5.739|-5.425|-5.362|-5.247|-5.240|-5.215|-5.091|-4.978|-4.966
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00142,0,-6.42687,-6.147,9,-6.427|-6.272|-6.247|-6.223|-6.111|-6.082|-6.042|-5.979|-5.942
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00143,0,-6.36821,-5.7408,9,-6.368|-6.311|-6.047|-5.651|-5.545|-5.531|-5.479|-5.415|-5.320
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00144,0,-5.53376,-4.7724,9,-5.534|-5.375|-4.805|-4.797|-4.655|-4.592|-4.405|-4.396|-4.392
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00145,0,-5.67514,-5.2516,9,-5.675|-5.577|-5.439|-5.180|-5.158|-5.139|-5.092|-5.036|-4.969
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00146,0,-4.75737,-4.3929,9,-4.757|-4.674|-4.573|-4.359|-4.339|-4.332|-4.193|-4.161|-4.147
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00147,0,-4.97601,-4.0376,9,-4.976|-4.236|-4.159|-3.971|-3.889|-3.872|-3.815|-3.739|-3.681
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00148,0,-3.88826,-3.7267,9,-3.888|-3.869|-3.865|-3.690|-3.687|-3.678|-3.655|-3.641|-3.567
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00149,0,-5.6799,-5.3691,9,-5.680|-5.538|-5.500|-5.483|-5.453|-5.429|-5.153|-5.129|-4.958
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00150,0,-6.48476,-5.717,9,-6.485|-5.759|-5.673|-5.638|-5.614|-5.605|-5.569|-5.568|-5.542
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00151,0,-6.23172,-5.6941,9,-6.232|-6.126|-5.862|-5.679|-5.650|-5.468|-5.436|-5.406|-5.387
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00152,0,-6.44251,-5.7507,9,-6.443|-6.072|-5.920|-5.781|-5.652|-5.550|-5.537|-5.484|-5.318
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00153,0,-4.41149,-4.1948,9,-4.411|-4.403|-4.383|-4.244|-4.222|-4.162|-4.104|-3.921|-3.903
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00154,0,-5.89305,-5.6124,9,-5.893|-5.820|-5.806|-5.643|-5.603|-5.545|-5.481|-5.403|-5.317
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00155,0,-5.89894,-5.4617,9,-5.899|-5.789|-5.701|-5.652|-5.490|-5.373|-5.192|-5.085|-4.974
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00156,0,-4.92385,-4.5517,9,-4.924|-4.815|-4.603|-4.537|-4.532|-4.523|-4.407|-4.347|-4.278
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00157,0,-5.37925,-5.0367,9,-5.379|-5.344|-5.222|-5.083|-4.950|-4.882|-4.882|-4.797|-4.791
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00158,0,-7.38654,-6.997,9,-7.387|-7.355|-7.254|-7.043|-6.978|-6.974|-6.762|-6.762|-6.458
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00159,0,-4.89055,-4.6498,9,-4.891|-4.881|-4.806|-4.753|-4.712|-4.601|-4.598|-4.321|-4.286
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00160,0,-5.40335,-4.9207,9,-5.403|-5.262|-5.120|-5.049|-4.780|-4.743|-4.735|-4.600|-4.594
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00161,0,-5.00826,-4.7036,9,-5.008|-5.005|-4.814|-4.734|-4.717|-4.583|-4.559|-4.460|-4.452
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00162,0,-5.92718,-5.627,9,-5.927|-5.847|-5.838|-5.693|-5.555|-5.503|-5.500|-5.405|-5.375
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00163,0,-4.4949,-4.2047,9,-4.495|-4.251|-4.238|-4.225|-4.208|-4.200|-4.119|-4.089|-4.019
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00164,0,-6.49855,-6.2874,9,-6.499|-6.442|-6.323|-6.302|-6.268|-6.233|-6.223|-6.167|-6.129
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00165,0,-6.42719,-5.595,9,-6.427|-6.105|-6.074|-5.672|-5.603|-5.310|-5.125|-5.082|-4.958
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00166,0,-4.97809,-4.5018,9,-4.978|-4.630|-4.627|-4.532|-4.460|-4.421|-4.350|-4.320|-4.198
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00167,0,-7.18443,-6.8447,9,-7.184|-7.137|-7.117|-6.865|-6.814|-6.669|-6.629|-6.595|-6.591
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00168,0,-5.16054,-4.7172,9,-5.161|-4.996|-4.829|-4.698|-4.665|-4.620|-4.553|-4.483|-4.450
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00169,0,-4.36101,-3.8332,9,-4.361|-3.940|-3.931|-3.848|-3.753|-3.704|-3.684|-3.671|-3.607
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00170,0,-5.0403,-4.608,9,-5.040|-4.765|-4.623|-4.586|-4.556|-4.505|-4.480|-4.470|-4.447
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00171,0,-6.23873,-5.9391,9,-6.239|-6.154|-6.025|-5.993|-5.875|-5.836|-5.814|-5.758|-5.757
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00172,0,-6.04157,-5.8304,9,-6.042|-5.974|-5.938|-5.928|-5.928|-5.758|-5.743|-5.607|-5.555
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00173,0,-5.02839,-4.4795,9,-5.028|-4.807|-4.791|-4.654|-4.504|-4.468|-4.142|-4.041|-3.881
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00174,0,-5.29244,-4.8431,9,-5.292|-5.045|-4.866|-4.847|-4.824|-4.817|-4.666|-4.622|-4.608
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00175,0,-6.77552,-6.0279,9,-6.776|-6.648|-6.462|-6.168|-5.766|-5.720|-5.641|-5.632|-5.437
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00176,0,-5.82491,-5.5971,9,-5.825|-5.791|-5.729|-5.597|-5.568|-5.557|-5.530|-5.409|-5.369
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00177,0,-7.25081,-6.3037,9,-7.251|-6.755|-6.392|-6.136|-6.115|-6.076|-6.037|-6.003|-5.967
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00178,0,-6.76946,-6.3417,9,-6.769|-6.747|-6.308|-6.293|-6.289|-6.253|-6.202|-6.120|-6.096
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00179,0,-6.38212,-5.3721,9,-6.382|-5.542|-5.491|-5.395|-5.329|-5.322|-5.063|-5.001|-4.824
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00180,0,-5.78198,-5.4181,9,-5.782|-5.558|-5.530|-5.445|-5.408|-5.383|-5.354|-5.226|-5.077
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00181,0,-5.7756,-5.2717,9,-5.776|-5.477|-5.407|-5.236|-5.176|-5.154|-5.095|-5.076|-5.050
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00182,0,-5.42202,-4.9366,9,-5.422|-5.406|-4.905|-4.854|-4.850|-4.820|-4.729|-4.727|-4.715
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00183,0,-5.83325,-5.3521,9,-5.833|-5.695|-5.578|-5.369|-5.298|-5.230|-5.206|-4.985|-4.975
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00184,0,-6.41598,-5.8127,9,-6.416|-6.178|-6.096|-5.781|-5.720|-5.662|-5.513|-5.493|-5.455
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00185,0,-6.34595,-5.6476,9,-6.346|-5.915|-5.890|-5.635|-5.522|-5.444|-5.369|-5.360|-5.348
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00186,0,-7.21782,-6.5451,9,-7.218|-6.714|-6.636|-6.636|-6.605|-6.352|-6.295|-6.267|-6.182
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00187,0,-4.78235,-4.296,9,-4.782|-4.336|-4.328|-4.301|-4.235|-4.203|-4.169|-4.158|-4.153
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00188,0,-6.63351,-5.628,9,-6.634|-5.652|-5.566|-5.502|-5.495|-5.488|-5.483|-5.455|-5.377
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00189,0,-5.25539,-4.9456,9,-5.255|-5.214|-5.191|-5.099|-4.887|-4.784|-4.742|-4.691|-4.649
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00190,0,-5.83217,-5.6667,9,-5.832|-5.807|-5.755|-5.744|-5.668|-5.628|-5.614|-5.494|-5.458
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00191,0,-4.91868,-4.6156,9,-4.919|-4.699|-4.693|-4.680|-4.569|-4.535|-4.493|-4.490|-4.463
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00192,0,-5.74286,-5.5258,9,-5.743|-5.627|-5.618|-5.606|-5.503|-5.465|-5.464|-5.391|-5.315
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00193,0,-6.55553,-6.0522,9,-6.556|-6.168|-6.152|-6.134|-5.949|-5.942|-5.911|-5.832|-5.825
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00194,0,-6.97686,-6.4001,9,-6.977|-6.806|-6.540|-6.411|-6.400|-6.268|-6.092|-6.076|-6.033
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00195,0,-5.62048,-5.188,9,-5.620|-5.498|-5.421|-5.356|-5.051|-5.001|-4.981|-4.927|-4.836
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00196,0,-7.10529,-6.7842,9,-7.105|-7.063|-6.959|-6.832|-6.732|-6.688|-6.564|-6.560|-6.554
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00197,0,-6.30341,-6.0352,9,-6.303|-6.106|-6.081|-6.055|-6.039|-5.998|-5.987|-5.880|-5.868
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00198,0,-6.01775,-5.5661,9,-6.018|-5.698|-5.695|-5.661|-5.513|-5.495|-5.377|-5.333|-5.305
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00199,0,-5.05646,-4.3828,9,-5.056|-4.978|-4.462|-4.439|-4.178|-4.163|-4.069|-4.056|-4.044
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00200,0,-5.83532,-5.4357,9,-5.835|-5.746|-5.568|-5.522|-5.383|-5.278|-5.227|-5.219|-5.143
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00201,0,-6.61197,-6.0257,9,-6.612|-6.365|-6.325|-6.300|-6.039|-5.714|-5.651|-5.619|-5.607
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00202,0,-5.95505,-5.4884,9,-5.955|-5.919|-5.917|-5.450|-5.352|-5.296|-5.257|-5.209|-5.043
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00203,0,-5.66639,-5.3749,9,-5.666|-5.655|-5.559|-5.490|-5.375|-5.312|-5.120|-5.111|-5.085
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00204,0,-5.55645,-4.5879,9,-5.556|-4.821|-4.790|-4.687|-4.374|-4.362|-4.345|-4.231|-4.124
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00205,0,-5.62989,-5.0834,9,-5.630|-5.537|-5.349|-5.233|-5.004|-4.998|-4.935|-4.660|-4.404
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00206,0,-7.16742,-6.5273,9,-7.167|-6.780|-6.734|-6.652|-6.446|-6.295|-6.290|-6.230|-6.151
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00207,0,-6.2716,-5.8082,9,-6.272|-5.965|-5.884|-5.878|-5.847|-5.694|-5.651|-5.584|-5.497
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00208,0,-5.64684,-5.2357,9,-5.647|-5.372|-5.319|-5.269|-5.162|-5.150|-5.150|-5.057|-4.994
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00209,0,-6.12411,-5.61,9,-6.124|-5.822|-5.783|-5.708|-5.591|-5.467|-5.393|-5.311|-5.290
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00210,0,-7.14892,-6.0731,9,-7.149|-6.371|-6.302|-6.245|-5.897|-5.702|-5.688|-5.666|-5.638
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00211,0,-6.25685,-5.6807,9,-6.257|-5.946|-5.719|-5.713|-5.649|-5.551|-5.534|-5.408|-5.349
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00212,0,-5.79767,-5.4635,9,-5.798|-5.561|-5.517|-5.477|-5.460|-5.433|-5.337|-5.331|-5.258
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00213,0,-5.93381,-5.3427,9,-5.934|-5.676|-5.561|-5.272|-5.230|-5.133|-5.104|-5.095|-5.079
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00214,0,-6.34024,-5.9244,9,-6.340|-6.249|-6.092|-6.060|-6.030|-5.944|-5.748|-5.478|-5.379
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00215,0,-6.45748,-5.4209,9,-6.457|-5.586|-5.573|-5.532|-5.255|-5.132|-5.127|-5.113|-5.013
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00216,0,-6.34222,-5.234,9,-6.342|-5.698|-5.337|-5.105|-5.010|-4.963|-4.922|-4.901|-4.829
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00217,0,-4.88232,-4.6417,9,-4.882|-4.794|-4.740|-4.723|-4.647|-4.542|-4.535|-4.510|-4.402
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00218,0,-6.69745,-6.186,9,-6.697|-6.272|-6.215|-6.204|-6.128|-6.085|-6.072|-6.055|-5.945
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00219,0,-4.5603,-4.1523,9,-4.560|-4.353|-4.277|-4.250|-4.228|-4.053|-3.986|-3.906|-3.758
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00220,0,-7.34155,-6.8851,9,-7.342|-7.184|-7.023|-6.852|-6.799|-6.755|-6.728|-6.668|-6.616
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00221,0,-6.85528,-6.5473,9,-6.855|-6.791|-6.710|-6.592|-6.530|-6.486|-6.427|-6.300|-6.236
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00222,0,-6.268,-5.5118,9,-6.268|-5.941|-5.706|-5.639|-5.423|-5.226|-5.196|-5.157|-5.050
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00223,0,-6.65436,-5.3267,9,-6.654|-5.628|-5.275|-5.247|-5.227|-5.121|-5.081|-4.863|-4.843
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00224,0,-4.20187,-3.9945,9,-4.202|-4.136|-4.135|-4.050|-3.965|-3.923|-3.862|-3.848|-3.830
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00225,0,-6.05864,-5.6213,9,-6.059|-5.763|-5.714|-5.696|-5.692|-5.689|-5.687|-5.261|-5.031
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00226,0,-5.05676,-4.565,9,-5.057|-4.927|-4.878|-4.539|-4.520|-4.510|-4.259|-4.207|-4.189
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00227,0,-4.20133,-3.826,9,-4.201|-3.949|-3.934|-3.785|-3.763|-3.744|-3.727|-3.686|-3.645
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00228,0,-5.70342,-5.1974,9,-5.703|-5.457|-5.296|-5.162|-5.143|-5.106|-5.066|-4.959|-4.885
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00229,0,-4.9681,-4.3607,9,-4.968|-4.411|-4.368|-4.338|-4.258|-4.252|-4.249|-4.208|-4.194
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00230,0,-5.94394,-5.3604,9,-5.944|-5.667|-5.533|-5.452|-5.277|-5.146|-5.133|-5.084|-5.007
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00231,0,-5.45429,-5.1346,9,-5.454|-5.282|-5.215|-5.180|-5.107|-5.037|-5.026|-5.024|-4.885
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00232,0,-6.57275,-6.0827,9,-6.573|-6.363|-6.167|-6.115|-6.042|-6.038|-5.938|-5.852|-5.656
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00233,0,-7.18676,-6.7757,9,-7.187|-7.119|-7.078|-7.036|-6.988|-6.535|-6.439|-6.347|-6.253
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00234,0,-5.0953,-4.6024,9,-5.095|-4.904|-4.853|-4.544|-4.487|-4.449|-4.382|-4.378|-4.330
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00235,0,-4.03758,-3.6192,9,-4.038|-3.964|-3.812|-3.663|-3.525|-3.401|-3.392|-3.392|-3.387
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00236,0,-6.60345,-6.2084,9,-6.603|-6.329|-6.304|-6.223|-6.158|-6.123|-6.113|-6.022|-5.999
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00237,0,-5.30059,-4.9971,9,-5.301|-5.175|-5.170|-5.007|-4.925|-4.920|-4.897|-4.817|-4.761
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00238,0,-5.25458,-4.9665,9,-5.255|-5.234|-5.064|-4.922|-4.917|-4.882|-4.872|-4.801|-4.751
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00239,0,-6.95708,-5.6875,9,-6.957|-5.855|-5.730|-5.594|-5.548|-5.460|-5.401|-5.388|-5.256
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00240,0,-6.57286,-5.7736,9,-6.573|-5.851|-5.841|-5.784|-5.667|-5.651|-5.561|-5.533|-5.501
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00241,0,-6.86641,-6.4681,9,-6.866|-6.818|-6.641|-6.462|-6.459|-6.344|-6.275|-6.239|-6.108
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00242,0,-5.76413,-5.3239,9,-5.764|-5.446|-5.377|-5.341|-5.315|-5.193|-5.187|-5.187|-5.106
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00243,0,-5.21605,-4.7893,9,-5.216|-4.842|-4.838|-4.821|-4.778|-4.709|-4.673|-4.641|-4.586
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00244,0,-4.50813,-4.2324,9,-4.508|-4.413|-4.338|-4.235|-4.196|-4.127|-4.103|-4.088|-4.083
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00245,0,-6.26518,-5.9929,9,-6.265|-6.202|-6.100|-6.049|-5.994|-5.934|-5.895|-5.832|-5.664
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00246,0,-6.14412,-5.6046,9,-6.144|-5.876|-5.852|-5.736|-5.495|-5.404|-5.334|-5.305|-5.295
+terra_2m18_vinardo_s1,TERRA,2M18,vinardo,1,gate (pre-registered primary),L00247,0,-3.88469,-3.4965,9,-3.885|-3.827|-3.564|-3.552|-3.487|-3.349|-3.303|-3.271|-3.230
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00000,1,-3.35931,-3.1199,9,-3.359|-3.212|-3.197|-3.141|-3.103|-3.088|-3.042|-2.975|-2.961
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00001,1,-4.45604,-3.9867,9,-4.456|-4.220|-4.041|-3.995|-3.959|-3.954|-3.797|-3.736|-3.722
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00002,1,-5.04732,-4.6821,9,-5.047|-4.933|-4.858|-4.662|-4.619|-4.565|-4.510|-4.476|-4.469
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00003,1,-6.22348,-5.7233,9,-6.223|-6.057|-5.812|-5.782|-5.643|-5.592|-5.498|-5.451|-5.451
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00004,1,-4.3812,-4.0928,9,-4.381|-4.341|-4.282|-4.076|-4.040|-4.021|-3.988|-3.879|-3.827
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00005,1,-4.11166,-3.9164,9,-4.112|-4.071|-4.059|-4.003|-3.965|-3.901|-3.802|-3.713|-3.620
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00006,1,-5.59878,-5.4732,9,-5.599|-5.589|-5.524|-5.522|-5.476|-5.446|-5.377|-5.365|-5.360
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00007,1,-6.92053,-6.1207,9,-6.921|-6.392|-6.309|-6.124|-6.105|-5.980|-5.771|-5.746|-5.739
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00008,1,-6.26711,-5.5839,9,-6.267|-6.181|-5.927|-5.687|-5.326|-5.304|-5.297|-5.140|-5.125
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00009,1,-5.33685,-4.8011,9,-5.337|-4.935|-4.899|-4.887|-4.819|-4.631|-4.607|-4.572|-4.523
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00010,1,-4.7928,-3.789,9,-4.793|-4.018|-3.935|-3.840|-3.668|-3.617|-3.478|-3.407|-3.346
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00011,1,-4.08685,-3.4545,9,-4.087|-3.938|-3.871|-3.433|-3.249|-3.170|-3.152|-3.105|-3.086
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00012,1,-4.3823,-3.5567,9,-4.382|-3.678|-3.658|-3.605|-3.412|-3.364|-3.330|-3.296|-3.286
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00013,1,-4.38491,-3.9006,9,-4.385|-4.158|-3.856|-3.851|-3.842|-3.815|-3.750|-3.745|-3.703
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00014,1,-5.23216,-4.8422,9,-5.232|-5.028|-4.997|-4.904|-4.747|-4.744|-4.649|-4.646|-4.633
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00015,1,-4.9782,-4.3988,9,-4.978|-4.743|-4.387|-4.324|-4.318|-4.279|-4.249|-4.169|-4.143
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00016,1,-5.24151,-4.905,9,-5.242|-5.167|-4.986|-4.869|-4.807|-4.801|-4.794|-4.773|-4.706
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00017,1,-5.50523,-4.8694,9,-5.505|-5.347|-5.162|-4.838|-4.832|-4.568|-4.566|-4.551|-4.455
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00018,1,-5.93924,-5.4243,9,-5.939|-5.533|-5.435|-5.373|-5.348|-5.331|-5.304|-5.292|-5.263
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00019,1,-5.48162,-4.9695,9,-5.482|-5.420|-5.264|-5.228|-5.067|-4.842|-4.527|-4.452|-4.444
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00020,1,-4.11766,-3.6697,9,-4.118|-4.016|-3.909|-3.677|-3.534|-3.503|-3.503|-3.392|-3.375
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00021,1,-4.14049,-3.686,9,-4.140|-3.758|-3.738|-3.629|-3.627|-3.621|-3.573|-3.550|-3.537
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00022,1,-4.58178,-3.8213,9,-4.582|-3.955|-3.857|-3.739|-3.710|-3.688|-3.685|-3.677|-3.499
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00023,1,-5.68453,-5.178,9,-5.685|-5.334|-5.324|-5.268|-5.173|-5.128|-4.943|-4.911|-4.837
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00024,1,-5.19486,-4.8344,9,-5.195|-5.185|-5.040|-4.961|-4.681|-4.677|-4.655|-4.646|-4.470
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00025,1,-5.61767,-5.2459,9,-5.618|-5.582|-5.365|-5.343|-5.217|-5.160|-5.113|-4.938|-4.878
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00026,1,-5.14606,-4.7084,9,-5.146|-5.094|-5.043|-4.799|-4.510|-4.502|-4.463|-4.423|-4.396
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00027,1,-5.1608,-4.4848,9,-5.161|-4.627|-4.452|-4.446|-4.408|-4.363|-4.347|-4.294|-4.265
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00028,1,-4.76508,-4.4003,9,-4.765|-4.705|-4.636|-4.466|-4.409|-4.317|-4.178|-4.069|-4.057
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00029,1,-5.18366,-4.6871,9,-5.184|-5.014|-4.698|-4.663|-4.565|-4.563|-4.526|-4.490|-4.481
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00030,1,-3.80123,-3.324,9,-3.801|-3.578|-3.543|-3.321|-3.264|-3.149|-3.127|-3.069|-3.062
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00031,1,-3.85428,-3.6195,9,-3.854|-3.820|-3.812|-3.685|-3.618|-3.563|-3.540|-3.350|-3.333
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00032,1,-4.86777,-4.6085,9,-4.868|-4.864|-4.720|-4.667|-4.619|-4.449|-4.439|-4.432|-4.418
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00033,1,-4.57327,-4.0682,9,-4.573|-4.123|-4.117|-4.116|-4.025|-3.996|-3.912|-3.897|-3.856
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00034,1,-3.82762,-3.1328,9,-3.828|-3.557|-3.097|-3.083|-3.031|-2.974|-2.917|-2.874|-2.835
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00035,1,-4.6668,-4.5272,9,-4.667|-4.631|-4.613|-4.579|-4.565|-4.534|-4.414|-4.398|-4.343
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00036,1,-6.29136,-5.708,9,-6.291|-5.866|-5.817|-5.799|-5.636|-5.610|-5.582|-5.556|-5.215
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00037,1,-6.08215,-5.1573,9,-6.082|-5.814|-5.576|-5.001|-4.914|-4.785|-4.777|-4.764|-4.703
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00038,1,-5.46351,-4.7286,9,-5.464|-5.247|-4.831|-4.709|-4.532|-4.519|-4.429|-4.422|-4.404
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00039,1,-4.05419,-3.6866,9,-4.054|-3.802|-3.769|-3.702|-3.675|-3.634|-3.579|-3.549|-3.414
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00040,1,-3.57782,-2.9894,9,-3.578|-3.299|-3.037|-3.032|-2.829|-2.823|-2.806|-2.768|-2.732
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00041,1,-4.30707,-3.717,9,-4.307|-4.036|-3.703|-3.653|-3.638|-3.626|-3.609|-3.474|-3.407
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00042,1,-5.49881,-5.1377,9,-5.499|-5.457|-5.313|-5.187|-5.153|-4.989|-4.913|-4.867|-4.861
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00043,1,-6.11079,-5.2962,9,-6.111|-5.984|-5.390|-5.342|-5.027|-5.008|-5.000|-4.926|-4.879
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00044,1,-3.99932,-3.5454,9,-3.999|-3.881|-3.548|-3.539|-3.529|-3.474|-3.375|-3.331|-3.234
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00045,1,-4.27964,-3.6125,9,-4.280|-3.790|-3.732|-3.714|-3.676|-3.491|-3.409|-3.273|-3.148
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00046,1,-5.36935,-4.8827,9,-5.369|-5.201|-5.129|-5.117|-4.895|-4.611|-4.561|-4.560|-4.501
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00047,1,-5.47697,-5.1533,9,-5.477|-5.250|-5.246|-5.183|-5.082|-5.074|-5.058|-5.045|-4.965
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00048,1,-4.75854,-4.2202,9,-4.759|-4.473|-4.233|-4.221|-4.154|-4.142|-4.101|-3.961|-3.940
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00049,1,-5.98951,-5.3301,9,-5.990|-5.815|-5.435|-5.432|-5.319|-5.262|-5.050|-4.869|-4.800
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00050,1,-4.06034,-3.7305,9,-4.060|-4.047|-3.837|-3.802|-3.739|-3.566|-3.562|-3.497|-3.464
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00051,1,-3.95188,-3.7218,9,-3.952|-3.929|-3.880|-3.856|-3.784|-3.624|-3.579|-3.472|-3.420
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00052,1,-4.79605,-4.0402,9,-4.796|-4.488|-4.438|-3.991|-3.845|-3.826|-3.720|-3.640|-3.617
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00053,1,-3.68863,-3.1118,9,-3.689|-3.458|-3.184|-3.104|-3.000|-2.964|-2.934|-2.894|-2.779
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00054,1,-5.24061,-5.0426,9,-5.241|-5.179|-5.147|-5.098|-5.091|-4.973|-4.938|-4.866|-4.850
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00055,1,-5.31414,-5.0611,9,-5.314|-5.210|-5.177|-5.171|-5.118|-5.061|-4.895|-4.887|-4.717
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00056,1,-5.13302,-4.4101,9,-5.133|-4.779|-4.364|-4.342|-4.302|-4.218|-4.213|-4.192|-4.149
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00057,1,-5.24165,-4.9085,9,-5.242|-5.115|-4.968|-4.964|-4.895|-4.887|-4.753|-4.728|-4.624
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00058,1,-4.38463,-4.0511,9,-4.385|-4.330|-4.197|-4.116|-4.103|-3.976|-3.849|-3.757|-3.748
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00059,1,-4.29015,-3.7767,9,-4.290|-3.869|-3.825|-3.794|-3.740|-3.736|-3.614|-3.574|-3.549
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00060,1,-5.43079,-5.0771,9,-5.431|-5.376|-5.321|-5.058|-5.040|-4.931|-4.876|-4.868|-4.792
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00061,1,-4.22428,-3.851,9,-4.224|-4.156|-3.936|-3.898|-3.780|-3.777|-3.700|-3.631|-3.556
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00062,1,-5.41315,-5.0964,9,-5.413|-5.190|-5.168|-5.126|-5.102|-5.071|-5.015|-4.936|-4.847
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00063,1,-5.58691,-4.9212,9,-5.587|-5.151|-5.120|-4.936|-4.861|-4.844|-4.654|-4.577|-4.562
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00064,1,-4.83061,-4.3856,9,-4.831|-4.680|-4.447|-4.414|-4.362|-4.308|-4.244|-4.149|-4.034
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00065,1,-4.79556,-4.238,9,-4.796|-4.522|-4.337|-4.209|-4.132|-4.091|-4.077|-4.045|-3.934
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00066,1,-4.69737,-4.5522,9,-4.697|-4.663|-4.655|-4.624|-4.502|-4.501|-4.475|-4.452|-4.402
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00067,1,-5.10753,-4.5371,9,-5.108|-4.770|-4.735|-4.621|-4.438|-4.387|-4.293|-4.253|-4.230
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00068,1,-4.77445,-4.3687,9,-4.774|-4.724|-4.508|-4.352|-4.321|-4.316|-4.205|-4.072|-4.046
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00069,1,-5.1691,-4.808,9,-5.169|-5.107|-5.099|-4.915|-4.798|-4.683|-4.547|-4.482|-4.473
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00070,1,-4.30177,-3.8794,9,-4.302|-4.070|-3.893|-3.876|-3.842|-3.797|-3.740|-3.738|-3.658
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00071,1,-5.15792,-4.4309,9,-5.158|-4.952|-4.440|-4.406|-4.260|-4.253|-4.211|-4.211|-3.987
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00072,1,-5.35492,-4.8237,9,-5.355|-5.150|-4.960|-4.810|-4.768|-4.700|-4.644|-4.555|-4.471
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00073,1,-4.7242,-3.8745,9,-4.724|-4.347|-4.107|-3.719|-3.709|-3.665|-3.592|-3.583|-3.424
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00074,1,-4.13912,-3.6289,9,-4.139|-4.044|-3.987|-3.866|-3.543|-3.523|-3.217|-3.181|-3.161
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00075,1,-4.90366,-4.3783,9,-4.904|-4.435|-4.430|-4.389|-4.311|-4.298|-4.252|-4.199|-4.187
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00076,1,-4.29877,-3.8015,9,-4.299|-4.040|-3.963|-3.958|-3.657|-3.628|-3.591|-3.586|-3.492
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00077,1,-5.49464,-4.9513,9,-5.495|-5.265|-5.172|-4.847|-4.802|-4.800|-4.789|-4.764|-4.627
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00078,1,-4.33731,-3.735,9,-4.337|-4.041|-3.858|-3.695|-3.642|-3.630|-3.571|-3.432|-3.408
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00079,1,-4.7289,-4.4488,9,-4.729|-4.658|-4.526|-4.503|-4.423|-4.359|-4.322|-4.263|-4.256
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00080,1,-4.94449,-4.6583,9,-4.944|-4.908|-4.812|-4.709|-4.668|-4.547|-4.497|-4.441|-4.398
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00081,1,-5.34648,-4.9809,9,-5.346|-5.321|-5.278|-4.943|-4.908|-4.888|-4.831|-4.722|-4.591
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00082,1,-5.71392,-5.1701,9,-5.714|-5.676|-5.256|-5.240|-5.163|-5.098|-4.861|-4.820|-4.704
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00083,1,-4.64905,-4.3666,9,-4.649|-4.444|-4.441|-4.429|-4.417|-4.300|-4.282|-4.196|-4.141
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00084,1,-6.10482,-5.74,9,-6.105|-6.040|-5.827|-5.757|-5.704|-5.621|-5.547|-5.538|-5.521
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00085,1,-4.36224,-4.1063,9,-4.362|-4.261|-4.199|-4.183|-4.119|-4.040|-3.965|-3.958|-3.869
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00086,1,-5.16132,-4.8089,9,-5.161|-5.147|-5.118|-4.914|-4.849|-4.686|-4.542|-4.470|-4.391
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00087,1,-6.19266,-5.1631,9,-6.193|-5.475|-5.090|-5.035|-5.012|-5.009|-5.006|-4.865|-4.784
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00088,1,-6.47119,-5.8781,9,-6.471|-6.144|-6.133|-6.004|-5.732|-5.637|-5.599|-5.594|-5.590
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00089,1,-5.94111,-4.9389,9,-5.941|-5.283|-5.066|-4.834|-4.732|-4.706|-4.705|-4.621|-4.562
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00090,1,-6.42498,-5.5729,9,-6.425|-5.687|-5.606|-5.578|-5.572|-5.505|-5.352|-5.346|-5.086
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00091,1,-5.89489,-4.5501,9,-5.895|-4.769|-4.627|-4.400|-4.341|-4.332|-4.271|-4.188|-4.127
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00092,1,-5.28966,-4.6222,9,-5.290|-4.775|-4.674|-4.560|-4.516|-4.503|-4.502|-4.444|-4.336
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00093,1,-5.95612,-5.7096,9,-5.956|-5.782|-5.767|-5.726|-5.721|-5.697|-5.583|-5.579|-5.576
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00094,1,-5.93195,-5.0568,9,-5.932|-5.499|-5.436|-4.943|-4.904|-4.859|-4.660|-4.646|-4.633
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00095,1,-5.367,-5.0059,9,-5.367|-5.254|-5.246|-5.187|-5.056|-4.886|-4.809|-4.646|-4.603
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00096,1,-5.15675,-4.6288,9,-5.157|-4.796|-4.670|-4.658|-4.598|-4.574|-4.485|-4.381|-4.341
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00097,1,-5.56851,-4.6763,9,-5.569|-4.954|-4.756|-4.665|-4.527|-4.514|-4.375|-4.373|-4.354
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00098,0,-5.02399,-4.2813,9,-5.024|-4.433|-4.426|-4.424|-4.292|-4.055|-4.016|-3.966|-3.896
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00099,0,-4.88109,-4.3027,9,-4.881|-4.584|-4.565|-4.454|-4.297|-4.044|-4.017|-3.958|-3.927
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00100,0,-5.24805,-5.0547,9,-5.248|-5.240|-5.222|-5.167|-5.043|-5.024|-4.972|-4.857|-4.719
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00101,0,-6.12087,-5.3641,9,-6.121|-5.920|-5.344|-5.306|-5.253|-5.139|-5.096|-5.062|-5.036
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00102,0,-4.94738,-4.4248,9,-4.947|-4.690|-4.552|-4.482|-4.415|-4.374|-4.198|-4.096|-4.069
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00103,0,-6.06008,-5.6412,9,-6.060|-5.907|-5.704|-5.618|-5.582|-5.527|-5.489|-5.454|-5.430
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00104,0,-5.59059,-5.2364,9,-5.591|-5.486|-5.321|-5.315|-5.176|-5.167|-5.153|-4.988|-4.931
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00105,0,-6.11658,-5.7005,9,-6.117|-5.978|-5.931|-5.769|-5.702|-5.531|-5.476|-5.443|-5.358
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00106,0,-5.59014,-5.1346,9,-5.590|-5.523|-5.191|-5.182|-5.169|-4.969|-4.967|-4.840|-4.781
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00107,0,-5.25583,-4.887,9,-5.256|-5.184|-5.144|-4.879|-4.849|-4.773|-4.686|-4.615|-4.598
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00108,0,-4.50185,-4.0096,9,-4.502|-4.378|-4.096|-4.055|-3.968|-3.854|-3.840|-3.723|-3.670
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00109,0,-6.63861,-5.842,9,-6.639|-6.464|-5.819|-5.713|-5.669|-5.667|-5.572|-5.559|-5.476
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00110,0,-4.0896,-3.8509,9,-4.090|-3.955|-3.929|-3.848|-3.839|-3.765|-3.753|-3.747|-3.733
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00111,0,-5.81937,-5.4525,9,-5.819|-5.720|-5.472|-5.447|-5.443|-5.360|-5.352|-5.231|-5.229
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00112,0,-4.86299,-4.6045,9,-4.863|-4.763|-4.754|-4.712|-4.547|-4.538|-4.528|-4.376|-4.359
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00113,0,-5.84256,-5.1525,9,-5.843|-5.309|-5.261|-5.254|-5.138|-5.051|-5.050|-4.787|-4.680
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00114,0,-6.20615,-5.8929,9,-6.206|-6.153|-6.055|-6.011|-5.861|-5.825|-5.694|-5.618|-5.611
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00115,0,-6.47082,-5.8297,9,-6.471|-5.945|-5.929|-5.873|-5.777|-5.688|-5.657|-5.576|-5.552
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00116,0,-5.26321,-5.0747,9,-5.263|-5.203|-5.197|-5.178|-5.156|-4.995|-4.936|-4.927|-4.818
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00117,0,-5.58201,-4.9747,9,-5.582|-5.388|-5.302|-4.964|-4.860|-4.745|-4.689|-4.657|-4.586
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00118,0,-6.13068,-5.3161,9,-6.131|-5.420|-5.356|-5.244|-5.221|-5.194|-5.167|-5.082|-5.031
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00119,0,-6.07156,-5.0498,9,-6.072|-5.165|-5.106|-5.065|-4.904|-4.886|-4.807|-4.769|-4.675
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00120,0,-4.99531,-4.4763,9,-4.995|-4.659|-4.637|-4.580|-4.462|-4.440|-4.220|-4.172|-4.122
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00121,0,-6.73733,-6.0372,9,-6.737|-6.273|-6.167|-6.113|-5.968|-5.930|-5.857|-5.782|-5.506
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00122,0,-5.34099,-4.809,9,-5.341|-5.074|-4.914|-4.781|-4.774|-4.714|-4.613|-4.538|-4.533
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00123,0,-5.73387,-4.6376,9,-5.734|-4.671|-4.655|-4.581|-4.469|-4.448|-4.439|-4.387|-4.355
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00124,0,-5.44184,-4.3161,9,-5.442|-4.573|-4.503|-4.284|-4.126|-4.053|-3.983|-3.956|-3.925
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00125,0,-4.86388,-4.6017,9,-4.864|-4.755|-4.721|-4.655|-4.582|-4.543|-4.464|-4.453|-4.379
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00126,0,-5.11946,-4.2825,9,-5.119|-4.793|-4.618|-4.471|-4.001|-3.950|-3.942|-3.836|-3.812
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00127,0,-5.35183,-4.9172,9,-5.352|-5.030|-5.022|-4.969|-4.937|-4.888|-4.744|-4.676|-4.636
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00128,0,-6.125,-5.3681,9,-6.125|-5.445|-5.378|-5.336|-5.331|-5.306|-5.277|-5.104|-5.011
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00129,0,-5.2649,-5.0175,9,-5.265|-5.140|-5.067|-5.038|-5.038|-5.024|-4.918|-4.901|-4.767
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00130,0,-5.43211,-5.1852,9,-5.432|-5.356|-5.237|-5.204|-5.196|-5.074|-5.073|-5.056|-5.039
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00131,0,-5.44454,-4.9415,9,-5.445|-5.236|-4.953|-4.948|-4.890|-4.851|-4.764|-4.729|-4.657
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00132,0,-6.1326,-5.7536,9,-6.133|-5.991|-5.861|-5.828|-5.627|-5.614|-5.608|-5.567|-5.554
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00133,0,-5.64369,-5.1623,9,-5.644|-5.285|-5.270|-5.247|-5.190|-5.056|-5.009|-4.893|-4.866
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00134,0,-4.90213,-4.5163,9,-4.902|-4.763|-4.604|-4.600|-4.516|-4.376|-4.365|-4.262|-4.259
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00135,0,-4.84602,-4.5765,9,-4.846|-4.834|-4.720|-4.654|-4.580|-4.545|-4.391|-4.360|-4.258
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00136,0,-5.07464,-4.6587,9,-5.075|-4.956|-4.814|-4.697|-4.579|-4.535|-4.499|-4.436|-4.338
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00137,0,-5.34558,-4.9804,9,-5.346|-5.064|-5.041|-5.014|-4.999|-4.973|-4.820|-4.793|-4.775
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00138,0,-4.99126,-4.4982,9,-4.991|-4.697|-4.550|-4.486|-4.481|-4.422|-4.331|-4.278|-4.248
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00139,0,-5.43378,-4.9011,9,-5.434|-5.216|-4.846|-4.844|-4.801|-4.762|-4.751|-4.742|-4.715
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00140,0,-5.57224,-5.2403,9,-5.572|-5.436|-5.403|-5.334|-5.301|-5.112|-5.057|-4.998|-4.950
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00141,0,-6.01999,-5.3491,9,-6.020|-5.590|-5.571|-5.323|-5.197|-5.183|-5.156|-5.138|-4.964
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00142,0,-5.88877,-5.2539,9,-5.889|-5.494|-5.339|-5.224|-5.221|-5.201|-5.085|-4.997|-4.835
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00143,0,-5.46242,-5.0943,9,-5.462|-5.346|-5.345|-5.112|-5.071|-4.970|-4.947|-4.878|-4.717
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00144,0,-5.65779,-4.924,9,-5.658|-5.259|-4.943|-4.929|-4.747|-4.741|-4.726|-4.672|-4.641
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00145,0,-5.403,-5.1384,9,-5.403|-5.352|-5.300|-5.296|-5.280|-5.278|-4.796|-4.776|-4.763
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00146,0,-4.60267,-4.2771,9,-4.603|-4.500|-4.449|-4.262|-4.255|-4.167|-4.149|-4.091|-4.018
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00147,0,-4.30393,-3.5513,9,-4.304|-3.792|-3.652|-3.463|-3.431|-3.398|-3.349|-3.324|-3.249
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00148,0,-4.15271,-3.5066,9,-4.153|-3.719|-3.582|-3.496|-3.357|-3.350|-3.335|-3.323|-3.245
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00149,0,-5.79458,-4.9158,9,-5.795|-5.150|-5.048|-4.996|-4.857|-4.762|-4.748|-4.472|-4.416
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00150,0,-6.0406,-5.6957,9,-6.041|-5.894|-5.785|-5.767|-5.721|-5.684|-5.531|-5.449|-5.389
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00151,0,-5.78245,-5.3098,9,-5.782|-5.749|-5.525|-5.450|-5.438|-5.156|-4.928|-4.906|-4.854
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00152,0,-6.1898,-5.4698,9,-6.190|-6.054|-5.664|-5.553|-5.305|-5.256|-5.115|-5.062|-5.029
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00153,0,-4.27803,-3.5744,9,-4.278|-3.585|-3.559|-3.541|-3.496|-3.489|-3.440|-3.394|-3.387
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00154,0,-5.15104,-4.9034,9,-5.151|-5.050|-5.005|-4.997|-4.914|-4.850|-4.761|-4.705|-4.697
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00155,0,-5.40764,-4.9904,9,-5.408|-5.155|-5.034|-4.996|-4.959|-4.871|-4.869|-4.830|-4.792
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00156,0,-4.42006,-4.1685,9,-4.420|-4.352|-4.334|-4.322|-4.182|-4.046|-4.000|-3.970|-3.891
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00157,0,-4.53179,-4.2693,9,-4.532|-4.394|-4.388|-4.362|-4.326|-4.125|-4.124|-4.099|-4.074
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00158,0,-5.72575,-5.3001,9,-5.726|-5.597|-5.426|-5.276|-5.270|-5.257|-5.257|-5.021|-4.870
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00159,0,-4.62657,-3.9502,9,-4.627|-4.010|-3.966|-3.964|-3.942|-3.826|-3.825|-3.696|-3.696
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00160,0,-4.79407,-4.2814,9,-4.794|-4.604|-4.433|-4.272|-4.233|-4.145|-4.065|-3.998|-3.988
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00161,0,-5.77941,-4.9991,9,-5.779|-5.312|-5.153|-4.962|-4.843|-4.783|-4.761|-4.739|-4.661
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00162,0,-5.36521,-5.0187,9,-5.365|-5.257|-5.087|-5.028|-4.997|-4.901|-4.856|-4.855|-4.821
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00163,0,-4.05726,-3.6838,9,-4.057|-4.029|-3.759|-3.711|-3.634|-3.625|-3.510|-3.472|-3.358
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00164,0,-6.20735,-5.6628,9,-6.207|-5.840|-5.819|-5.582|-5.559|-5.527|-5.512|-5.491|-5.428
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00165,0,-4.92583,-4.5633,9,-4.926|-4.857|-4.559|-4.551|-4.520|-4.495|-4.480|-4.399|-4.282
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00166,0,-4.64363,-3.9872,9,-4.644|-4.324|-4.222|-4.072|-3.839|-3.761|-3.744|-3.654|-3.626
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00167,0,-6.6983,-6.1152,9,-6.698|-6.641|-6.250|-6.125|-5.931|-5.919|-5.918|-5.781|-5.772
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00168,0,-4.74773,-4.3962,9,-4.748|-4.714|-4.547|-4.398|-4.393|-4.274|-4.230|-4.133|-4.130
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00169,0,-3.85935,-3.548,9,-3.859|-3.743|-3.664|-3.616|-3.597|-3.450|-3.363|-3.356|-3.285
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00170,0,-4.39508,-4.1124,9,-4.395|-4.361|-4.297|-4.140|-4.003|-3.990|-3.964|-3.954|-3.908
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00171,0,-6.20792,-5.7124,9,-6.208|-6.027|-5.881|-5.735|-5.641|-5.611|-5.524|-5.473|-5.312
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00172,0,-5.48592,-5.1294,9,-5.486|-5.314|-5.172|-5.124|-5.091|-5.078|-5.040|-4.965|-4.895
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00173,0,-4.52918,-4.1814,9,-4.529|-4.389|-4.257|-4.250|-4.204|-4.035|-4.032|-3.989|-3.948
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00174,0,-4.69373,-4.2041,9,-4.694|-4.584|-4.150|-4.127|-4.105|-4.075|-4.059|-4.038|-4.005
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00175,0,-6.4179,-5.8167,9,-6.418|-6.417|-6.070|-5.742|-5.720|-5.613|-5.514|-5.428|-5.427
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00176,0,-5.24076,-4.8609,9,-5.241|-5.046|-5.000|-4.949|-4.871|-4.854|-4.640|-4.592|-4.557
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00177,0,-6.76723,-6.1584,9,-6.767|-6.596|-6.306|-6.078|-5.994|-5.974|-5.943|-5.918|-5.848
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00178,0,-6.19372,-5.6452,9,-6.194|-5.871|-5.860|-5.653|-5.554|-5.508|-5.475|-5.439|-5.254
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00179,0,-4.92688,-4.1637,9,-4.927|-4.506|-4.363|-4.256|-4.061|-3.926|-3.905|-3.838|-3.692
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00180,0,-5.28256,-4.9154,9,-5.283|-5.130|-5.033|-5.006|-4.976|-4.756|-4.727|-4.680|-4.648
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00181,0,-5.27764,-4.9168,9,-5.278|-5.158|-5.069|-5.068|-5.023|-4.866|-4.638|-4.593|-4.560
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00182,0,-5.22585,-4.7819,9,-5.226|-4.989|-4.921|-4.863|-4.784|-4.699|-4.633|-4.462|-4.461
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00183,0,-5.31801,-4.4348,9,-5.318|-4.889|-4.449|-4.425|-4.213|-4.208|-4.151|-4.146|-4.115
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00184,0,-5.67302,-4.8367,9,-5.673|-5.022|-4.829|-4.791|-4.759|-4.720|-4.670|-4.542|-4.526
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00185,0,-5.54243,-5.0907,9,-5.542|-5.131|-5.118|-5.032|-5.030|-5.020|-5.014|-5.009|-4.920
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00186,0,-6.38873,-5.8595,9,-6.389|-6.226|-5.929|-5.885|-5.733|-5.677|-5.662|-5.621|-5.614
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00187,0,-3.83685,-3.5362,9,-3.837|-3.714|-3.595|-3.543|-3.482|-3.471|-3.406|-3.403|-3.375
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00188,0,-5.78767,-5.3141,9,-5.788|-5.643|-5.383|-5.304|-5.264|-5.168|-5.153|-5.066|-5.058
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00189,0,-4.90107,-4.3313,9,-4.901|-4.570|-4.404|-4.257|-4.215|-4.209|-4.160|-4.141|-4.123
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00190,0,-5.92597,-5.3758,9,-5.926|-5.891|-5.345|-5.273|-5.253|-5.244|-5.157|-5.150|-5.143
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00191,0,-4.88588,-4.2179,9,-4.886|-4.364|-4.361|-4.276|-4.107|-4.087|-4.047|-3.938|-3.896
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00192,0,-5.28388,-4.7258,9,-5.284|-4.986|-4.773|-4.720|-4.633|-4.621|-4.572|-4.541|-4.402
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00193,0,-6.04073,-5.7344,9,-6.041|-6.012|-5.981|-5.904|-5.734|-5.613|-5.508|-5.443|-5.375
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00194,0,-6.51733,-5.8346,9,-6.517|-6.333|-6.175|-6.030|-5.570|-5.564|-5.555|-5.391|-5.376
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00195,0,-5.08428,-4.6462,9,-5.084|-4.837|-4.828|-4.742|-4.687|-4.575|-4.489|-4.329|-4.245
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00196,0,-6.45889,-5.9997,9,-6.459|-6.360|-6.042|-6.003|-5.900|-5.830|-5.817|-5.807|-5.780
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00197,0,-4.49844,-4.0578,9,-4.498|-4.485|-4.051|-3.991|-3.965|-3.960|-3.921|-3.827|-3.822
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00198,0,-5.55159,-4.8347,9,-5.552|-5.222|-4.881|-4.770|-4.739|-4.734|-4.702|-4.526|-4.386
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00199,0,-5.07706,-3.9994,9,-5.077|-4.667|-4.578|-4.039|-3.651|-3.606|-3.522|-3.487|-3.367
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00200,0,-5.69251,-5.1417,9,-5.693|-5.660|-5.588|-5.164|-4.950|-4.924|-4.838|-4.757|-4.702
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00201,0,-5.74274,-5.3633,9,-5.743|-5.727|-5.572|-5.454|-5.381|-5.225|-5.084|-5.073|-5.011
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00202,0,-5.32341,-4.8247,9,-5.323|-5.113|-5.065|-4.966|-4.768|-4.596|-4.540|-4.536|-4.514
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00203,0,-5.00379,-4.7488,9,-5.004|-4.987|-4.906|-4.829|-4.686|-4.649|-4.624|-4.556|-4.498
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00204,0,-4.74887,-4.1324,9,-4.749|-4.609|-4.422|-4.114|-4.036|-3.899|-3.860|-3.808|-3.696
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00205,0,-4.62279,-4.2579,9,-4.623|-4.476|-4.384|-4.241|-4.175|-4.171|-4.142|-4.102|-4.007
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00206,0,-6.2215,-5.4344,9,-6.221|-5.598|-5.546|-5.531|-5.249|-5.237|-5.225|-5.158|-5.144
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00207,0,-5.42462,-4.8744,9,-5.425|-5.082|-5.034|-4.978|-4.871|-4.758|-4.599|-4.576|-4.547
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00208,0,-5.37823,-4.6435,9,-5.378|-5.034|-4.997|-4.611|-4.506|-4.481|-4.307|-4.242|-4.234
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00209,0,-5.84873,-5.2614,9,-5.849|-5.719|-5.458|-5.297|-5.190|-5.166|-4.895|-4.892|-4.888
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00210,0,-5.28627,-4.9848,9,-5.286|-5.212|-5.116|-5.097|-4.995|-4.830|-4.814|-4.794|-4.720
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00211,0,-5.40613,-5.1628,9,-5.406|-5.363|-5.321|-5.243|-5.156|-5.140|-5.136|-4.971|-4.730
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00212,0,-5.23916,-4.5666,9,-5.239|-4.890|-4.860|-4.618|-4.374|-4.366|-4.278|-4.261|-4.213
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00213,0,-6.14244,-5.4675,9,-6.142|-6.012|-5.572|-5.421|-5.381|-5.328|-5.263|-5.057|-5.033
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00214,0,-6.21564,-5.3378,9,-6.216|-6.070|-5.330|-5.137|-5.087|-5.086|-5.069|-5.038|-5.008
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00215,0,-5.36239,-4.9439,9,-5.362|-5.205|-5.149|-5.054|-4.902|-4.881|-4.690|-4.637|-4.614
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00216,0,-6.05549,-5.4094,9,-6.055|-5.669|-5.561|-5.481|-5.456|-5.396|-5.104|-5.014|-4.949
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00217,0,-5.30067,-4.8561,9,-5.301|-5.279|-4.954|-4.944|-4.700|-4.690|-4.652|-4.599|-4.587
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00218,0,-6.5007,-6.1603,9,-6.501|-6.236|-6.212|-6.174|-6.171|-6.149|-6.119|-5.950|-5.930
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00219,0,-5.74581,-4.4122,9,-5.746|-4.881|-4.549|-4.264|-4.172|-4.131|-4.042|-4.003|-3.921
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00220,0,-5.687,-5.2246,9,-5.687|-5.676|-5.667|-5.574|-5.022|-4.957|-4.848|-4.821|-4.769
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00221,0,-7.064,-6.0238,9,-7.064|-6.416|-6.276|-6.150|-5.906|-5.766|-5.616|-5.512|-5.509
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00222,0,-6.14919,-5.8106,9,-6.149|-6.067|-5.941|-5.825|-5.741|-5.689|-5.664|-5.623|-5.595
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00223,0,-5.23821,-4.8207,9,-5.238|-5.194|-4.953|-4.937|-4.762|-4.647|-4.558|-4.554|-4.543
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00224,0,-4.16903,-3.8055,9,-4.169|-4.047|-3.951|-3.925|-3.755|-3.698|-3.671|-3.620|-3.414
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00225,0,-5.58184,-4.9491,9,-5.582|-5.067|-5.056|-5.001|-4.926|-4.851|-4.735|-4.672|-4.652
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00226,0,-4.87257,-4.3009,9,-4.873|-4.624|-4.497|-4.276|-4.118|-4.112|-4.108|-4.082|-4.019
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00227,0,-3.75712,-3.5791,9,-3.757|-3.739|-3.703|-3.669|-3.648|-3.511|-3.442|-3.377|-3.366
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00228,0,-4.92356,-4.4306,9,-4.924|-4.768|-4.522|-4.458|-4.406|-4.262|-4.201|-4.188|-4.148
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00229,0,-4.57623,-4.1928,9,-4.576|-4.364|-4.317|-4.207|-4.089|-4.067|-4.064|-4.058|-3.992
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00230,0,-5.00985,-4.4132,9,-5.010|-4.753|-4.670|-4.522|-4.239|-4.205|-4.177|-4.164|-3.978
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00231,0,-5.54712,-4.7997,9,-5.547|-5.100|-5.015|-4.978|-4.798|-4.776|-4.343|-4.325|-4.315
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00232,0,-5.37527,-5.1169,9,-5.375|-5.222|-5.169|-5.153|-5.127|-5.046|-5.017|-4.973|-4.972
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00233,0,-7.26509,-6.4024,9,-7.265|-7.058|-6.601|-6.378|-6.166|-6.120|-6.113|-5.987|-5.932
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00234,0,-4.45266,-4.0056,9,-4.453|-4.181|-4.166|-4.063|-3.933|-3.929|-3.864|-3.733|-3.728
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00235,0,-4.5028,-3.6818,9,-4.503|-3.906|-3.678|-3.657|-3.568|-3.544|-3.446|-3.439|-3.395
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00236,0,-6.26406,-5.6924,9,-6.264|-6.120|-5.973|-5.651|-5.542|-5.510|-5.454|-5.399|-5.319
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00237,0,-5.5883,-5.0124,9,-5.588|-5.394|-5.345|-5.135|-4.985|-4.856|-4.669|-4.609|-4.531
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00238,0,-4.6832,-4.267,9,-4.683|-4.511|-4.483|-4.432|-4.154|-4.152|-4.102|-3.970|-3.915
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00239,0,-5.59761,-4.7232,9,-5.598|-5.135|-5.104|-4.872|-4.613|-4.512|-4.333|-4.234|-4.108
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00240,0,-5.7268,-5.0327,9,-5.727|-5.343|-5.207|-5.078|-5.028|-4.835|-4.771|-4.673|-4.631
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00241,0,-6.25994,-5.7446,9,-6.260|-5.910|-5.893|-5.858|-5.617|-5.587|-5.579|-5.504|-5.494
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00242,0,-5.2635,-4.9933,9,-5.263|-5.163|-5.107|-5.003|-4.977|-4.899|-4.870|-4.848|-4.809
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00243,0,-6.13408,-5.6498,9,-6.134|-5.804|-5.782|-5.780|-5.588|-5.526|-5.432|-5.404|-5.399
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00244,0,-4.65636,-4.2176,9,-4.656|-4.517|-4.422|-4.361|-4.156|-4.118|-3.935|-3.921|-3.872
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00245,0,-5.93017,-5.6709,9,-5.930|-5.854|-5.829|-5.790|-5.693|-5.550|-5.495|-5.452|-5.445
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00246,0,-5.3157,-4.7506,9,-5.316|-4.971|-4.814|-4.749|-4.703|-4.616|-4.592|-4.511|-4.484
+terra_1csl_vinardo_s1,TERRA,1CSL,vinardo,1,DECOY receptor control,L00247,0,-4.47702,-3.8203,9,-4.477|-4.358|-3.952|-3.798|-3.793|-3.596|-3.508|-3.457|-3.443
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00000,1,-4.41717,-3.7415,9,-4.417|-4.190|-4.074|-3.868|-3.643|-3.462|-3.429|-3.307|-3.283
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00001,1,-5.79306,-5.1983,9,-5.793|-5.448|-5.317|-5.177|-5.176|-5.087|-5.009|-4.893|-4.885
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00002,1,-4.94845,-4.4202,9,-4.948|-4.856|-4.496|-4.328|-4.321|-4.268|-4.235|-4.187|-4.143
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00003,1,-6.17768,-5.4767,9,-6.178|-5.798|-5.780|-5.504|-5.376|-5.309|-5.119|-5.118|-5.109
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00004,1,-6.60731,-5.8273,9,-6.607|-6.411|-5.988|-5.854|-5.668|-5.631|-5.525|-5.490|-5.271
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00005,1,-6.18013,-5.5336,9,-6.180|-5.935|-5.818|-5.586|-5.396|-5.284|-5.274|-5.234|-5.095
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00006,1,-4.66644,-4.3513,9,-4.666|-4.504|-4.374|-4.368|-4.364|-4.315|-4.255|-4.229|-4.086
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00007,1,-6.19793,-5.1455,9,-6.198|-5.233|-5.161|-5.131|-5.050|-4.993|-4.938|-4.847|-4.757
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00008,1,-4.53238,-3.9031,9,-4.532|-4.163|-4.078|-3.895|-3.886|-3.835|-3.688|-3.529|-3.521
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00009,1,-6.04132,-5.6583,9,-6.041|-5.989|-5.938|-5.622|-5.573|-5.556|-5.443|-5.415|-5.347
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00010,1,-5.75769,-5.4212,9,-5.758|-5.735|-5.609|-5.538|-5.372|-5.306|-5.235|-5.132|-5.106
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00011,1,-5.73767,-5.1095,9,-5.738|-5.485|-5.439|-5.229|-5.155|-4.780|-4.755|-4.729|-4.676
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00012,1,-4.41033,-3.9319,9,-4.410|-4.363|-4.159|-4.140|-3.747|-3.722|-3.649|-3.622|-3.574
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00013,1,-6.00475,-5.2332,9,-6.005|-5.497|-5.400|-5.349|-5.159|-5.101|-4.996|-4.847|-4.745
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00014,1,-5.46437,-5.0023,9,-5.464|-5.396|-5.016|-4.893|-4.885|-4.866|-4.859|-4.825|-4.816
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00015,1,-5.86947,-5.1165,9,-5.869|-5.831|-5.753|-5.004|-4.944|-4.891|-4.593|-4.585|-4.576
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00016,1,-6.25894,-5.853,9,-6.259|-6.183|-6.164|-5.857|-5.795|-5.637|-5.625|-5.579|-5.578
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00017,1,-5.5894,-4.6714,9,-5.589|-5.197|-4.753|-4.701|-4.533|-4.511|-4.322|-4.319|-4.116
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00018,1,-5.30189,-4.8222,9,-5.302|-5.055|-5.028|-4.819|-4.743|-4.693|-4.615|-4.593|-4.551
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00019,1,-5.41897,-4.7012,9,-5.419|-4.855|-4.829|-4.740|-4.685|-4.568|-4.478|-4.401|-4.336
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00020,1,-6.40738,-5.6379,9,-6.407|-5.761|-5.760|-5.658|-5.501|-5.480|-5.475|-5.365|-5.334
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00021,1,-5.21778,-4.489,9,-5.218|-4.759|-4.680|-4.653|-4.356|-4.213|-4.194|-4.191|-4.137
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00022,1,-5.39327,-4.9887,9,-5.393|-5.170|-5.010|-4.971|-4.913|-4.884|-4.874|-4.861|-4.821
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00023,1,-6.65822,-5.6679,9,-6.658|-6.388|-5.979|-5.634|-5.473|-5.384|-5.381|-5.101|-5.014
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00024,1,-6.00444,-5.808,9,-6.004|-5.952|-5.936|-5.772|-5.768|-5.741|-5.728|-5.713|-5.658
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00025,1,-5.79918,-5.561,9,-5.799|-5.750|-5.739|-5.564|-5.538|-5.506|-5.434|-5.403|-5.315
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00026,1,-6.61565,-5.7983,9,-6.616|-6.165|-5.936|-5.833|-5.789|-5.665|-5.479|-5.404|-5.298
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00027,1,-5.53169,-5.0923,9,-5.532|-5.329|-5.263|-5.232|-5.153|-4.923|-4.922|-4.745|-4.732
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00028,1,-6.19752,-5.0922,9,-6.198|-5.561|-5.310|-4.971|-4.955|-4.821|-4.691|-4.663|-4.660
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00029,1,-5.15355,-4.5689,9,-5.154|-4.864|-4.823|-4.510|-4.454|-4.383|-4.348|-4.313|-4.271
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00030,1,-4.64862,-4.4053,9,-4.649|-4.600|-4.537|-4.517|-4.436|-4.297|-4.265|-4.237|-4.111
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00031,1,-4.47499,-3.7776,9,-4.475|-4.038|-3.929|-3.894|-3.845|-3.648|-3.400|-3.386|-3.384
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00032,1,-6.00543,-5.1205,9,-6.005|-5.390|-5.327|-5.061|-5.055|-4.910|-4.826|-4.823|-4.688
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00033,1,-5.99901,-5.5113,9,-5.999|-5.867|-5.786|-5.462|-5.387|-5.376|-5.266|-5.247|-5.212
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00034,1,-4.65837,-4.4957,9,-4.658|-4.646|-4.572|-4.560|-4.548|-4.410|-4.368|-4.365|-4.334
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00035,1,-5.09501,-4.5897,9,-5.095|-4.666|-4.658|-4.629|-4.601|-4.517|-4.450|-4.368|-4.323
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00036,1,-5.19531,-4.8609,9,-5.195|-4.991|-4.943|-4.935|-4.829|-4.754|-4.734|-4.718|-4.650
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00037,1,-6.69651,-6.0166,9,-6.697|-6.237|-6.186|-6.121|-6.030|-5.884|-5.768|-5.676|-5.552
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00038,1,-5.77418,-5.3668,9,-5.774|-5.679|-5.473|-5.378|-5.361|-5.310|-5.275|-5.041|-5.011
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00039,1,-4.97645,-4.508,9,-4.976|-4.913|-4.736|-4.576|-4.495|-4.392|-4.354|-4.172|-3.958
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00040,1,-6.61919,-5.7624,9,-6.619|-6.024|-5.921|-5.808|-5.745|-5.512|-5.453|-5.412|-5.367
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00041,1,-6.40348,-5.9864,9,-6.403|-6.161|-6.139|-5.967|-5.926|-5.904|-5.800|-5.796|-5.780
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00042,1,-6.08145,-5.4538,9,-6.081|-5.781|-5.678|-5.466|-5.445|-5.391|-5.183|-5.039|-5.022
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00043,1,-6.65105,-5.859,9,-6.651|-6.288|-6.005|-5.761|-5.739|-5.609|-5.597|-5.557|-5.525
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00044,1,-6.41869,-5.8665,9,-6.419|-6.121|-6.107|-5.790|-5.731|-5.692|-5.687|-5.676|-5.577
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00045,1,-4.56125,-4.317,9,-4.561|-4.559|-4.364|-4.348|-4.304|-4.291|-4.255|-4.241|-3.932
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00046,1,-6.09061,-5.6854,9,-6.091|-5.960|-5.950|-5.887|-5.700|-5.654|-5.608|-5.217|-5.102
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00047,1,-5.08373,-4.6362,9,-5.084|-4.944|-4.711|-4.654|-4.605|-4.535|-4.492|-4.407|-4.295
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00048,1,-6.2708,-5.9807,9,-6.271|-6.245|-6.050|-6.010|-5.994|-5.891|-5.817|-5.801|-5.747
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00049,1,-6.94388,-6.5318,9,-6.944|-6.690|-6.690|-6.648|-6.543|-6.460|-6.353|-6.253|-6.205
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00050,1,-6.03142,-5.7415,9,-6.031|-5.863|-5.811|-5.789|-5.758|-5.671|-5.667|-5.612|-5.471
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00051,1,-4.7345,-4.3402,9,-4.734|-4.665|-4.513|-4.290|-4.262|-4.261|-4.186|-4.093|-4.059
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00052,1,-6.52734,-5.9881,9,-6.527|-6.222|-6.161|-6.151|-5.956|-5.888|-5.839|-5.634|-5.515
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00053,1,-4.32852,-3.7235,9,-4.329|-4.017|-3.853|-3.784|-3.641|-3.579|-3.557|-3.419|-3.335
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00054,1,-4.78129,-4.3234,9,-4.781|-4.612|-4.578|-4.458|-4.328|-4.285|-3.974|-3.961|-3.932
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00055,1,-5.79699,-5.4337,9,-5.797|-5.797|-5.543|-5.440|-5.401|-5.400|-5.330|-5.137|-5.058
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00056,1,-6.18263,-5.8884,9,-6.183|-6.172|-5.968|-5.869|-5.868|-5.864|-5.710|-5.681|-5.680
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00057,1,-5.56752,-5.0056,9,-5.568|-5.196|-5.073|-5.060|-5.009|-4.988|-4.896|-4.686|-4.575
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00058,1,-5.65388,-5.0597,9,-5.654|-5.629|-5.131|-5.095|-5.000|-4.827|-4.762|-4.746|-4.693
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00059,1,-4.04927,-3.6112,9,-4.049|-3.867|-3.804|-3.649|-3.587|-3.461|-3.449|-3.391|-3.241
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00060,1,-5.35297,-4.4697,9,-5.353|-5.014|-4.556|-4.316|-4.312|-4.244|-4.168|-4.147|-4.116
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00061,1,-6.72073,-6.158,9,-6.721|-6.422|-6.377|-6.310|-6.301|-6.105|-6.052|-5.661|-5.472
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00062,1,-4.31183,-3.9399,9,-4.312|-4.128|-3.988|-3.929|-3.874|-3.866|-3.849|-3.816|-3.698
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00063,1,-6.39439,-5.5121,9,-6.394|-5.590|-5.548|-5.539|-5.449|-5.434|-5.267|-5.206|-5.181
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00064,1,-6.09682,-5.6298,9,-6.097|-5.963|-5.705|-5.638|-5.609|-5.532|-5.519|-5.380|-5.225
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00065,1,-6.84458,-6.4568,9,-6.845|-6.582|-6.568|-6.509|-6.413|-6.410|-6.288|-6.283|-6.214
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00066,1,-5.94064,-5.4595,9,-5.941|-5.674|-5.633|-5.572|-5.476|-5.428|-5.377|-5.121|-4.915
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00067,1,-6.16162,-5.4589,9,-6.162|-5.999|-5.554|-5.395|-5.285|-5.282|-5.217|-5.142|-5.095
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00068,0,-6.66529,-6.3434,9,-6.665|-6.441|-6.432|-6.379|-6.378|-6.325|-6.213|-6.163|-6.096
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00069,0,-5.78495,-5.5494,9,-5.785|-5.703|-5.666|-5.623|-5.497|-5.492|-5.452|-5.376|-5.350
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00070,0,-5.11459,-4.4509,9,-5.115|-4.797|-4.500|-4.456|-4.379|-4.336|-4.212|-4.174|-4.091
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00071,0,-5.91868,-4.908,9,-5.919|-4.939|-4.931|-4.914|-4.891|-4.850|-4.684|-4.587|-4.458
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00072,0,-5.41025,-4.8127,9,-5.410|-5.181|-5.039|-4.902|-4.783|-4.682|-4.631|-4.404|-4.281
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00073,0,-6.14851,-5.8746,9,-6.149|-6.112|-6.101|-6.099|-6.073|-5.654|-5.626|-5.587|-5.470
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00074,0,-5.85735,-5.6502,9,-5.857|-5.857|-5.839|-5.632|-5.610|-5.565|-5.536|-5.506|-5.449
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00075,0,-4.42227,-3.8572,9,-4.422|-4.366|-3.948|-3.809|-3.699|-3.692|-3.654|-3.596|-3.528
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00076,0,-6.44048,-5.3663,9,-6.440|-5.882|-5.732|-5.308|-5.050|-4.991|-4.989|-4.955|-4.947
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00077,0,-6.3411,-5.5101,9,-6.341|-5.717|-5.641|-5.482|-5.422|-5.414|-5.230|-5.207|-5.136
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00078,0,-6.02597,-5.4006,9,-6.026|-5.784|-5.608|-5.332|-5.289|-5.193|-5.166|-5.143|-5.065
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00079,0,-4.46074,-4.1685,9,-4.461|-4.440|-4.298|-4.163|-4.144|-4.073|-4.016|-4.016|-3.905
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00080,0,-5.35369,-5.1617,9,-5.354|-5.224|-5.216|-5.167|-5.153|-5.108|-5.100|-5.073|-5.060
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00081,0,-4.34783,-3.8715,9,-4.348|-4.064|-3.931|-3.923|-3.821|-3.732|-3.722|-3.718|-3.585
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00082,0,-5.57432,-4.9851,9,-5.574|-5.289|-5.261|-5.130|-4.929|-4.840|-4.663|-4.639|-4.540
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00083,0,-5.62599,-5.3873,9,-5.626|-5.571|-5.475|-5.407|-5.382|-5.353|-5.251|-5.211|-5.210
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00084,0,-4.99801,-4.4667,9,-4.998|-4.711|-4.631|-4.581|-4.426|-4.295|-4.200|-4.181|-4.177
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00085,0,-4.71371,-4.4254,9,-4.714|-4.653|-4.417|-4.393|-4.364|-4.353|-4.347|-4.298|-4.290
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00086,0,-4.67783,-4.3149,9,-4.678|-4.527|-4.448|-4.382|-4.341|-4.162|-4.114|-4.095|-4.089
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00087,0,-4.59502,-4.1864,9,-4.595|-4.478|-4.253|-4.239|-4.142|-4.114|-4.015|-3.990|-3.853
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00088,0,-5.42257,-4.581,9,-5.423|-4.807|-4.769|-4.615|-4.551|-4.416|-4.263|-4.197|-4.187
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00089,0,-6.45369,-5.4711,9,-6.454|-6.294|-5.443|-5.406|-5.391|-5.388|-5.077|-4.901|-4.885
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00090,0,-4.34259,-3.947,9,-4.343|-4.284|-4.203|-4.135|-4.130|-3.692|-3.630|-3.610|-3.498
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00091,0,-5.94407,-5.5729,9,-5.944|-5.840|-5.715|-5.639|-5.483|-5.410|-5.395|-5.366|-5.364
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00092,0,-4.54703,-4.3198,9,-4.547|-4.441|-4.428|-4.319|-4.318|-4.310|-4.289|-4.196|-4.029
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00093,0,-5.973,-5.3629,9,-5.973|-5.731|-5.513|-5.313|-5.283|-5.190|-5.159|-5.087|-5.017
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00094,0,-7.21712,-6.5548,9,-7.217|-6.928|-6.567|-6.511|-6.496|-6.391|-6.349|-6.271|-6.263
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00095,0,-5.87598,-5.2071,9,-5.876|-5.331|-5.289|-5.226|-5.180|-5.018|-5.014|-4.981|-4.949
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00096,0,-4.82738,-4.632,9,-4.827|-4.799|-4.765|-4.662|-4.651|-4.627|-4.522|-4.455|-4.380
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00097,0,-5.79418,-4.9326,9,-5.794|-5.376|-5.215|-5.134|-5.101|-4.868|-4.331|-4.287|-4.286
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00098,0,-5.94203,-5.3119,9,-5.942|-5.384|-5.372|-5.344|-5.253|-5.181|-5.175|-5.105|-5.051
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00099,0,-7.36218,-6.5771,9,-7.362|-6.737|-6.675|-6.603|-6.531|-6.522|-6.374|-6.197|-6.191
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00100,0,-4.53092,-4.299,9,-4.531|-4.511|-4.466|-4.456|-4.298|-4.238|-4.132|-4.061|-3.999
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00101,0,-6.06491,-5.5648,9,-6.065|-5.764|-5.642|-5.588|-5.487|-5.440|-5.421|-5.367|-5.310
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00102,0,-6.44302,-6.0125,9,-6.443|-6.303|-6.181|-6.085|-6.070|-5.889|-5.836|-5.665|-5.641
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00103,0,-7.07339,-6.1419,9,-7.073|-6.326|-6.263|-6.249|-6.010|-5.984|-5.898|-5.797|-5.677
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00104,0,-5.14552,-4.8535,9,-5.146|-5.064|-4.974|-4.947|-4.900|-4.716|-4.684|-4.628|-4.623
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00105,0,-4.15767,-3.8838,9,-4.158|-3.962|-3.933|-3.914|-3.910|-3.906|-3.892|-3.655|-3.623
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00106,0,-5.62651,-5.0894,9,-5.627|-5.547|-5.470|-4.929|-4.925|-4.917|-4.887|-4.783|-4.719
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00107,0,-5.60356,-5.0321,9,-5.604|-5.431|-5.311|-5.066|-4.872|-4.863|-4.772|-4.752|-4.619
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00108,0,-6.24969,-5.5813,9,-6.250|-5.879|-5.646|-5.622|-5.465|-5.432|-5.384|-5.311|-5.243
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00109,0,-5.18527,-4.8944,9,-5.185|-5.154|-5.064|-4.943|-4.889|-4.757|-4.742|-4.675|-4.639
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00110,0,-6.64541,-6.2168,9,-6.645|-6.336|-6.238|-6.225|-6.176|-6.112|-6.096|-6.081|-6.043
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00111,0,-5.53202,-5.167,9,-5.532|-5.334|-5.325|-5.149|-5.112|-5.086|-5.061|-5.030|-4.875
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00112,0,-6.01603,-5.1194,9,-6.016|-5.295|-5.201|-5.067|-4.950|-4.936|-4.897|-4.875|-4.837
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00113,0,-5.99301,-5.4342,9,-5.993|-5.559|-5.547|-5.511|-5.405|-5.365|-5.259|-5.240|-5.029
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00114,0,-6.39626,-6.0674,9,-6.396|-6.363|-6.145|-6.050|-6.040|-6.039|-5.882|-5.846|-5.845
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00115,0,-5.00613,-4.5048,9,-5.006|-4.961|-4.614|-4.613|-4.553|-4.351|-4.260|-4.099|-4.086
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00116,0,-5.37824,-4.9647,9,-5.378|-5.375|-5.193|-4.951|-4.890|-4.888|-4.731|-4.648|-4.627
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00117,0,-6.14965,-5.6009,9,-6.150|-6.128|-5.783|-5.738|-5.692|-5.393|-5.227|-5.226|-5.072
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00118,0,-4.92073,-4.5171,9,-4.921|-4.782|-4.664|-4.585|-4.572|-4.506|-4.262|-4.222|-4.139
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00119,0,-4.26657,-3.8386,9,-4.267|-4.060|-3.966|-3.850|-3.798|-3.743|-3.719|-3.622|-3.523
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00120,0,-6.50201,-5.3248,9,-6.502|-5.604|-5.545|-5.339|-5.270|-4.984|-4.969|-4.870|-4.839
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00121,0,-5.69641,-5.1826,9,-5.696|-5.554|-5.202|-5.114|-5.052|-5.038|-5.014|-5.006|-4.968
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00122,0,-5.7655,-5.118,9,-5.766|-5.445|-5.229|-5.136|-5.019|-4.923|-4.913|-4.849|-4.783
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00123,0,-5.68224,-4.9758,9,-5.682|-5.544|-5.022|-5.005|-4.970|-4.864|-4.690|-4.528|-4.478
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00124,0,-6.19418,-5.7501,9,-6.194|-6.022|-5.766|-5.737|-5.697|-5.646|-5.611|-5.545|-5.534
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00125,0,-5.5799,-5.1251,9,-5.580|-5.393|-5.259|-5.224|-5.056|-4.995|-4.994|-4.842|-4.784
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00126,0,-6.37725,-6.0915,9,-6.377|-6.352|-6.327|-6.310|-6.306|-6.168|-5.787|-5.629|-5.567
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00127,0,-5.05165,-4.3601,9,-5.052|-4.479|-4.315|-4.300|-4.289|-4.270|-4.267|-4.146|-4.123
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00128,0,-5.10932,-4.6561,9,-5.109|-5.030|-4.748|-4.660|-4.600|-4.542|-4.410|-4.408|-4.396
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00129,0,-5.79316,-5.6205,9,-5.793|-5.783|-5.701|-5.675|-5.593|-5.586|-5.557|-5.479|-5.418
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00130,0,-5.07527,-4.5586,9,-5.075|-4.654|-4.604|-4.530|-4.479|-4.474|-4.461|-4.418|-4.331
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00131,0,-4.75023,-4.4572,9,-4.750|-4.696|-4.621|-4.514|-4.439|-4.388|-4.362|-4.183|-4.161
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00132,0,-6.52259,-5.8651,9,-6.523|-6.040|-6.027|-5.945|-5.816|-5.772|-5.739|-5.605|-5.319
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00133,0,-5.99101,-5.1324,9,-5.991|-5.340|-5.262|-5.255|-5.144|-4.954|-4.898|-4.712|-4.635
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00134,0,-6.51988,-5.7223,9,-6.520|-6.073|-5.901|-5.656|-5.632|-5.588|-5.471|-5.363|-5.297
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00135,0,-4.99424,-4.5152,9,-4.994|-4.772|-4.656|-4.584|-4.453|-4.365|-4.317|-4.261|-4.236
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00136,0,-7.18446,-6.0821,9,-7.184|-6.334|-6.149|-6.082|-5.967|-5.926|-5.859|-5.776|-5.462
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00137,0,-4.94862,-4.6952,9,-4.949|-4.893|-4.845|-4.770|-4.635|-4.613|-4.595|-4.570|-4.386
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00138,0,-6.53387,-6.1341,9,-6.534|-6.368|-6.286|-6.226|-6.063|-6.049|-6.015|-5.838|-5.826
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00139,0,-4.3991,-4.2429,9,-4.399|-4.397|-4.360|-4.241|-4.200|-4.163|-4.150|-4.144|-4.132
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00140,0,-5.82025,-5.2511,9,-5.820|-5.803|-5.570|-5.429|-5.094|-4.958|-4.911|-4.878|-4.796
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00141,0,-4.12706,-3.6696,9,-4.127|-3.859|-3.855|-3.758|-3.583|-3.569|-3.487|-3.418|-3.370
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00142,0,-4.56013,-4.2142,9,-4.560|-4.484|-4.460|-4.201|-4.196|-4.074|-4.060|-3.960|-3.932
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00143,0,-6.13008,-5.5803,9,-6.130|-5.873|-5.851|-5.539|-5.488|-5.391|-5.384|-5.292|-5.274
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00144,0,-5.60454,-4.9699,9,-5.605|-5.202|-5.193|-4.903|-4.866|-4.835|-4.813|-4.732|-4.579
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00145,0,-5.0747,-4.5033,9,-5.075|-4.804|-4.642|-4.497|-4.487|-4.316|-4.259|-4.251|-4.200
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00146,0,-6.30106,-5.414,9,-6.301|-6.124|-5.966|-5.313|-5.156|-4.995|-4.984|-4.956|-4.931
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00147,0,-4.82014,-4.3802,9,-4.820|-4.644|-4.636|-4.491|-4.370|-4.175|-4.117|-4.114|-4.054
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00148,0,-5.62635,-5.3263,9,-5.626|-5.538|-5.340|-5.338|-5.283|-5.253|-5.204|-5.191|-5.163
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00149,0,-5.35179,-4.9943,9,-5.352|-5.293|-5.254|-5.110|-4.872|-4.822|-4.787|-4.774|-4.683
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00150,0,-5.47835,-5.3543,9,-5.478|-5.453|-5.414|-5.388|-5.351|-5.313|-5.279|-5.277|-5.235
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00151,0,-5.72109,-5.0675,9,-5.721|-5.513|-5.285|-5.114|-4.931|-4.858|-4.770|-4.736|-4.680
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00152,0,-5.57221,-5.2402,9,-5.572|-5.467|-5.430|-5.329|-5.328|-5.121|-5.115|-4.954|-4.845
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00153,0,-6.60838,-5.492,9,-6.608|-5.538|-5.523|-5.432|-5.408|-5.271|-5.251|-5.212|-5.184
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00154,0,-6.87659,-6.5042,9,-6.877|-6.785|-6.574|-6.555|-6.535|-6.434|-6.297|-6.258|-6.223
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00155,0,-4.36944,-3.8961,9,-4.369|-4.148|-4.105|-4.022|-3.911|-3.663|-3.649|-3.636|-3.562
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00156,0,-5.74804,-5.2601,9,-5.748|-5.491|-5.418|-5.270|-5.150|-5.124|-5.090|-5.077|-4.972
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00157,0,-5.80541,-5.0479,9,-5.805|-5.665|-5.088|-5.021|-4.951|-4.824|-4.796|-4.676|-4.604
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00158,0,-4.93948,-4.4059,9,-4.939|-4.811|-4.593|-4.530|-4.454|-4.134|-4.112|-4.055|-4.025
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00159,0,-6.42121,-5.6736,9,-6.421|-6.150|-5.741|-5.740|-5.522|-5.493|-5.401|-5.387|-5.207
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00160,0,-5.13423,-4.6739,9,-5.134|-5.041|-4.776|-4.721|-4.666|-4.559|-4.543|-4.421|-4.204
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00161,0,-7.65905,-6.9332,9,-7.659|-7.648|-7.305|-7.282|-6.758|-6.593|-6.547|-6.333|-6.273
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00162,0,-4.49379,-4.0706,9,-4.494|-4.254|-4.197|-4.147|-4.032|-4.025|-3.951|-3.885|-3.652
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00163,0,-5.27285,-4.8556,9,-5.273|-5.113|-5.112|-4.963|-4.692|-4.676|-4.661|-4.649|-4.559
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00164,0,-4.63178,-3.827,9,-4.632|-4.260|-3.896|-3.764|-3.675|-3.668|-3.525|-3.521|-3.502
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00165,0,-5.96419,-5.3345,9,-5.964|-5.728|-5.451|-5.416|-5.298|-5.189|-5.043|-5.029|-4.891
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00166,0,-5.10674,-4.7043,9,-5.107|-5.100|-4.816|-4.807|-4.562|-4.558|-4.492|-4.469|-4.429
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00167,0,-6.52384,-5.6975,9,-6.524|-6.169|-5.649|-5.637|-5.520|-5.518|-5.448|-5.417|-5.396
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00168,0,-5.83247,-5.0074,9,-5.832|-5.446|-5.090|-4.957|-4.946|-4.905|-4.692|-4.650|-4.549
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00169,0,-6.09432,-5.6356,9,-6.094|-6.041|-5.773|-5.683|-5.560|-5.558|-5.401|-5.305|-5.304
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00170,0,-6.96934,-6.0919,9,-6.969|-6.633|-6.347|-6.073|-5.856|-5.830|-5.803|-5.790|-5.527
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00171,0,-7.15279,-6.5086,9,-7.153|-7.098|-6.585|-6.437|-6.348|-6.317|-6.274|-6.191|-6.175
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00172,0,-5.49136,-5.3142,9,-5.491|-5.420|-5.329|-5.310|-5.302|-5.273|-5.271|-5.240|-5.192
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00173,0,-6.04478,-5.4282,9,-6.045|-5.978|-5.695|-5.313|-5.188|-5.179|-5.171|-5.146|-5.138
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00174,0,-5.7407,-5.34,9,-5.741|-5.661|-5.629|-5.553|-5.472|-5.340|-5.128|-4.872|-4.664
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00175,0,-5.2488,-4.706,9,-5.249|-4.885|-4.877|-4.750|-4.569|-4.528|-4.512|-4.511|-4.473
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00176,0,-4.97849,-4.6602,9,-4.978|-4.884|-4.788|-4.785|-4.675|-4.497|-4.453|-4.451|-4.431
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00177,0,-3.72545,-3.4502,9,-3.725|-3.541|-3.505|-3.482|-3.423|-3.370|-3.345|-3.336|-3.323
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00178,0,-5.99109,-5.3242,9,-5.991|-5.689|-5.526|-5.218|-5.180|-5.168|-5.094|-5.048|-5.005
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00179,0,-4.78369,-4.6128,9,-4.784|-4.762|-4.747|-4.609|-4.592|-4.584|-4.503|-4.470|-4.465
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00180,0,-4.4599,-4.1898,9,-4.460|-4.296|-4.258|-4.245|-4.170|-4.134|-4.129|-4.021|-3.995
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00181,0,-5.81696,-5.0186,9,-5.817|-5.473|-5.199|-5.090|-4.911|-4.840|-4.787|-4.574|-4.477
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00182,0,-5.63782,-4.8914,9,-5.638|-5.188|-5.098|-5.030|-4.790|-4.774|-4.585|-4.512|-4.409
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00183,0,-6.03464,-5.5386,9,-6.035|-6.013|-5.749|-5.559|-5.409|-5.370|-5.313|-5.286|-5.112
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00184,0,-6.12926,-5.5042,9,-6.129|-5.738|-5.670|-5.660|-5.622|-5.425|-5.190|-5.070|-5.034
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00185,0,-5.95911,-5.5435,9,-5.959|-5.927|-5.905|-5.591|-5.513|-5.487|-5.275|-5.153|-5.082
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00186,0,-5.22444,-4.6828,9,-5.224|-4.906|-4.898|-4.771|-4.700|-4.671|-4.505|-4.289|-4.182
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00187,0,-5.54158,-5.1775,9,-5.542|-5.507|-5.410|-5.260|-5.167|-5.162|-5.007|-4.935|-4.607
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00188,0,-4.98933,-4.7407,9,-4.989|-4.899|-4.812|-4.769|-4.743|-4.671|-4.663|-4.583|-4.535
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00189,0,-5.30182,-4.566,9,-5.302|-4.933|-4.759|-4.699|-4.341|-4.337|-4.284|-4.227|-4.212
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00190,0,-6.47023,-5.8218,9,-6.470|-6.104|-5.956|-5.869|-5.818|-5.605|-5.574|-5.524|-5.476
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00191,0,-5.81267,-5.192,9,-5.813|-5.444|-5.260|-5.218|-5.109|-5.019|-5.000|-4.968|-4.896
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00192,0,-5.33756,-5.0538,9,-5.338|-5.313|-5.144|-5.114|-5.079|-5.060|-4.884|-4.785|-4.767
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00193,0,-6.60201,-5.7652,9,-6.602|-6.249|-6.025|-5.839|-5.725|-5.644|-5.428|-5.378|-4.996
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00194,0,-7.15785,-6.4808,9,-7.158|-6.819|-6.667|-6.493|-6.325|-6.258|-6.250|-6.247|-6.110
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00195,0,-5.55741,-4.8127,9,-5.557|-5.212|-5.048|-5.006|-4.855|-4.654|-4.419|-4.299|-4.263
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00196,0,-6.57265,-6.0706,9,-6.573|-6.553|-6.227|-6.143|-6.083|-5.929|-5.797|-5.710|-5.621
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00197,0,-5.4575,-5.1628,9,-5.457|-5.378|-5.358|-5.220|-5.064|-5.048|-4.996|-4.980|-4.963
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00198,0,-5.72602,-5.232,9,-5.726|-5.715|-5.599|-5.323|-5.186|-5.065|-5.047|-4.741|-4.686
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00199,0,-5.14623,-4.6884,9,-5.146|-5.108|-4.823|-4.702|-4.691|-4.643|-4.623|-4.235|-4.226
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00200,0,-5.3818,-4.7664,9,-5.382|-5.204|-4.881|-4.836|-4.665|-4.654|-4.490|-4.413|-4.373
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00201,0,-6.64663,-5.8066,9,-6.647|-6.380|-5.898|-5.875|-5.611|-5.596|-5.547|-5.394|-5.312
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00202,0,-4.36897,-3.5798,9,-4.369|-3.768|-3.629|-3.510|-3.473|-3.393|-3.381|-3.362|-3.334
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00203,0,-6.92849,-5.9419,9,-6.928|-6.323|-6.108|-5.877|-5.873|-5.808|-5.727|-5.426|-5.407
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00204,0,-4.94682,-4.6101,9,-4.947|-4.936|-4.758|-4.691|-4.650|-4.510|-4.359|-4.324|-4.317
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00205,0,-4.71178,-4.4427,9,-4.712|-4.703|-4.662|-4.454|-4.417|-4.379|-4.315|-4.183|-4.160
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00206,0,-5.75866,-5.45,9,-5.759|-5.489|-5.483|-5.459|-5.443|-5.412|-5.356|-5.346|-5.304
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00207,0,-7.50776,-6.5262,9,-7.508|-6.616|-6.495|-6.480|-6.440|-6.376|-6.289|-6.284|-6.247
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00208,0,-5.29595,-4.7768,9,-5.296|-5.026|-4.950|-4.900|-4.853|-4.609|-4.586|-4.431|-4.341
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00209,0,-4.25027,-3.9726,9,-4.250|-4.228|-4.062|-3.985|-3.906|-3.866|-3.834|-3.833|-3.789
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00210,0,-5.9047,-4.9561,9,-5.905|-5.657|-4.888|-4.858|-4.804|-4.705|-4.684|-4.630|-4.473
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00211,0,-5.74112,-5.3215,9,-5.741|-5.539|-5.512|-5.349|-5.248|-5.181|-5.137|-5.129|-5.056
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00212,0,-4.96695,-4.5687,9,-4.967|-4.813|-4.782|-4.639|-4.511|-4.479|-4.348|-4.300|-4.279
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00213,0,-4.25709,-3.9091,9,-4.257|-4.081|-4.058|-3.900|-3.830|-3.827|-3.780|-3.727|-3.723
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00214,0,-4.85421,-4.5484,9,-4.854|-4.800|-4.646|-4.590|-4.569|-4.390|-4.374|-4.358|-4.353
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00215,0,-5.52237,-4.7242,9,-5.522|-5.106|-4.820|-4.665|-4.625|-4.593|-4.447|-4.380|-4.360
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00216,0,-6.86451,-6.2064,9,-6.865|-6.497|-6.216|-6.107|-6.092|-6.062|-6.037|-6.012|-5.971
+ckit_2o3m_vinardo_s1,CKIT,2O3M,vinardo,1,"E3 target, exact construct NMR",L00217,0,-5.51614,-4.6331,9,-5.516|-5.391|-4.653|-4.454|-4.433|-4.370|-4.362|-4.267|-4.251
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00000,1,-6.27348,-6.0975,9,-6.273|-6.265|-6.143|-6.124|-6.119|-6.012|-6.006|-5.972|-5.963
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00001,1,-6.71578,-6.5888,9,-6.716|-6.676|-6.665|-6.634|-6.566|-6.528|-6.518|-6.500|-6.496
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00002,1,-7.01008,-6.6381,9,-7.010|-6.849|-6.762|-6.575|-6.556|-6.517|-6.499|-6.488|-6.486
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00003,1,-7.25025,-6.9562,9,-7.250|-7.072|-7.026|-6.928|-6.925|-6.913|-6.889|-6.880|-6.724
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00004,1,-7.26788,-6.8139,9,-7.268|-6.978|-6.947|-6.917|-6.823|-6.764|-6.584|-6.579|-6.466
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00005,1,-6.46575,-5.7628,9,-6.466|-6.191|-6.114|-5.877|-5.590|-5.466|-5.434|-5.418|-5.308
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00006,1,-7.89725,-7.7015,9,-7.897|-7.862|-7.802|-7.750|-7.679|-7.610|-7.610|-7.590|-7.514
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00007,1,-8.19062,-7.6748,9,-8.191|-7.966|-7.869|-7.670|-7.636|-7.570|-7.501|-7.369|-7.302
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00008,1,-8.56069,-8.0579,9,-8.561|-8.404|-8.062|-8.046|-8.011|-7.966|-7.958|-7.803|-7.710
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00009,1,-7.42946,-7.2968,9,-7.429|-7.427|-7.421|-7.415|-7.356|-7.323|-7.138|-7.081|-7.079
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00010,1,-6.30001,-6.0936,9,-6.300|-6.240|-6.157|-6.152|-6.064|-6.048|-5.977|-5.973|-5.931
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00011,1,-6.30081,-6.0629,9,-6.301|-6.236|-6.193|-6.081|-6.073|-6.071|-6.010|-5.828|-5.773
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00012,1,-6.29284,-6.2143,9,-6.293|-6.279|-6.267|-6.248|-6.216|-6.174|-6.162|-6.152|-6.138
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00013,1,-5.66274,-5.3124,9,-5.663|-5.656|-5.469|-5.387|-5.369|-5.204|-5.113|-5.024|-4.928
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00014,1,-7.89924,-7.6571,9,-7.899|-7.763|-7.761|-7.734|-7.645|-7.614|-7.555|-7.541|-7.400
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00015,1,-7.29893,-7.0846,9,-7.299|-7.269|-7.194|-7.162|-7.046|-7.036|-6.940|-6.917|-6.900
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00016,1,-7.07933,-6.7523,9,-7.079|-6.993|-6.931|-6.850|-6.781|-6.637|-6.615|-6.461|-6.423
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00017,1,-6.81181,-6.6658,9,-6.812|-6.803|-6.797|-6.650|-6.645|-6.632|-6.601|-6.548|-6.503
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00018,1,-7.91449,-7.6432,9,-7.914|-7.898|-7.751|-7.621|-7.586|-7.558|-7.540|-7.482|-7.437
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00019,1,-5.97923,-5.7259,9,-5.979|-5.959|-5.852|-5.799|-5.772|-5.577|-5.567|-5.561|-5.466
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00020,1,-5.20766,-4.9414,9,-5.208|-5.128|-5.008|-4.936|-4.891|-4.851|-4.832|-4.830|-4.789
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00021,1,-6.5174,-6.3265,9,-6.517|-6.488|-6.395|-6.385|-6.382|-6.273|-6.226|-6.187|-6.086
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00022,1,-6.75999,-6.6123,9,-6.760|-6.703|-6.695|-6.622|-6.608|-6.582|-6.546|-6.520|-6.477
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00023,1,-6.55464,-6.2614,9,-6.555|-6.515|-6.507|-6.223|-6.168|-6.138|-6.132|-6.082|-6.033
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00024,1,-7.21166,-6.7386,9,-7.212|-7.010|-6.878|-6.822|-6.694|-6.617|-6.584|-6.538|-6.293
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00025,1,-7.12092,-6.8111,9,-7.121|-7.095|-6.989|-6.984|-6.981|-6.948|-6.424|-6.405|-6.352
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00026,1,-7.83913,-7.5089,9,-7.839|-7.796|-7.787|-7.659|-7.467|-7.318|-7.313|-7.246|-7.155
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00027,1,-6.31861,-6.1817,9,-6.319|-6.238|-6.194|-6.159|-6.155|-6.151|-6.146|-6.139|-6.134
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00028,1,-6.23871,-5.8345,9,-6.239|-6.089|-5.972|-5.922|-5.887|-5.887|-5.524|-5.500|-5.490
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00029,1,-6.04622,-5.8878,9,-6.046|-5.994|-5.977|-5.929|-5.918|-5.813|-5.797|-5.763|-5.753
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00030,1,-5.97448,-5.7174,9,-5.974|-5.908|-5.780|-5.763|-5.732|-5.619|-5.587|-5.547|-5.546
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00031,1,-6.58409,-6.3733,9,-6.584|-6.532|-6.528|-6.520|-6.508|-6.340|-6.184|-6.123|-6.042
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00032,1,-6.80961,-6.4109,9,-6.810|-6.766|-6.531|-6.509|-6.300|-6.290|-6.225|-6.187|-6.082
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00033,1,-6.48771,-6.1853,9,-6.488|-6.462|-6.346|-6.291|-6.280|-6.123|-5.933|-5.905|-5.840
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00034,1,-6.81265,-6.5765,9,-6.813|-6.662|-6.623|-6.622|-6.565|-6.522|-6.505|-6.503|-6.372
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00035,1,-6.60979,-6.3089,9,-6.610|-6.577|-6.562|-6.324|-6.248|-6.244|-6.232|-6.011|-5.972
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00036,1,-6.35424,-6.1584,9,-6.354|-6.319|-6.201|-6.167|-6.125|-6.116|-6.082|-6.041|-6.020
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00037,1,-6.55296,-6.3288,9,-6.553|-6.388|-6.375|-6.366|-6.363|-6.298|-6.223|-6.206|-6.189
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00038,1,-5.21973,-4.8135,9,-5.220|-4.941|-4.886|-4.863|-4.714|-4.695|-4.691|-4.673|-4.639
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00039,1,-5.4803,-5.2105,9,-5.480|-5.381|-5.364|-5.348|-5.286|-5.178|-5.132|-4.867|-4.859
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00040,1,-5.26697,-5.0134,9,-5.267|-5.186|-5.120|-4.999|-4.976|-4.946|-4.907|-4.887|-4.831
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00041,1,-6.37613,-6.0646,9,-6.376|-6.168|-6.115|-6.105|-6.100|-6.004|-5.986|-5.950|-5.778
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00042,1,-7.61067,-7.152,9,-7.611|-7.282|-7.266|-7.211|-7.071|-7.040|-7.038|-6.940|-6.910
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00043,1,-9.01601,-8.508,9,-9.016|-8.870|-8.783|-8.742|-8.517|-8.214|-8.179|-8.132|-8.118
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00044,1,-7.21035,-6.9753,9,-7.210|-7.165|-7.147|-7.078|-7.028|-6.946|-6.931|-6.693|-6.580
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00045,1,-5.58308,-5.4192,9,-5.583|-5.526|-5.495|-5.438|-5.374|-5.368|-5.340|-5.326|-5.323
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00046,1,-7.37058,-7.0707,9,-7.371|-7.250|-7.250|-7.204|-7.013|-6.944|-6.899|-6.894|-6.813
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00047,1,-7.59519,-6.9537,9,-7.595|-7.074|-7.060|-6.959|-6.937|-6.853|-6.734|-6.706|-6.666
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00048,1,-6.17427,-5.8712,9,-6.174|-6.102|-6.053|-6.000|-5.983|-5.864|-5.656|-5.564|-5.446
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00049,1,-7.35909,-7.0906,9,-7.359|-7.295|-7.290|-7.159|-7.132|-6.914|-6.908|-6.883|-6.875
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00050,1,-6.9706,-6.8037,9,-6.971|-6.886|-6.882|-6.863|-6.845|-6.787|-6.718|-6.651|-6.630
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00051,1,-6.32494,-6.1209,9,-6.325|-6.287|-6.253|-6.236|-6.101|-6.070|-6.011|-5.922|-5.884
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00052,1,-6.83703,-6.5845,9,-6.837|-6.787|-6.633|-6.603|-6.555|-6.540|-6.462|-6.421|-6.421
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00053,1,-4.85012,-4.7357,9,-4.850|-4.842|-4.795|-4.755|-4.753|-4.691|-4.661|-4.645|-4.630
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00054,1,-8.16322,-7.602,9,-8.163|-8.035|-7.981|-7.795|-7.748|-7.424|-7.328|-7.044|-6.899
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00055,1,-7.04288,-6.6576,9,-7.043|-6.871|-6.823|-6.654|-6.592|-6.582|-6.468|-6.460|-6.427
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00056,1,-7.38973,-7.1864,9,-7.390|-7.298|-7.294|-7.221|-7.157|-7.124|-7.096|-7.082|-7.014
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00057,1,-6.05944,-5.8312,9,-6.059|-5.985|-5.862|-5.822|-5.808|-5.788|-5.754|-5.704|-5.698
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00058,1,-6.00917,-5.6604,9,-6.009|-5.914|-5.822|-5.779|-5.721|-5.607|-5.581|-5.501|-5.009
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00059,1,-6.44002,-6.1624,9,-6.440|-6.303|-6.292|-6.252|-6.069|-6.060|-6.027|-6.024|-5.995
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00060,1,-7.36919,-6.9997,9,-7.369|-7.314|-7.147|-7.125|-6.984|-6.908|-6.787|-6.715|-6.648
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00061,1,-6.2996,-5.5089,9,-6.300|-5.677|-5.609|-5.513|-5.458|-5.447|-5.311|-5.145|-5.120
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00062,1,-7.25722,-6.9051,9,-7.257|-7.099|-7.028|-7.023|-6.984|-6.842|-6.732|-6.599|-6.582
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00063,1,-7.0579,-6.5903,9,-7.058|-6.829|-6.805|-6.672|-6.561|-6.435|-6.430|-6.368|-6.154
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00064,1,-6.14706,-5.7503,9,-6.147|-6.030|-5.957|-5.834|-5.772|-5.571|-5.537|-5.467|-5.437
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00065,1,-5.89261,-5.6149,9,-5.893|-5.865|-5.850|-5.587|-5.559|-5.518|-5.442|-5.416|-5.404
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00066,1,-7.18227,-6.6485,9,-7.182|-7.003|-6.944|-6.820|-6.688|-6.681|-6.213|-6.185|-6.120
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00067,1,-7.55743,-6.9942,9,-7.557|-7.403|-7.247|-7.007|-6.953|-6.801|-6.757|-6.639|-6.584
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00068,1,-6.33824,-5.8665,9,-6.338|-6.107|-6.001|-5.879|-5.851|-5.849|-5.684|-5.572|-5.517
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00069,1,-5.96382,-5.7736,9,-5.964|-5.875|-5.855|-5.824|-5.814|-5.760|-5.695|-5.610|-5.566
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00070,1,-7.01255,-6.7599,9,-7.013|-6.988|-6.806|-6.787|-6.747|-6.683|-6.611|-6.606|-6.600
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00071,1,-5.64404,-5.3818,9,-5.644|-5.629|-5.529|-5.345|-5.338|-5.319|-5.298|-5.199|-5.136
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00072,1,-6.40838,-6.1537,9,-6.408|-6.372|-6.338|-6.183|-6.114|-6.096|-6.001|-5.999|-5.872
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00073,1,-6.66394,-6.0164,9,-6.664|-6.328|-6.159|-6.120|-5.859|-5.848|-5.762|-5.730|-5.678
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00074,1,-6.43367,-6.0602,9,-6.434|-6.347|-6.072|-6.056|-5.987|-5.974|-5.905|-5.892|-5.875
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00075,1,-6.92133,-6.4901,9,-6.921|-6.877|-6.757|-6.649|-6.501|-6.246|-6.175|-6.171|-6.115
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00076,1,-5.65169,-5.3399,9,-5.652|-5.549|-5.443|-5.336|-5.300|-5.294|-5.194|-5.166|-5.126
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00077,1,-7.40362,-7.1178,9,-7.404|-7.299|-7.215|-7.196|-7.180|-7.071|-7.040|-6.881|-6.774
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00078,1,-5.88441,-5.6919,9,-5.884|-5.750|-5.712|-5.711|-5.710|-5.637|-5.621|-5.605|-5.598
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00079,1,-6.89258,-6.6063,9,-6.893|-6.847|-6.763|-6.755|-6.713|-6.656|-6.409|-6.330|-6.092
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00080,1,-6.10236,-5.9472,9,-6.102|-6.098|-6.021|-6.005|-5.943|-5.916|-5.914|-5.763|-5.761
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00081,1,-7.60941,-7.1254,9,-7.609|-7.442|-7.397|-7.131|-7.094|-7.057|-6.863|-6.819|-6.717
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00082,1,-6.32342,-6.1475,9,-6.323|-6.219|-6.157|-6.153|-6.149|-6.145|-6.072|-6.071|-6.038
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00083,1,-5.94324,-5.6405,9,-5.943|-5.691|-5.660|-5.657|-5.649|-5.617|-5.546|-5.537|-5.465
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00084,1,-8.18191,-7.8533,9,-8.182|-8.135|-8.127|-8.127|-7.868|-7.826|-7.571|-7.442|-7.402
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00085,1,-6.73604,-6.3666,9,-6.736|-6.736|-6.557|-6.509|-6.376|-6.180|-6.109|-6.071|-6.025
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00086,1,-6.94575,-6.6423,9,-6.946|-6.790|-6.787|-6.746|-6.620|-6.582|-6.573|-6.380|-6.357
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00087,1,-7.54686,-7.1731,9,-7.547|-7.391|-7.250|-7.201|-7.112|-7.100|-7.046|-6.989|-6.923
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00088,1,-7.81037,-7.4522,9,-7.810|-7.642|-7.634|-7.536|-7.529|-7.523|-7.159|-7.137|-7.100
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00089,1,-7.90001,-7.6628,9,-7.900|-7.872|-7.750|-7.738|-7.647|-7.606|-7.531|-7.466|-7.455
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00090,1,-7.83663,-7.5803,9,-7.837|-7.704|-7.691|-7.688|-7.575|-7.526|-7.493|-7.358|-7.351
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00091,1,-7.224,-6.8025,9,-7.224|-6.873|-6.795|-6.758|-6.754|-6.745|-6.704|-6.688|-6.681
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00092,1,-7.29388,-7.0504,9,-7.294|-7.125|-7.121|-7.089|-7.069|-7.011|-6.968|-6.942|-6.834
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00093,1,-7.28933,-6.9237,9,-7.289|-7.040|-6.985|-6.960|-6.956|-6.927|-6.878|-6.739|-6.539
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00094,1,-7.63669,-7.1741,9,-7.637|-7.612|-7.382|-7.246|-7.223|-7.220|-6.833|-6.717|-6.697
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00095,1,-6.52555,-6.213,9,-6.526|-6.417|-6.373|-6.236|-6.183|-6.166|-6.113|-5.958|-5.944
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00096,1,-7.69703,-7.293,9,-7.697|-7.366|-7.286|-7.276|-7.258|-7.228|-7.203|-7.199|-7.123
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00097,1,-6.59257,-6.3433,9,-6.593|-6.542|-6.516|-6.502|-6.379|-6.257|-6.213|-6.057|-6.032
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00098,0,-7.20662,-6.4676,9,-7.207|-6.962|-6.729|-6.566|-6.326|-6.138|-6.127|-6.111|-6.044
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00099,0,-6.90796,-6.5172,9,-6.908|-6.734|-6.620|-6.589|-6.511|-6.508|-6.394|-6.261|-6.129
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00100,0,-7.97977,-7.534,9,-7.980|-7.765|-7.681|-7.605|-7.450|-7.418|-7.367|-7.336|-7.204
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00101,0,-6.52336,-6.2466,9,-6.523|-6.486|-6.317|-6.251|-6.235|-6.191|-6.077|-6.072|-6.068
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00102,0,-7.04002,-6.304,9,-7.040|-6.909|-6.683|-6.586|-6.237|-6.057|-5.822|-5.809|-5.592
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00103,0,-7.92086,-7.745,9,-7.921|-7.897|-7.853|-7.760|-7.720|-7.672|-7.650|-7.642|-7.590
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00104,0,-7.51581,-6.9243,9,-7.516|-7.129|-7.010|-6.869|-6.856|-6.836|-6.725|-6.693|-6.684
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00105,0,-8.0029,-7.525,9,-8.003|-7.902|-7.857|-7.634|-7.569|-7.326|-7.272|-7.119|-7.043
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00106,0,-6.71715,-6.3131,9,-6.717|-6.475|-6.417|-6.361|-6.360|-6.239|-6.141|-6.058|-6.050
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00107,0,-7.6872,-7.1945,9,-7.687|-7.473|-7.254|-7.147|-7.120|-7.116|-7.075|-6.945|-6.933
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00108,0,-6.87007,-6.6162,9,-6.870|-6.725|-6.636|-6.624|-6.607|-6.545|-6.539|-6.514|-6.486
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00109,0,-7.64209,-7.4309,9,-7.642|-7.626|-7.616|-7.530|-7.438|-7.435|-7.318|-7.163|-7.109
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00110,0,-4.98957,-4.7315,9,-4.990|-4.910|-4.739|-4.719|-4.709|-4.649|-4.648|-4.615|-4.605
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00111,0,-7.09503,-6.9591,9,-7.095|-7.077|-7.050|-7.049|-6.957|-6.931|-6.833|-6.826|-6.815
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00112,0,-6.40468,-6.0502,9,-6.405|-6.247|-6.210|-6.109|-6.023|-5.939|-5.905|-5.811|-5.803
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00113,0,-6.9921,-6.8204,9,-6.992|-6.958|-6.938|-6.923|-6.797|-6.731|-6.707|-6.694|-6.643
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00114,0,-7.51211,-6.8271,9,-7.512|-7.207|-7.151|-6.910|-6.697|-6.578|-6.542|-6.469|-6.378
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00115,0,-8.09492,-7.4003,9,-8.095|-7.740|-7.539|-7.513|-7.378|-7.200|-7.070|-7.048|-7.020
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00116,0,-8.45318,-7.9672,9,-8.453|-8.223|-8.076|-8.040|-8.004|-7.754|-7.734|-7.721|-7.699
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00117,0,-6.96548,-6.6158,9,-6.965|-6.752|-6.689|-6.674|-6.661|-6.615|-6.546|-6.340|-6.299
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00118,0,-8.08361,-7.6494,9,-8.084|-7.708|-7.696|-7.693|-7.620|-7.611|-7.505|-7.467|-7.463
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00119,0,-7.04897,-6.6557,9,-7.049|-6.936|-6.745|-6.715|-6.634|-6.598|-6.424|-6.413|-6.387
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00120,0,-7.25787,-6.9421,9,-7.258|-7.159|-7.149|-7.123|-7.034|-6.737|-6.732|-6.649|-6.639
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00121,0,-8.65286,-8.2094,9,-8.653|-8.360|-8.348|-8.335|-8.300|-8.191|-8.122|-7.824|-7.753
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00122,0,-7.11784,-6.3989,9,-7.118|-6.829|-6.435|-6.280|-6.271|-6.217|-6.156|-6.153|-6.132
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00123,0,-6.33294,-6.2288,9,-6.333|-6.319|-6.227|-6.225|-6.220|-6.201|-6.192|-6.186|-6.155
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00124,0,-6.40675,-6.2242,9,-6.407|-6.385|-6.380|-6.345|-6.336|-6.261|-5.989|-5.988|-5.927
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00125,0,-6.93437,-6.6288,9,-6.934|-6.831|-6.792|-6.695|-6.686|-6.588|-6.452|-6.341|-6.340
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00126,0,-6.27071,-6.0199,9,-6.271|-6.080|-6.057|-6.021|-6.019|-6.005|-5.962|-5.899|-5.865
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00127,0,-6.31622,-5.9787,9,-6.316|-6.231|-6.171|-6.030|-5.976|-5.839|-5.835|-5.707|-5.703
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00128,0,-7.56697,-7.0471,9,-7.567|-7.436|-7.082|-7.079|-7.053|-6.919|-6.801|-6.752|-6.735
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00129,0,-6.79886,-6.4296,9,-6.799|-6.615|-6.506|-6.464|-6.394|-6.348|-6.334|-6.290|-6.117
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00130,0,-7.91336,-7.6472,9,-7.913|-7.789|-7.725|-7.725|-7.682|-7.545|-7.528|-7.507|-7.410
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00131,0,-7.08333,-6.7928,9,-7.083|-7.029|-6.914|-6.805|-6.747|-6.698|-6.659|-6.634|-6.567
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00132,0,-8.59534,-8.1005,9,-8.595|-8.299|-8.146|-8.118|-8.105|-7.951|-7.939|-7.898|-7.853
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00133,0,-7.55712,-7.1121,9,-7.557|-7.360|-7.174|-7.124|-7.016|-6.991|-6.968|-6.952|-6.869
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00134,0,-6.6081,-6.3732,9,-6.608|-6.471|-6.452|-6.421|-6.409|-6.363|-6.328|-6.253|-6.055
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00135,0,-8.78103,-8.2168,9,-8.781|-8.323|-8.283|-8.282|-8.220|-8.115|-8.015|-7.994|-7.940
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00136,0,-7.39451,-6.9836,9,-7.395|-7.375|-7.323|-7.198|-7.037|-6.679|-6.669|-6.662|-6.516
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00137,0,-6.1264,-5.885,9,-6.126|-6.052|-6.013|-5.967|-5.905|-5.897|-5.781|-5.625|-5.597
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00138,0,-6.78017,-6.2642,9,-6.780|-6.720|-6.307|-6.235|-6.222|-6.221|-6.040|-5.939|-5.915
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00139,0,-6.01739,-5.8624,9,-6.017|-5.982|-5.944|-5.911|-5.904|-5.849|-5.786|-5.704|-5.664
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00140,0,-8.15897,-7.5566,9,-8.159|-8.029|-8.028|-7.966|-7.286|-7.264|-7.123|-7.106|-7.048
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00141,0,-7.61095,-7.4069,9,-7.611|-7.584|-7.485|-7.436|-7.379|-7.364|-7.354|-7.248|-7.201
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00142,0,-6.404,-6.1798,9,-6.404|-6.364|-6.221|-6.202|-6.149|-6.117|-6.087|-6.084|-5.990
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00143,0,-6.62647,-6.3169,9,-6.626|-6.535|-6.446|-6.338|-6.287|-6.245|-6.245|-6.096|-6.033
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00144,0,-7.72058,-7.3838,9,-7.721|-7.550|-7.419|-7.401|-7.392|-7.343|-7.320|-7.210|-7.098
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00145,0,-6.58369,-6.3084,9,-6.584|-6.562|-6.393|-6.388|-6.323|-6.257|-6.234|-6.025|-6.009
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00146,0,-7.50352,-7.2862,9,-7.504|-7.372|-7.364|-7.364|-7.336|-7.250|-7.144|-7.138|-7.103
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00147,0,-5.84803,-5.5426,9,-5.848|-5.798|-5.572|-5.530|-5.520|-5.471|-5.446|-5.363|-5.335
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00148,0,-6.15762,-5.7268,9,-6.158|-6.013|-5.915|-5.806|-5.678|-5.651|-5.577|-5.385|-5.361
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00149,0,-7.86634,-7.5834,9,-7.866|-7.774|-7.773|-7.741|-7.671|-7.508|-7.325|-7.313|-7.280
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00150,0,-7.06192,-6.9177,9,-7.062|-7.035|-7.016|-6.979|-6.976|-6.885|-6.823|-6.774|-6.710
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00151,0,-8.52543,-8.2823,9,-8.525|-8.447|-8.429|-8.415|-8.259|-8.226|-8.218|-8.027|-7.995
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00152,0,-8.19782,-7.9321,9,-8.198|-8.112|-8.092|-8.026|-7.954|-7.853|-7.821|-7.682|-7.651
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00153,0,-5.08208,-4.5976,9,-5.082|-4.938|-4.638|-4.558|-4.541|-4.491|-4.457|-4.369|-4.305
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00154,0,-6.42457,-6.2341,9,-6.425|-6.386|-6.303|-6.303|-6.231|-6.209|-6.163|-6.142|-5.946
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00155,0,-6.71192,-6.3168,9,-6.712|-6.701|-6.509|-6.308|-6.291|-6.239|-6.095|-6.076|-5.920
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00156,0,-6.89055,-6.4176,9,-6.891|-6.692|-6.661|-6.503|-6.475|-6.367|-6.101|-6.055|-6.015
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00157,0,-6.36231,-5.9101,9,-6.362|-6.050|-6.046|-6.010|-5.861|-5.776|-5.766|-5.701|-5.620
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00158,0,-7.44273,-6.9707,9,-7.443|-7.215|-7.192|-7.155|-7.016|-6.853|-6.750|-6.589|-6.523
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00159,0,-6.97285,-6.4765,9,-6.973|-6.953|-6.590|-6.581|-6.439|-6.251|-6.180|-6.169|-6.154
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00160,0,-6.58946,-6.3315,9,-6.589|-6.569|-6.528|-6.385|-6.360|-6.267|-6.212|-6.041|-6.032
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00161,0,-5.80153,-5.6767,9,-5.802|-5.722|-5.713|-5.708|-5.705|-5.700|-5.617|-5.591|-5.532
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00162,0,-7.74009,-7.5575,9,-7.740|-7.640|-7.618|-7.611|-7.580|-7.477|-7.474|-7.460|-7.416
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00163,0,-6.71757,-6.4496,9,-6.718|-6.604|-6.557|-6.474|-6.457|-6.343|-6.312|-6.298|-6.283
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00164,0,-7.77366,-7.1075,9,-7.774|-7.364|-7.340|-7.271|-7.021|-6.952|-6.901|-6.771|-6.574
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00165,0,-7.03082,-6.6703,9,-7.031|-6.874|-6.833|-6.767|-6.679|-6.666|-6.558|-6.322|-6.303
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00166,0,-6.38539,-5.9479,9,-6.385|-6.134|-5.960|-5.954|-5.946|-5.834|-5.796|-5.779|-5.742
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00167,0,-6.99246,-6.7548,9,-6.992|-6.890|-6.889|-6.848|-6.799|-6.747|-6.676|-6.511|-6.438
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00168,0,-8.12228,-7.6908,9,-8.122|-8.120|-8.032|-7.980|-7.729|-7.600|-7.303|-7.236|-7.096
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00169,0,-4.65141,-4.5126,9,-4.651|-4.635|-4.573|-4.548|-4.515|-4.496|-4.455|-4.402|-4.338
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00170,0,-7.41747,-7.2774,9,-7.417|-7.396|-7.347|-7.341|-7.321|-7.239|-7.191|-7.124|-7.121
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00171,0,-7.28494,-7.0404,9,-7.285|-7.264|-7.264|-7.256|-7.190|-6.918|-6.776|-6.732|-6.680
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00172,0,-7.37181,-7.2366,9,-7.372|-7.352|-7.344|-7.295|-7.249|-7.222|-7.170|-7.073|-7.054
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00173,0,-8.65776,-8.0133,9,-8.658|-8.359|-8.071|-7.926|-7.846|-7.845|-7.825|-7.818|-7.773
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00174,0,-7.59459,-7.4132,9,-7.595|-7.562|-7.503|-7.488|-7.481|-7.411|-7.265|-7.235|-7.181
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00175,0,-7.89894,-7.4443,9,-7.899|-7.595|-7.572|-7.516|-7.410|-7.340|-7.309|-7.240|-7.118
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00176,0,-8.20626,-7.9663,9,-8.206|-8.174|-8.146|-8.064|-7.948|-7.859|-7.815|-7.756|-7.729
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00177,0,-8.14193,-7.5408,9,-8.142|-7.964|-7.831|-7.682|-7.463|-7.402|-7.277|-7.085|-7.020
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00178,0,-8.65964,-8.4392,9,-8.660|-8.651|-8.591|-8.529|-8.456|-8.395|-8.256|-8.232|-8.182
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00179,0,-6.62829,-6.5178,9,-6.628|-6.626|-6.593|-6.561|-6.532|-6.473|-6.468|-6.427|-6.351
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00180,0,-7.17616,-7.0711,9,-7.176|-7.147|-7.115|-7.094|-7.059|-7.057|-7.008|-6.992|-6.991
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00181,0,-6.8024,-6.3184,9,-6.802|-6.599|-6.569|-6.324|-6.251|-6.205|-6.057|-6.043|-6.015
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00182,0,-6.99985,-6.6543,9,-7.000|-6.895|-6.787|-6.777|-6.710|-6.673|-6.558|-6.519|-5.968
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00183,0,-6.39634,-6.2241,9,-6.396|-6.370|-6.312|-6.227|-6.202|-6.192|-6.132|-6.116|-6.070
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00184,0,-7.50117,-7.0395,9,-7.501|-7.405|-7.185|-7.165|-7.086|-6.940|-6.773|-6.656|-6.644
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00185,0,-6.92962,-6.337,9,-6.930|-6.402|-6.351|-6.289|-6.285|-6.218|-6.210|-6.191|-6.157
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00186,0,-8.15558,-7.6143,9,-8.156|-8.040|-7.839|-7.788|-7.407|-7.359|-7.336|-7.304|-7.300
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00187,0,-5.91366,-5.6645,9,-5.914|-5.770|-5.730|-5.711|-5.700|-5.588|-5.530|-5.527|-5.510
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00188,0,-7.25951,-6.8871,9,-7.260|-7.023|-7.008|-6.855|-6.851|-6.841|-6.803|-6.681|-6.662
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00189,0,-7.3647,-7.139,9,-7.365|-7.345|-7.182|-7.102|-7.085|-7.075|-7.057|-7.040|-7.000
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00190,0,-8.08078,-7.8761,9,-8.081|-8.079|-7.949|-7.946|-7.826|-7.808|-7.779|-7.717|-7.700
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00191,0,-6.47281,-6.1242,9,-6.473|-6.303|-6.297|-6.236|-6.107|-5.986|-5.918|-5.904|-5.895
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00192,0,-7.16381,-6.6291,9,-7.164|-6.987|-6.919|-6.660|-6.516|-6.494|-6.480|-6.319|-6.123
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00193,0,-9.09565,-7.9448,9,-9.096|-8.899|-8.136|-8.051|-7.970|-7.483|-7.400|-7.292|-7.177
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00194,0,-7.28699,-6.7836,9,-7.287|-7.076|-6.988|-6.981|-6.847|-6.741|-6.559|-6.377|-6.197
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00195,0,-7.14374,-6.49,9,-7.144|-7.118|-6.717|-6.524|-6.466|-6.438|-6.096|-6.058|-5.850
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00196,0,-8.39003,-8.0013,9,-8.390|-8.361|-8.145|-7.962|-7.938|-7.836|-7.824|-7.780|-7.776
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00197,0,-7.41764,-7.0604,9,-7.418|-7.225|-7.196|-7.108|-7.074|-6.953|-6.948|-6.899|-6.723
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00198,0,-7.77338,-7.2327,9,-7.773|-7.507|-7.442|-7.176|-7.110|-7.066|-7.042|-6.991|-6.987
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00199,0,-6.08381,-5.861,9,-6.084|-6.013|-5.901|-5.843|-5.821|-5.815|-5.800|-5.791|-5.681
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00200,0,-6.66551,-6.3513,9,-6.666|-6.641|-6.562|-6.348|-6.256|-6.219|-6.186|-6.163|-6.120
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00201,0,-8.55357,-8.1105,9,-8.554|-8.495|-8.467|-8.183|-8.128|-7.998|-7.891|-7.642|-7.637
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00202,0,-6.59018,-6.3471,9,-6.590|-6.449|-6.430|-6.341|-6.312|-6.290|-6.255|-6.245|-6.211
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00203,0,-7.31405,-6.7679,9,-7.314|-7.113|-7.112|-6.847|-6.644|-6.607|-6.433|-6.427|-6.415
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00204,0,-6.54489,-5.8597,9,-6.545|-6.225|-6.088|-6.034|-5.681|-5.605|-5.550|-5.517|-5.493
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00205,0,-6.76285,-6.2422,9,-6.763|-6.541|-6.316|-6.225|-6.182|-6.092|-6.085|-6.015|-5.961
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00206,0,-7.2104,-6.9534,9,-7.210|-7.147|-7.071|-6.946|-6.935|-6.859|-6.839|-6.789|-6.786
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00207,0,-6.72597,-6.5433,9,-6.726|-6.720|-6.662|-6.557|-6.542|-6.519|-6.468|-6.360|-6.336
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00208,0,-6.82455,-6.6107,9,-6.825|-6.703|-6.624|-6.622|-6.596|-6.566|-6.533|-6.517|-6.511
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00209,0,-6.86341,-6.3557,9,-6.863|-6.850|-6.737|-6.366|-6.363|-6.184|-6.012|-5.959|-5.868
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00210,0,-8.02166,-7.6483,9,-8.022|-7.979|-7.854|-7.793|-7.732|-7.678|-7.297|-7.251|-7.229
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00211,0,-7.24526,-6.9169,9,-7.245|-7.106|-7.062|-6.990|-6.890|-6.833|-6.750|-6.697|-6.677
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00212,0,-7.30922,-6.8451,9,-7.309|-7.136|-6.981|-6.958|-6.826|-6.665|-6.614|-6.578|-6.541
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00213,0,-7.35895,-6.951,9,-7.359|-7.283|-7.103|-7.063|-6.961|-6.869|-6.818|-6.627|-6.476
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00214,0,-7.06095,-6.8833,9,-7.061|-6.992|-6.965|-6.920|-6.880|-6.845|-6.791|-6.760|-6.736
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00215,0,-7.55756,-6.9882,9,-7.558|-7.477|-7.424|-7.121|-6.980|-6.853|-6.530|-6.527|-6.424
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00216,0,-8.72183,-8.1444,9,-8.722|-8.262|-8.187|-8.182|-8.073|-8.054|-8.040|-7.905|-7.873
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00217,0,-6.93312,-6.6864,9,-6.933|-6.836|-6.779|-6.706|-6.704|-6.671|-6.581|-6.503|-6.464
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00218,0,-8.53666,-7.7973,9,-8.537|-8.293|-8.036|-7.691|-7.689|-7.594|-7.461|-7.449|-7.426
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00219,0,-7.11375,-6.8162,9,-7.114|-7.023|-6.936|-6.888|-6.885|-6.640|-6.637|-6.615|-6.608
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00220,0,-7.40066,-7.2507,9,-7.401|-7.385|-7.376|-7.329|-7.184|-7.171|-7.140|-7.139|-7.131
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00221,0,-8.12839,-7.541,9,-8.128|-8.090|-7.879|-7.474|-7.375|-7.374|-7.268|-7.158|-7.123
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00222,0,-7.82521,-7.5596,9,-7.825|-7.700|-7.657|-7.516|-7.502|-7.482|-7.475|-7.456|-7.424
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00223,0,-8.78922,-8.2814,9,-8.789|-8.739|-8.565|-8.366|-8.365|-8.117|-7.976|-7.941|-7.674
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00224,0,-5.67352,-5.5457,9,-5.674|-5.610|-5.576|-5.574|-5.532|-5.513|-5.512|-5.481|-5.440
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00225,0,-7.1579,-6.8034,9,-7.158|-7.127|-7.058|-6.892|-6.731|-6.676|-6.577|-6.544|-6.467
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00226,0,-7.53052,-6.996,9,-7.531|-7.161|-7.051|-6.965|-6.964|-6.908|-6.835|-6.788|-6.760
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00227,0,-4.64423,-4.5038,9,-4.644|-4.573|-4.540|-4.514|-4.511|-4.485|-4.445|-4.425|-4.397
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00228,0,-7.1437,-6.6062,9,-7.144|-7.027|-6.855|-6.782|-6.747|-6.639|-6.123|-6.105|-6.034
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00229,0,-7.46156,-7.054,9,-7.462|-7.288|-7.198|-7.126|-6.970|-6.895|-6.885|-6.837|-6.826
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00230,0,-8.13519,-7.4517,9,-8.135|-7.828|-7.624|-7.567|-7.518|-7.365|-7.268|-6.966|-6.794
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00231,0,-7.86012,-7.3612,9,-7.860|-7.685|-7.541|-7.486|-7.422|-7.402|-7.075|-6.893|-6.888
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00232,0,-7.14842,-6.8275,9,-7.148|-7.064|-7.005|-6.821|-6.793|-6.790|-6.717|-6.606|-6.503
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00233,0,-7.95473,-7.7818,9,-7.955|-7.926|-7.868|-7.786|-7.755|-7.733|-7.691|-7.674|-7.649
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00234,0,-7.51477,-7.2741,9,-7.515|-7.408|-7.389|-7.377|-7.315|-7.208|-7.133|-7.063|-7.058
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00235,0,-6.95794,-6.7535,9,-6.958|-6.927|-6.924|-6.859|-6.677|-6.643|-6.608|-6.602|-6.584
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00236,0,-8.29369,-7.8134,9,-8.294|-8.019|-8.007|-7.880|-7.805|-7.663|-7.659|-7.586|-7.408
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00237,0,-7.57541,-7.42,9,-7.575|-7.558|-7.438|-7.434|-7.413|-7.394|-7.372|-7.301|-7.295
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00238,0,-7.99592,-7.7092,9,-7.996|-7.808|-7.806|-7.773|-7.679|-7.644|-7.595|-7.560|-7.522
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00239,0,-7.30765,-6.9965,9,-7.308|-7.257|-7.242|-7.171|-7.098|-7.030|-6.802|-6.599|-6.461
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00240,0,-7.62052,-7.1714,9,-7.621|-7.398|-7.256|-7.252|-7.082|-7.033|-6.999|-6.995|-6.908
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00241,0,-7.00284,-6.6555,9,-7.003|-6.956|-6.749|-6.641|-6.635|-6.591|-6.589|-6.387|-6.348
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00242,0,-6.76436,-6.3889,9,-6.764|-6.526|-6.506|-6.499|-6.414|-6.251|-6.251|-6.219|-6.070
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00243,0,-7.98434,-7.8367,9,-7.984|-7.967|-7.921|-7.879|-7.853|-7.812|-7.746|-7.689|-7.678
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00244,0,-7.22685,-7.113,9,-7.227|-7.188|-7.161|-7.156|-7.087|-7.081|-7.051|-7.045|-7.023
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00245,0,-6.58556,-6.4716,9,-6.586|-6.582|-6.562|-6.560|-6.543|-6.396|-6.381|-6.317|-6.316
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00246,0,-7.02761,-6.5698,9,-7.028|-7.013|-6.910|-6.512|-6.429|-6.382|-6.348|-6.310|-6.196
+terra_2m18_vina_s1,TERRA,2M18,vina,1,"gate, second scoring function",L00247,0,-6.4652,-6.2355,9,-6.465|-6.426|-6.404|-6.326|-6.176|-6.158|-6.151|-6.014|-5.999

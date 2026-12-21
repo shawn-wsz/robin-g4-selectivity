@@ -4,6 +4,7 @@
 Usage:
     python3 -I phase3_regions.py validate <receptor_dir>
     python3 -I phase3_regions.py classify <receptor.pdb> <poses.sdf> <out.csv>
+    python3 -I phase3_regions.py classify-job <phase3_dir> <job_id> <PDB> <out.csv>
 
 Why this exists, and what it is not
 -----------------------------------
@@ -55,6 +56,11 @@ REFERENCE_COUNTS = {
                 "(Biochemistry 52:2176, 2013, doi:10.1021/bi301606u)"),
     "3IBK": (3, "bimolecular parallel TERRA quadruplex, three layers "
                 "(Nucleic Acids Res 38:5569, 2010)"),
+    "3MIJ_asm1": (3, "the same bimolecular parallel TERRA fold as 3IBK, with "
+                     "an acridine ligand (R14) stacked on the 5' face "
+                     "(J Am Chem Soc 133:2721, 2011). Biological assembly 1: "
+                     "the deposited asymmetric unit holds one strand and "
+                     "therefore no complete tetrad at all."),
 }
 
 
@@ -255,7 +261,13 @@ def cmd_validate(rec_dir):
     print("validating the tetrad finder against independently known counts\n")
     ok = True
     for pid, (expect, source) in sorted(REFERENCE_COUNTS.items()):
-        path = os.path.join(rec_dir, f"{pid}.pdb")
+        # _heavy.pdb, never <PID>.pdb.  The latter is Open Babel's protonated
+        # output and its PDB writer renames residues (7SXP's whole chain became
+        # UNL, 4WO2's and 6T2G's UNK), so GUANINES matches nothing and the
+        # finder silently returns too few tetrads or none.  Reading the wrong
+        # one of these two files was a real bug here: it made the finder look
+        # broken on 4WO2, 7SXP, 6T2G and 3IBK, which it is not.
+        path = os.path.join(rec_dir, f"{pid}_heavy.pdb")
         if not os.path.exists(path):
             print(f"  {pid}: receptor not prepared, skipped")
             continue
@@ -367,6 +379,47 @@ def cmd_classify(receptor, poses_sdf, out_csv):
           f"({100 * sum(r['tetrad_face_stacked'] for r in rows) / tot:.1f}%)")
 
 
+def cmd_classify_job(phase3_dir, job_id, receptor_pdb, out_csv):
+    """Region of the TOP pose of every ligand in one docking job.
+
+    Only called for receptors whose tetrad count matched its publication in
+    `validate`; the labels are descriptive and, per prereg.md section 6, carry
+    no finding in this phase.
+    """
+    job_dir = os.path.join(phase3_dir, "docking", job_id)
+    rec = os.path.join(phase3_dir, "receptors", f"{receptor_pdb}_heavy.pdb")
+    shards = sorted(f for f in os.listdir(job_dir) if f.endswith("_out.sdf"))
+    seen, rows = set(), []
+    tmp = out_csv + ".tmp"
+    for sh in shards:
+        cmd_classify(rec, os.path.join(job_dir, sh), tmp)
+        for r in csv.DictReader(open(tmp, newline="")):
+            if r["ligand_id"] in seen:      # poses 2..9 of the same ligand
+                continue
+            seen.add(r["ligand_id"])
+            r["job_id"] = job_id
+            r["receptor_pdb"] = receptor_pdb
+            rows.append(r)
+    if os.path.exists(tmp):
+        os.remove(tmp)
+    if not rows:
+        print(f"{job_id}: no poses found")
+        return
+    with open(out_csv, "w", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=list(rows[0].keys()))
+        w.writeheader()
+        w.writerows(rows)
+    tot = len(rows)
+    counts = {}
+    for r in rows:
+        counts[r["top_region"]] = counts.get(r["top_region"], 0) + 1
+    print(f"\n{job_id} into {receptor_pdb}: top pose of {tot} ligands")
+    for k, v in sorted(counts.items(), key=lambda kv: -kv[1]):
+        print(f"  {k:18s} {v:5d}  {100 * v / tot:5.1f}%")
+    st = sum(int(r["tetrad_face_stacked"]) for r in rows)
+    print(f"  tetrad-face stacked: {st} ({100 * st / tot:.1f}%)")
+
+
 if __name__ == "__main__":
     if len(sys.argv) < 3:
         raise SystemExit(__doc__)
@@ -374,5 +427,7 @@ if __name__ == "__main__":
         sys.exit(cmd_validate(sys.argv[2]))
     elif sys.argv[1] == "classify":
         cmd_classify(sys.argv[2], sys.argv[3], sys.argv[4])
+    elif sys.argv[1] == "classify-job":
+        cmd_classify_job(sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5])
     else:
         raise SystemExit(__doc__)

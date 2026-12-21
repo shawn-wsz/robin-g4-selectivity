@@ -12,3 +12,11 @@ env/
 *.pkl
 *.log
 .DS_Store
+
+# Phase 3 derived structure, ligand and pose files: regenerated in one command
+# each by phase3_structures_docking/scripts/, and too bulky to carry (27 MB of
+# poses alone). The tables and results.md are the record.
+phase3_structures_docking/receptors/
+phase3_structures_docking/ligands/
+phase3_structures_docking/cognate/
+phase3_structures_docking/docking/

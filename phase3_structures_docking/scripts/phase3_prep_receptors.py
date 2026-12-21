@@ -29,7 +29,16 @@ RECEPTORS = [
     ("CKIT", "E3", "4WO3", "native X-ray, K+ modelled, exact construct"),
     ("CKIT", "E3", "2O3M", "solution NMR, exact construct, model 1"),
     ("TERRA", "E2", "2M18", "solution NMR, exact 10-mer, model 1"),
-    ("TERRA", "E2", "3MIJ", "X-ray, close variant, K+ modelled, ligand R14 bound"),
+    # 3MIJ's own deposited file holds ONE 12-nt strand of a bimolecular
+    # quadruplex: the tetrad finder reports zero tetrads in it, and the R14
+    # molecules sit at an interface that file does not contain. It is kept for
+    # the record and NOT redocked; 3MIJ_asm1 is the same entry's first
+    # biological assembly (both strands, 4 K+, 2 copies of R14), which is the
+    # file the redocking test uses.
+    ("TERRA", "E2", "3MIJ", "X-ray, close variant, K+ modelled, ligand R14 "
+     "bound; deposited file is HALF the bimolecular assembly, not redocked"),
+    ("TERRA", "E2", "3MIJ_asm1", "X-ray biological assembly 1 of 3MIJ: both "
+     "strands of the bimolecular quadruplex, K+ modelled, 2x ligand R14"),
     ("TERRA", "E2", "3IBK", "X-ray, close variant, cation modelled"),
     ("NRAS", "E2", "7SXP", "X-ray 2.90 A, G8U variant, K+ modelled, ligand CAD bound"),
     ("VEGF", "E2", "2M27", "solution NMR, 2-substitution variant, model 1"),
@@ -73,12 +82,58 @@ NOT_REDOCKABLE = {
 }
 
 
-def split_entry(path):
-    """Return (nucleic+cation lines, {comp_id: [ligand lines]}) for model 1."""
+def assembly_lines(path):
+    """PDB-format ATOM/HETATM lines from an mmCIF biological-assembly file.
+
+    Written rather than delegated to Open Babel because the names matter: the
+    region analysis looks up G/N1/N2/O6/N7 by name, and Open Babel's PDB writer
+    renames residues.  Symmetry copies carry chain names like 'A-2', which have
+    no single-character PDB equivalent, so chains are relettered in order of
+    first appearance and the mapping is printed.
+    """
+    lines = open(path, errors="replace").read().splitlines()
+    i = next(k for k, l in enumerate(lines) if l.strip().startswith("_atom_site."))
+    cols = []
+    while lines[i].strip().startswith("_atom_site."):
+        cols.append(lines[i].strip().split(".", 1)[1])
+        i += 1
+    ci = {c: k for k, c in enumerate(cols)}
+    chain_map, out = {}, []
+    letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz"
+    while i < len(lines) and not lines[i].startswith("#"):
+        row = lines[i].split()
+        i += 1
+        if len(row) != len(cols):
+            continue
+        asym = row[ci["auth_asym_id"]]
+        if asym not in chain_map:
+            chain_map[asym] = letters[len(chain_map)]
+        name = row[ci["auth_atom_id"]].strip('"')
+        resn = row[ci["label_comp_id"]]
+        out.append(
+            "%-6s%5d %-4s %3s %1s%4d    %8.3f%8.3f%8.3f%6.2f%6.2f          %2s\n"
+            % (row[ci["group_PDB"]], len(out) + 1,
+               (" " + name) if len(name) < 4 else name,
+               resn[:3], chain_map[asym], int(row[ci["auth_seq_id"]]),
+               float(row[ci["Cartn_x"]]), float(row[ci["Cartn_y"]]),
+               float(row[ci["Cartn_z"]]), 1.0, 0.0,
+               row[ci["type_symbol"]]))
+    print(f"    assembly chains: "
+          + ", ".join(f"{k}->{v}" for k, v in chain_map.items()))
+    return out
+
+
+def split_entry(src):
+    """Return (nucleic+cation lines, {comp_id: [ligand lines]}) for model 1.
+
+    `src` is a path to a PDB file, or an already-read list of PDB-format lines
+    (what assembly_lines returns).
+    """
     keep, ligands = [], {}
     in_model = 0
-    with open(path, errors="replace") as fh:
-        for line in fh:
+    handle = open(src, errors="replace") if isinstance(src, str) else iter(src)
+    try:
+        for line in handle:
             rec = line[:6]
             if rec == "MODEL ":
                 in_model += 1
@@ -96,6 +151,9 @@ def split_entry(path):
                 continue
             else:
                 ligands.setdefault(resn, []).append(line)
+    finally:
+        if isinstance(src, str):
+            handle.close()
     return keep, ligands
 
 
@@ -110,10 +168,18 @@ def main(cache, out_dir):
 
     rows = []
     for target, grade, pid, note in RECEPTORS:
-        src = os.path.join(cache, f"{pid}.pdb")
-        if not os.path.exists(src):
-            print(f"  {pid}: no .pdb in cache, skipped")
-            continue
+        if pid.endswith("_asm1"):
+            src = os.path.join(cache, f"{pid[:-5]}-assembly1.cif")
+            if not os.path.exists(src):
+                print(f"  {pid}: no assembly cif in cache, skipped")
+                continue
+            print(f"  {pid}: reading biological assembly 1")
+            src = assembly_lines(src)
+        else:
+            src = os.path.join(cache, f"{pid}.pdb")
+            if not os.path.exists(src):
+                print(f"  {pid}: no .pdb in cache, skipped")
+                continue
         keep, ligands = split_entry(src)
         n_cat = sum(1 for l in keep if l[17:20].strip() in CHANNEL_CATIONS)
         if not keep:

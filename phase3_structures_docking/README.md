@@ -1,16 +1,27 @@
 # Phase 3 — Structures and docking — GATE
 
-**Status: not started.**
+**Status: run 2026-12-21. The gate FAILED.** Results in
+[`results.md`](results.md); pre-registration in [`prereg.md`](prereg.md), committed before
+anything ran.
 
 **Question.** Are there structures of adequate quality for these targets, and does docking add signal over the Phase 2 baseline?
 
 **Gate.** If docking does not beat Phase 2, Phases 4, 4b and 4c do not run on docked poses and must be rescoped in writing first.
 
-**Blocked on Phase 4x (2026-12-16).** Structure coverage is now Phase 4x audit A2, which grades
-each target E0–E3 for the evidence that its construct folds. Dock only E1-or-better targets; E0
-targets have no structure to dock into that is not a prediction of the thing being tested. Read
-[`../phase4x_binding_site_verification/prereg.md`](../phase4x_binding_site_verification/prereg.md)
-first.
+**Outcome in one line.** The docking score does not rank ROBIN's quadruplex hits above non-hits:
+on the pre-registered primary cell it ranks them *below* non-hits, and it scores them no
+differently against a non-quadruplex RNA receptor. **Pose geometry is a separate matter and
+partly survives** — 47 of 48 redocked poses land on the deposited ligand's own region — so, as
+`prereg.md` §4 fixed in advance, contact geometry may still be used in Phase 4b **as a hypothesis
+generator, never as evidence**, while docked-pose *scores* may not be used at all.
+
+**Phase 4x audit A2 was run as part of this phase (2026-12-21)**, because Phase 3 reads its table
+and the audit had never been run. 8 of 20 graded rows reach E2 or better, so the structural arm
+is not forced to be a single-target case study. See
+[`../phase4x_binding_site_verification/results.md`](../phase4x_binding_site_verification/results.md)
+§A2. Structure coverage is graded E0–E3 for the evidence that each construct folds; only
+E1-or-better targets are docked, because an E0 target has no structure to dock into that is not a
+prediction of the thing being tested.
 
 **Scope (Amendments 1 and 2, 2026-12-16).** For *within-fold preference* statistics the primary
 set is the **6 RNA quadruplexes** — AKTIP, EWSR1, NRAS, TERRA, Zika3PrimeUTR, Zika_NS5 — and the

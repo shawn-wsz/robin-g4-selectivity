@@ -1,0 +1,4 @@
+job_id,target,receptor_pdb,role,docked_n,docked_base_rate,docking_auroc,docking_auprc_lift,phase2_wtarget_auroc,phase2_wtarget_auroc_max,phase2_wtarget_base_rate,phase2_wtarget_lift_as_published,phase2_lift_converted_to_this_base_rate,beats_auroc_seed_max,beats_converted_lift,gate
+ckit_2o3m_vinardo_s1,CKIT,2O3M,"E3 target, exact construct NMR",218,0.3119,0.5407,1.0643,0.6008,0.6286,0.0896,1.3733,1.3648,0,0,FAIL
+terra_2m18_vina_s1,TERRA,2M18,"gate, second scoring function",248,0.3952,0.3428,0.7904,0.5188,0.5396,0.1291,1.1273,1.0818,0,0,FAIL
+terra_2m18_vinardo_s1,TERRA,2M18,gate (pre-registered primary),248,0.3952,0.3563,0.847,0.5188,0.5396,0.1291,1.1273,1.0818,0,0,FAIL

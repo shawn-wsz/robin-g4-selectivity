@@ -33,19 +33,46 @@ BOX_PAD = 8
 # or a timeout still leaves the decisive result computed.
 JOBS = [
     # (job_id, target, receptor_pdb_id, scoring, seed, role)
+    # Order is priority, not convenience. Measured cost on this box is ~58 min
+    # per job over 248 ligands, so the list is arranged to leave the most
+    # interpretable result standing if it is cut short: the gate number, then
+    # the two controls that decide whether a pass means anything, then the
+    # extra seeds, then the second target.
     ("terra_2m18_vinardo_s1", "TERRA", "2M18", "vinardo", 1, "gate (pre-registered primary)"),
-    ("terra_2m18_vinardo_s2", "TERRA", "2M18", "vinardo", 2, "gate, seed 2"),
-    ("terra_2m18_vinardo_s3", "TERRA", "2M18", "vinardo", 3, "gate, seed 3"),
     ("terra_1csl_vinardo_s1", "TERRA", "1CSL", "vinardo", 1, "DECOY receptor control"),
-    ("terra_2m18_vina_s1", "TERRA", "2M18", "vina", 1, "second scoring function"),
-    # 3MIJ was the first choice and was DROPPED: its deposited coordinates hold
-    # one chain of a bimolecular quadruplex, so the tetrad finder reports zero
-    # tetrads and docking into it would be docking into half a quadruplex. 3IBK
-    # is the complete bimolecular TERRA assembly in one file.
-    ("terra_3ibk_vinardo_s1", "TERRA", "3IBK", "vinardo", 1, "multi-structure stability"),
-    ("ckit_4wo2_vinardo_s1", "CKIT", "4WO2", "vinardo", 1, "E3 target, native X-ray"),
     ("ckit_2o3m_vinardo_s1", "CKIT", "2O3M", "vinardo", 1, "E3 target, exact construct NMR"),
+    # Reordered once, after the redocking validation finished and BEFORE any
+    # vina ranking number existed, on what that validation showed: `vina`
+    # reproduces deposited poses far better than `vinardo` (10 of 24 runs under
+    # 2.0 A against 2 of 24; median 4.70 A against 8.05 A).  The gate had been
+    # set to run on vinardo, so leaving vina until last would have rested the
+    # phase's verdict on the weaker of the two functions.  Each scored cell is
+    # paired with a decoy cell in the SAME scoring function.
+    ("terra_2m18_vina_s1", "TERRA", "2M18", "vina", 1, "gate, second scoring function"),
+    ("terra_1csl_vina_s1", "TERRA", "1CSL", "vina", 1, "DECOY receptor control"),
+    # KRAS is here because of scope Amendment 2 (the gene is the unit of scope,
+    # KRAS and MYC named in the primary table or figure of every phase). The
+    # structure table and the redocking table already name KRAS, but a gene that
+    # appears only as a receptor and never as a scored target would be in this
+    # phase in name only, so KRAS gets a score-validation cell of its own.
+    # 7X8M before 6T2G because redocking succeeded on 7X8M: it is the one system
+    # here where the program reproduces the deposited pose, so a ranking failure
+    # on the SAME receptor separates pose accuracy from ranking cleanly.
+    # MYC_Pu22's only structure (6YY4) is a close variant that is NOT a MYC
+    # construct, so MYC enters this phase through the structure and A2 tables
+    # with that stated, and is not docked -- recorded, not quietly dropped.
+    ("kras_7x8m_vina_s1", "KRAS", "7X8M", "vina", 1, "scope Amendment 2: KRAS scored, redocking-validated receptor"),
+    ("kras_1csl_vina_s1", "KRAS", "1CSL", "vina", 1, "DECOY receptor control"),
     ("ckit_1csl_vinardo_s1", "CKIT", "1CSL", "vinardo", 1, "DECOY receptor control"),
+    # 3MIJ was the first choice for the stability check and was DROPPED: its
+    # deposited coordinates hold one chain of a bimolecular quadruplex, so the
+    # tetrad finder reports zero tetrads and docking into it would be docking
+    # into half a quadruplex. 3IBK is the complete assembly in one file.
+    ("terra_3ibk_vinardo_s1", "TERRA", "3IBK", "vinardo", 1, "multi-structure stability"),
+    ("kras_6t2g_vinardo_s1", "KRAS", "6T2G", "vinardo", 1, "KRAS, second structure, K+ modelled"),
+    ("terra_2m18_vinardo_s2", "TERRA", "2M18", "vinardo", 2, "gate, seed 2"),
+    ("ckit_4wo2_vinardo_s1", "CKIT", "4WO2", "vinardo", 1, "E3 target, native X-ray"),
+    ("terra_2m18_vinardo_s3", "TERRA", "2M18", "vinardo", 3, "gate, seed 3"),
 ]
 
 
