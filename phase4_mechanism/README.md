@@ -75,13 +75,15 @@ Full account in `../phase3_structures_docking/results.md` §9–§11, one page i
 
 5. **Point 1 now covers two scoring-function families, and it has one exception.** rDock —
    whose intermolecular function was parameterised for nucleic acids, with an explicit stacking
-   term — fails the same unchanged gate on five of six cells. **The sixth passes**: KRAS on
+   term — fails the same unchanged gate on four of five gate cells. **The fifth passes**: KRAS on
    6T2G, the G25T mutant conformer, AUROC 0.613, lift 1.37×, permutation p = 0.006. The
    pre-registered branch for that case is open, so **Phase 4 may not state "docking cannot rank
    these labels" without naming this cell**. What goes with it: preferring smaller molecules
    alone gives 0.583 and ligand efficiency 0.619 on the same ligands, the same receptor fails
    under `vinardo` (0.509), 6T2G's tetrad count disagrees with its publication so it carries no
-   region claim, and it is one cell of six with no multiplicity correction. The ban on
+   region claim, and it is one gate cell of five with no multiplicity correction. Pointing the
+   other way: it is the one rDock pair whose quadruplex clearly beats its non-quadruplex decoy
+   (0.613 vs 0.518), where in three of five pairs the decoy wins. The ban on
    docked-pose **scores** in Phases 4, 4b and 4c therefore stands as the working rule, with this
    cell named as the single place a re-test would start. A second seed on that cell passes too
    (0.587, rank correlation 0.85 with the first), so the pass is not a seed artifact — but on
@@ -95,8 +97,9 @@ Full account in `../phase3_structures_docking/results.md` §9–§11, one page i
    stands: that claim was about redocking a deposited ligand into its own structure, which is a
    different thing.
 7. **Region tags do not separate binders from non-binders**, on any validated receptor: the
-   largest gap is 10 percentage points (TERRA 3IBK flank) and on KRAS the two classes match to
-   0.2 points. The one lead worth carrying into Phase 4b is that TERRA's only non-trivial gap is
+   largest gap is 10.4 percentage points (TERRA 3IBK flank), which marginally exceeds the
+   10-point bound the re-run pre-registered and is reported as exceeded, and on KRAS the two
+   classes match to 0.2 points. The one lead worth carrying into Phase 4b is that TERRA's only non-trivial gap is
    at the **flank**, not a tetrad face — the opposite of a stacking-driven expectation. Point 4
    is unchanged: run DSSR or ElTetrado, do not inherit Phase 3's labels. 7X8M did pass the
    finder's published-count check and so is the one KRAS receptor these tags exist for.

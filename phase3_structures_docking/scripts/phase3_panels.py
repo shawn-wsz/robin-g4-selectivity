@@ -103,8 +103,15 @@ def fig_rdock():
         print("no rDock gate table yet -- figure 1 skipped")
         return None
 
-    fig, axes = plt.subplots(2, 2, figsize=(7.1, 5.8))
-    (ax1, ax2), (ax3, ax4) = axes
+    # Three rows: the two narrow panels share the top row, and the two panels
+    # with one column per cell take a full width each -- with the decoy cells in,
+    # eight two-line tick labels do not fit in half a page width.
+    fig = plt.figure(figsize=(7.1, 8.1))
+    gs = fig.add_gridspec(3, 2, height_ratios=[1.0, 1.05, 1.05])
+    ax1 = fig.add_subplot(gs[0, 0])      # (a) cavity volume per receptor
+    ax4 = fig.add_subplot(gs[0, 1])      # (b) what each score agrees with
+    ax2 = fig.add_subplot(gs[1, :])      # (c) AUROC per cell against its bar
+    ax3 = fig.add_subplot(gs[2, :])      # (d) the same cells as enrichment
 
     # (a) cavity volume per receptor, quadruplex against the non-quadruplex decoy
     probe = rows(os.path.join(RDOCK, "phase3_rdock_cavity_probe.csv"))
@@ -123,13 +130,16 @@ def fig_rdock():
             ax1.annotate("none", (i, 40), ha="center", va="bottom",
                          fontsize=7, color=META)
     ax1.set_xticks(range(len(order)))
-    ax1.set_xticklabels(["%s\n%s" % (p_, "decoy" if t.startswith("non-G4") else t)
-                         for p_, t in zip(order, tgt)], fontsize=7)
+    # one line, slanted: seven two-line labels in half a page width put "TERRA"
+    # straight against "TERRA" on the row above the axis
+    ax1.set_xticklabels(["%s  %s" % ("decoy" if t.startswith("non-G4") else t, p_)
+                         for p_, t in zip(order, tgt)], fontsize=7,
+                        rotation=35, ha="right", rotation_mode="anchor")
     ax1.set_ylabel("detected cavity volume (Å$^3$)")
     ax1.set_title("No cavity on %d of %d quadruplexes"
                   % (nzero, sum(1 for q in isq if q)))
     ax1.set_ylim(0, max(vals) * 1.18 if vals else 1.0)
-    panel_letter(ax1, "a")
+    panel_letter(ax1, "a", dx=-0.26)
 
     # (b) AUROC per cell: rDock beside the Vina-family cell on the same receptor
     def gate_points(gr, gv):
@@ -199,13 +209,20 @@ def fig_rdock():
                      zorder=3, markeredgecolor="white", markeredgewidth=0.5)
     ax2.axhline(0.5, color=META, lw=0.7, ls=":")
     ax2.set_xticks(range(len(keys)))
-    ax2.set_xticklabels([CELL_LABEL.get(k, k) + ("\n(decoy)" if k.endswith("1csl")
-                                                 else "") for k in keys], fontsize=7)
-    ax2.set_ylabel("AUROC (ROBIN hit vs non-hit)")
-    cells = [r for r in gate_r if not is_repeat(r["job_id"])]
+    ax2.set_xticklabels([CELL_LABEL.get(k, k) + ("*" if k.endswith("1csl") else "")
+                         for k in keys], fontsize=7)
+    if any(k.endswith("1csl") for k in keys):
+        ax2.set_xlabel("* non-quadruplex decoy receptor", fontsize=7, color=META)
+    ax2.set_ylabel("AUROC, ROBIN hit vs non-hit\n(dotted line, 0.5 = chance)")
+    # Gate cells only: a decoy cell is scored against a receptor that is not a
+    # quadruplex, so it was never a candidate to clear the gate, and a repeat is
+    # not a cell of its own.  Counting either here would understate the pass.
+    cells = [r for r in gate_r
+             if not is_repeat(r["job_id"]) and r.get("role") == "gate"]
     npass = sum(1 for r in cells if r.get("gate") == "PASS")
-    ax2.set_title("%d of %d rDock cells clears its threshold"
-                  % (npass, len(cells)) if npass else "No cell reaches its threshold")
+    ax2.set_title("%d of %d rDock gate cells clears its threshold"
+                  % (npass, len(cells)) if npass
+                  else "No gate cell reaches its threshold")
     ax2.legend(handles=[
         Line2D([], [], marker="o", color=RED, ls="none", ms=5, label="rDock"),
         Line2D([], [], marker="s", color=BLUE, ls="none", ms=5, label="Vina family"),
@@ -220,9 +237,9 @@ def fig_rdock():
         Line2D([], [], marker="D", color=RED, ls="none", ms=5,
                markerfacecolor="none", markeredgewidth=1.1,
                label="same cell, 50 runs/ligand"),
-    ], loc="upper left", fontsize=7, ncol=2, handlelength=1.4, columnspacing=1.0)
-    ax2.set_ylim(0.25, 0.95)
-    panel_letter(ax2, "b")
+    ], loc="upper left", fontsize=7, ncol=3, handlelength=1.2, columnspacing=0.8)
+    ax2.set_ylim(0.25, 1.06)
+    panel_letter(ax2, "c", dx=-0.14)
 
     # (c) the same cells as enrichment over their own base rate
     for k, prog, a, lo, hi, nlo, nhi, thr, lift, lthr, g in pts:
@@ -243,14 +260,15 @@ def fig_rdock():
     if _lv:
         ax3.set_ylim(min(_lv) - 0.03, max(_lv) + 0.03)
     ax3.set_xticks(range(len(keys)))
-    ax3.set_xticklabels([CELL_LABEL.get(k, k) for k in keys], fontsize=7)
-    ax3.set_xticklabels([CELL_LABEL.get(k, k) + ("\n(decoy)" if k.endswith("1csl")
-                                                 else "") for k in keys], fontsize=7)
-    ax3.set_ylabel("enrichment (AUPRC ÷ base rate;\n1.0 = no enrichment)")
+    ax3.set_xticklabels([CELL_LABEL.get(k, k) + ("*" if k.endswith("1csl") else "")
+                         for k in keys], fontsize=7)
+    if any(k.endswith("1csl") for k in keys):
+        ax3.set_xlabel("* non-quadruplex decoy receptor", fontsize=7, color=META)
+    ax3.set_ylabel("enrichment, AUPRC ÷ base rate\n(dotted line, 1.0 = no enrichment)")
     _lifts = [lv for _, _, _, _, _, _, _, _, lv, _, _ in pts if lv == lv]
     ax3.set_title("Enrichment spans %.2fx to %.2fx" % (min(_lifts), max(_lifts))
                   if _lifts else "Enrichment over the base rate")
-    panel_letter(ax3, "c")
+    panel_letter(ax3, "d", dx=-0.13)
 
     # (d) what each score agrees with
     labs, rr, rh, vh = [], [], [], []
@@ -280,11 +298,11 @@ def fig_rdock():
     ax4.legend(loc="upper left", fontsize=7, handlelength=1.2)
     lim = max([abs(v) for v in rr + rh + vh if v == v] + [0.5])
     ax4.set_ylim(-lim * 1.15, lim * 1.45)
-    panel_letter(ax4, "d")
+    panel_letter(ax4, "b", dx=-0.31)
 
     for ax in (ax1, ax2, ax3, ax4):
         ax.margins(x=0.06)
-    fig.tight_layout(h_pad=2.4, w_pad=2.8)
+    fig.tight_layout(h_pad=2.6, w_pad=2.8)
     p = os.path.join(PAN, "phase3_panel_rdock.png")
     fig.savefig(p)
     check_figure(fig, p, final_width_in=7.2, min_pt=7)

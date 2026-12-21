@@ -5,16 +5,18 @@ Run 2026-12-21. Pre-registered in `prereg.md`, which was committed before anythi
 provenance tag: `[VERIFIED]` computed in this phase, `[INHERITED]` taken from an earlier phase or
 a publication, `[INFERRED]` reasoned rather than measured.
 
-**Status: the pre-registered gate FAILED on every cell of the Vina arm (§1–§8), and on five of
-the six cells of the rDock arm added in the re-run (§9). The sixth, KRAS on the mutant 6T2G
-structure, PASSED, and is reported as a pass in §9.3 with its controls beside it.**
+**Status: the pre-registered gate FAILED on every cell of the Vina arm (§1–§8), and on four of
+the five gate cells of the rDock arm added in the re-run (§9). The fifth, KRAS on the mutant
+6T2G structure, PASSED, and is reported as a pass in §9.3 with its controls beside it.**
 
 In the words `prereg.md` §4 required in advance if the control came out this way: **heavy-atom
 count ranks the hits as well as the docking score does — on CKIT, to the fourth decimal place —
 so the docking contributed nothing.** On the primary cell the score is worse than that: it ranks
-ROBIN's TERRA hits *below* non-hits, below the permutation null at two-sided p = 0.0010. Swapping
-the receptor for a non-quadruplex RNA changes the ranking less than swapping one scoring function
-for the other does. Phases 4, 4b and 4c therefore do not run on docked-pose scores.
+ROBIN's TERRA hits *below* non-hits, below the permutation null at two-sided p = 0.0010. In the
+**Vina family**, swapping the receptor for a non-quadruplex RNA changes the ranking less than
+swapping one scoring function for the other does — under rDock the same swap changes the ranking
+a great deal and it still fails (§9.5), so that sentence is about Vina, not about docking.
+Phases 4, 4b and 4c do not run on docked-pose scores.
 
 **Pose geometry is a separate claim, and it partly survives.** 47 of 48 redocked poses land on
 the deposited ligand's own region, and on one receptor — the KRAS NMR complex 7X8M — `vina`
@@ -30,9 +32,14 @@ scores may not serve it at all.
 > **Re-run, 2026-12-21.** §§1–8 are the original run and are unchanged. §9–§11 add the three
 > pieces that were missing or newly asked for: the **rDock arm** the session context always
 > specified (§9), **pose geometry across a target's structures** (§10), and the **Phase 4b
-> region tags** under the pre-registered failure branch (§11). The gate verdict does not change;
-> it now covers two scoring-function families instead of one. `brief_notes.md` is the
-> plain-language version.
+> region tags** under the pre-registered failure branch (§11). The gate verdict now covers two
+> scoring-function families instead of one, and it is **no longer a clean sweep**: one rDock
+> cell clears the unchanged threshold (§9.3). Most of the re-run's own predictions did not
+> survive it either — **E-C1 contradicted** (§9.3), **E-C3 contradicted on two cells of three**
+> (§9.4), **E-C4 falsified** (§10), **E-C5 marginally exceeded** (§11), **E-C6's wording wrong
+> against its own table and corrected** (§9.2) — and one claim from §4 is narrowed to the Vina
+> family (§9.5). Every one is reported as it fell. `brief_notes.md` is the plain-language
+> version.
 
 Phase 3 as written in `README.md` reads the Phase 4x audit A2 table — per-target structural
 evidence grades E0–E3 — and docks only E1-or-better targets. **Audit A2 had never been run.**
@@ -307,6 +314,12 @@ TERRA cell and rank-correlate the score with the original — the hierarchy is u
 **Changing what you dock into perturbs the ranking less than changing the scoring function you
 score it with.** A score that moves more when you swap `vinardo` for `vina` than when you swap a
 G-quadruplex for something that is not one is a property of the ligands, not a recognition event.
+
+> **Scope correction, 2026-12-21 re-run.** Everything in this control is the **Vina family**.
+> The re-run ran the same decoy control under rDock and got ρ = −0.03 to 0.30 for the same
+> receptor swap, against 0.655–0.858 here: rDock's ranking **is** receptor-dependent. The
+> sentence above holds where it was measured and **does not generalise to docking as such**.
+> See §9.5.
 The AUROC gap between target and decoy is
 0.0045–0.0488 across the five pairs — inside or barely outside any reasonable noise band, each one
 smaller than the bootstrap CI on either cell it compares, and in every pair the decoy sits inside or
@@ -475,8 +488,13 @@ fails silently rather than loudly.**
 **After the re-run, two of these need a word added** (§9–§11):
 
 - The score consequence now rests on **two scoring-function families**, Vina and rDock, the
-  second of them parameterised for nucleic acids. The pre-registered branch that would have
-  narrowed the verdict to "Vina-family scoring" (E-C2) did not open.
+  second of them parameterised for nucleic acids. **E-C1 is contradicted and E-C2's branch is
+  open**: rDock clears the unchanged gate on KRAS/6T2G (§9.3), one gate cell of five. The verdict
+  therefore reads "docking as run here cannot rank these labels, with one named exception",
+  not "docking cannot rank these labels". The score ban in Phases 4, 4b and 4c stands as the
+  working rule, with that cell named as the single place a re-test would start — and with the
+  controls beside it in §9.3, which show heavy-atom count and ligand efficiency reaching the
+  same place on the same ligands.
 - "Contact geometry may still be used" stands, with a measured limit it did not have before:
   per-ligand placement **does not reproduce between two structures of the same target**
   (§10). A geometry hypothesis for Phase 4b must therefore name the single structure it came
@@ -521,9 +539,16 @@ documented defaults over each whole receptor gives: [VERIFIED]
 
 Raising `large-sphere-radius` through 5, 6 and 8 Å leaves 2M18 at zero, so this is not a
 threshold to nudge: the two-sphere method finds no enclosed volume on a convex quadruplex rod.
-**The single largest cavity in the set belongs to 1CSL, the non-quadruplex decoy** — consistent
-with these quadruplex surfaces not being pockets, and reported as a cavity observation, not as
-evidence about binding (E-C6).
+**1CSL, the only non-quadruplex receptor in the set, has a larger detected cavity than four of
+the six quadruplexes** — all three that have none at all are quadruplexes, and only CKIT's two
+structures exceed it. Consistent with these quadruplex surfaces not being pockets, and reported
+as a cavity observation, not as evidence about binding.
+
+> **E-C6 as worded is false, and is corrected here rather than quietly dropped.** C.2.1 wrote
+> "the only non-quadruplex receptor in the set has the **largest** detected cavity of all". The
+> table it was written under already showed 4WO2 at 1,695 Å³ against 1CSL's 1,031 Å³, so the
+> superlative was wrong when it was written. The claim the data support is the narrower one
+> above.
 
 Two consequences, both fixed in writing before the run (C.2.1):
 
@@ -536,25 +561,29 @@ Two consequences, both fixed in writing before the run (C.2.1):
   **deposited berberine**, `terra_3ibk` on the four guanines of its **terminal tetrad**. Those
   sites are *larger* than the blind ones (3,015 Å³ and 1,445 Å³), which if anything favours them.
 
-### 9.3 The gate under rDock: five cells of six fail, and one passes
+### 9.3 The gate under rDock: four gate cells of five fail, and one passes
 
 `-n 5` runs per ligand, rDock's documented virtual-screening setting (C.2.3; the cut from 50 was
 made on measured run time alone, before any score existed, and carries its own convergence cell).
 Ranking variable `rxdock.score`, best of the runs, declared before any output was read. [VERIFIED]
 
-| cell | cavity | n | base rate | AUROC (95% CI) | permutation null | lift | Phase 2 bar | **gate** |
-|---|---|---|---|---|---|---|---|---|
-| KRAS 6T2G | blind cavity | 236 | 0.364 | **0.6125** (0.537–0.688) | 0.432–0.565, p=0.006 | 1.367× | 0.5448 / 1.055× | **PASS** |
-| KRAS 6T2G, second seed | blind cavity | 236 | 0.364 | **0.5867** (0.507–0.662) | 0.434–0.562, p=0.025 | 1.354× | 0.5448 / 1.055× | **PASS** |
-| KRAS 7X8M | placed (deposited ligand) | 236 | 0.364 | **0.5352** (0.460–0.608) | 0.437–0.563, p=0.352 | 1.122× | 0.5448 / 1.055× | **FAIL** |
-| CKIT 2O3M | blind cavity | 218 | 0.312 | **0.4501** (0.369–0.536) | 0.432–0.569, p=0.255 | 1.023× | 0.6286 / 1.2715× | **FAIL** |
-| CKIT 4WO2 | blind cavity | 218 | 0.312 | **0.4661** (0.382–0.547) | 0.430–0.569, p=0.410 | 0.960× | 0.6286 / 1.2715× | **FAIL** |
-| TERRA 3IBK | placed (terminal tetrad) | 248 | 0.395 | **0.4595** (0.386–0.538) | 0.440–0.561, p=0.266 | 1.031× | 0.5396 / 1.0376× | **FAIL** |
-| TERRA 1CSL (decoy) | blind cavity | 248 | 0.395 | **0.5044** (0.428–0.579) | 0.442–0.564, p=0.900 | 1.052× | 0.5396 / 1.0376× | **FAIL** |
+**Five gate cells**, on three targets. The three **decoy-receptor controls** are cells too and are
+in the same CSV, but they are scored against a receptor that is not a quadruplex, so they are not
+gate cells and are reported in §9.5. Two further rows repeat a gate cell with one thing changed.
 
-Seven rows, six distinct cells: the cell that cleared the gate was run a second time
-with nothing changed but the random seed, on the precedent §3 set for the Vina gate
-cell. Both of its rows are shown, and neither is counted twice below.
+| cell | role | cavity | n | base rate | AUROC (95% CI) | permutation null | lift | Phase 2 bar | **gate** |
+|---|---|---|---|---|---|---|---|---|---|
+| KRAS 6T2G | gate | blind | 236 | 0.364 | **0.6125** (0.537–0.688) | 0.432–0.565, p=0.006 | 1.367× | 0.5448 / 1.055× | **PASS** |
+| KRAS 7X8M | gate | placed (deposited ligand) | 236 | 0.364 | **0.5352** (0.460–0.608) | 0.437–0.563, p=0.352 | 1.122× | 0.5448 / 1.055× | FAIL |
+| CKIT 2O3M | gate | blind | 218 | 0.312 | **0.4501** (0.369–0.536) | 0.432–0.569, p=0.255 | 1.023× | 0.6286 / 1.2715× | FAIL |
+| CKIT 4WO2 | gate | blind | 218 | 0.312 | **0.4661** (0.382–0.547) | 0.430–0.569, p=0.410 | 0.960× | 0.6286 / 1.2715× | FAIL |
+| TERRA 3IBK | gate | placed (terminal tetrad) | 248 | 0.395 | **0.4595** (0.386–0.538) | 0.440–0.561, p=0.266 | 1.031× | 0.5396 / 1.0376× | FAIL |
+| KRAS 6T2G | *repeat: 2nd seed* | blind | 236 | 0.364 | **0.5867** (0.507–0.662) | 0.434–0.562, p=0.025 | 1.354× | 0.5448 / 1.055× | **PASS** |
+| CKIT 2O3M | *repeat: 50 runs/ligand* | blind | 218 | 0.312 | 0.4862 (0.409–0.569) | 0.433–0.568, p=0.761 | 1.051× | 0.6286 / 1.2715× | FAIL |
+
+**E-C1 predicted AUROC 0.45–0.60 and lift 0.9–1.2× on every cell.** Four of the five gate cells
+land inside both bands; KRAS/6T2G lands outside both, at 0.6125 and 1.367×. So E-C1 is right
+about the shape of the arm and **wrong about its "every cell" claim**, and it is reported that way.
 
 **KRAS on 6T2G clears both halves of the threshold, and E-C2's branch is therefore open.**
 AUROC 0.6125 against the 0.5448 bar, lift 1.367× against 1.055×, two-sided permutation p = 0.006, and its
@@ -565,8 +594,8 @@ naming this cell.** It is reported as a pass.
 Five things belong beside it, and none of them is a re-decided gate — the threshold was fixed in
 §4 and is not raised now that a cell has cleared it:
 
-1. **It is one cell of six, scored with no correction for having scored six.** At six cells, one
-   nominal pass at p ≈ 0.006 is suggestive and is not on its own a result.
+1. **It is one gate cell of five, scored with no correction for having scored five.** At five
+   cells, one nominal pass at p ≈ 0.006 is suggestive and is not on its own a result.
 2. **§4's pre-registered heavy-atom control nearly reproduces it.** On the same 236 ligands,
    simply preferring *smaller* ligands gives AUROC 0.5826, and ligand efficiency — `rxdock.score`
    divided by heavy-atom count — gives **0.6188, higher than the docking score itself**. This is the
@@ -583,6 +612,11 @@ Five things belong beside it, and none of them is a re-decided gate — the thre
 5. **The same receptor under `vinardo` gives AUROC 0.5088 and fails.** Whatever 6T2G's cell is
    measuring, it is not a property of the structure that both programs can see.
 
+A sixth belongs with them and points the other way: **the cell is not reproduced by its decoy**
+(§9.5). Docking the same compounds into a non-quadruplex RNA gives 0.5177, 0.0948 below the real
+structure — the largest such gap anywhere in the phase, though still inside the error bar the
+phase set in advance.
+
 **The second seed passes too, and it weakens point 2, not point 1.** A second seed on this cell
 alone was queued the moment the pass appeared, as §3 did for the Vina gate cell. It gives AUROC
 0.5867 (0.507–0.662), lift 1.354×, two-sided p = 0.025 — **also a pass** — and the two seeds' score
@@ -592,16 +626,25 @@ score's 0.5867, which is no difference worth reading, and the post-hoc size-remo
 0.4789 (lift 1.002×) from seed 1's 0.5331. Across the two seeds, the reproducible part of this cell
 is the part that ligand size already accounts for. [VERIFIED, `tables/phase3_rdock_replicates.csv`]
 
-The other five cells:
+**C.2.3's promised convergence check, and what it costs to have cut the search.** The search was
+cut from 50 runs per ligand to 5 on measured run time, before any score existed; C.2.3 committed
+to running one cell both ways and reporting it. CKIT/2O3M at 50 runs: **AUROC 0.4862 against
+0.4501 at 5 runs, rank correlation ρ = 0.776.** Ten times the search is **not** the same ranking —
+it perturbs the order slightly more than changing the random seed does (ρ = 0.8525) — so `-n 5` is
+a real limitation and is named as one. It does not change this cell's verdict: 0.4862 against a
+0.6286 bar, lift 1.051× against 1.2715×, still inside its own null (p = 0.76). A 50-run arm would
+cost about 13 hours a cell and, on the one cell measured, would buy the same answer.
+[VERIFIED, `tables/phase3_rdock_replicates.csv`]
+
+The other four gate cells:
 
 - **KRAS/7X8M with its cavity placed on the published berberine site: AUROC 0.5352, lift 1.122×.** It
   clears the lift half of the gate and misses the AUROC half, and the gate needs both. It also
   sits inside its own permutation null (p = 0.3518). Putting the search exactly where the published
   ligand binds is the most favourable thing that can be done to a docking score here.
-- **The decoy out-scores the real receptor.** rDock on TERRA's non-quadruplex 1CSL reaches 0.5044
-  against 0.4595 on TERRA's own 3IBK — same ligands, same program, same settings.
 - CKIT fails on both of its structures, and 4WO2's lift (0.9601×) is **below** its own base rate.
-- Three of the five failing cells sit below their null's median and two above; none is
+- TERRA/3IBK fails at 0.4595 and is beaten by its own decoy (§9.5).
+- Three of the four failing gate cells sit below their null's median and one above; none is
   significantly displaced from it (p ≥ 0.25, two-sided).
 
 **And the sharpest number in the table is not a docking number at all.** On TERRA's 248 ligands,
@@ -627,6 +670,43 @@ differ in volume by fivefold, produce rankings that share at most a fifth of the
 (ρ ≤ 0.47) — and on CKIT they lean in **opposite** directions (ρ = −0.17). A quantity that two
 careful implementations of the same physics disagree about this much is not measuring the thing
 the labels record.
+
+### 9.5 The decoy receptor under rDock — and where §4's sharpest claim stops
+
+§4's Control 2 docked each target's ligands into **1CSL**, one of ROBIN's own non-quadruplex RNA
+targets, and found that swapping the receptor barely moved the Vina ranking. The same control,
+same ligands, same program and settings, under rDock: [VERIFIED, `tables/phase3_rdock_decoy.csv`]
+
+| pair | AUROC, quadruplex | AUROC, decoy | gap | ρ between the two score sets |
+|---|---|---|---|---|
+| KRAS, 6T2G vs 1CSL | **0.6125** | 0.5177 | **+0.0948** | **0.202** |
+| KRAS, 7X8M vs 1CSL | 0.5352 | 0.5177 | +0.0175 | 0.252 |
+| TERRA, 3IBK vs 1CSL | 0.4595 | 0.5044 | **−0.0449** | 0.102 |
+| CKIT, 2O3M vs 1CSL | 0.4501 | 0.5342 | **−0.0841** | 0.302 |
+| CKIT, 4WO2 vs 1CSL | 0.4661 | 0.5342 | **−0.0681** | −0.026 |
+| *Vina arm, for comparison:* KRAS 7X8M vs 1CSL | 0.4575 | 0.4087 | +0.0488 | **0.655** |
+| *Vina arm:* TERRA 2M18 vs 1CSL (`vina`) | 0.3428 | 0.3337 | +0.0091 | **0.858** |
+
+**In three of the five rDock pairs the decoy wins**, by up to 0.084 — a non-quadruplex RNA ranks
+these compounds better than the quadruplex they were screened against. Against that background,
+two more things follow, and they point opposite ways.
+
+**The cell that passed is not reproduced by its decoy.** KRAS/6T2G beats the non-quadruplex
+receptor by 0.0948 AUROC — about twice the largest gap anywhere in the Vina arm, and the only
+rDock pair where the quadruplex is clearly ahead — so whatever the pass is, docking the same
+compounds into something that is not a quadruplex does not produce it. **But by the convention §4
+itself used, that gap still does not clear the bar**: the bootstrap CI is 0.15 wide on each cell,
+so 0.0948 is 63% of it where the Vina gaps were 3–32%. Larger, in the right direction, and still
+inside the noise band the phase declared in advance. It is reported that way, not as a clean
+separation.
+
+**§4's sharpest sentence is a Vina-family property, not a property of docking.** That sentence —
+*changing what you dock into perturbs the ranking less than changing the function you score with*
+— rests on ρ = 0.655–0.858 between a quadruplex and a non-quadruplex receptor. Under rDock the
+same swap gives **ρ = −0.03 to 0.30** over five pairs. rDock's ranking **is** strongly
+receptor-dependent; it simply
+still fails to track the labels. The claim stands for the Vina family, where it was measured, and
+**must not be generalised to docking as such**. §4's wording is corrected to say so. [VERIFIED]
 
 ## 10. Pose geometry across a target's structures — E-C4 falsified
 

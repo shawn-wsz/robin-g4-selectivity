@@ -12,6 +12,7 @@ Writes to <phase3_dir>/tables/:
     phase3_pose_stability.csv      top-pose region agreement between structures
     phase3_region_occupancy.csv    region mix per cell, and hits vs non-hits
     phase3_rdock_replicates.csv    same cell, second seed and 50 runs per ligand
+    phase3_rdock_decoy.csv         quadruplex against the non-quadruplex decoy
 """
 import csv
 import os
@@ -45,6 +46,16 @@ REPLICATE_PAIRS = [
     ("kras_6t2g_rdock_blind_s1", "kras_6t2g_rdock_blind_s2", "random seed"),
     ("ckit_2o3m_rdock_blind_s1", "ckit_2o3m_rdock_blind_n50_s1",
      "runs per ligand, 5 -> 50"),
+]
+# Decoy pairs for the rDock arm, in the form section 4 used for the Vina arm:
+# the same ligands, the same program and settings, docked into 1CSL, one of
+# ROBIN's own non-quadruplex RNA targets.  (quadruplex cell, decoy cell)
+DECOY_PAIRS = [
+    ("kras_6t2g_rdock_blind_s1", "kras_1csl_rdock_blind_s1"),
+    ("kras_7x8m_rdock_ref_s1", "kras_1csl_rdock_blind_s1"),
+    ("terra_3ibk_rdock_face_s1", "terra_1csl_rdock_blind_s1"),
+    ("ckit_2o3m_rdock_blind_s1", "ckit_1csl_rdock_blind_s1"),
+    ("ckit_4wo2_rdock_blind_s1", "ckit_1csl_rdock_blind_s1"),
 ]
 # Phase 2's W-target unit name for each docked target.
 P2_UNIT = {"TERRA": "TERRA", "CKIT": "CKIT", "KRAS": "KRAS"}
@@ -249,6 +260,39 @@ def part_f_replicates(rdock):
     return out
 
 
+def part_g_decoy(rdock):
+    """Section 4's Control 2, applied to the rDock arm: the same ligands docked
+    into a non-quadruplex ROBIN RNA target.  Reports the AUROC gap and the rank
+    correlation between the two score sets, and -- because section 4 judged its
+    gaps against the width of the bootstrap CI -- that width, so the two arms
+    are read by one convention."""
+    out = []
+    for q, d in DECOY_PAIRS:
+        if q not in rdock or d not in rdock:
+            continue
+        qr, dr = rdock[q]["rows"], rdock[d]["rows"]
+        shared = sorted(set(qr) & set(dr))
+        if len(shared) < 10:
+            continue
+        a = [-qr[i][0] for i in shared]
+        b = [-dr[i][0] for i in shared]
+        y = [qr[i][1] for i in shared]
+        aq, ad = auroc(y, a), auroc(y, b)
+        cq, cd = boot_ci(y, a), boot_ci(y, b)
+        out.append({"target": rdock[q]["target"],
+                    "quadruplex_cell": q, "quadruplex_receptor": rdock[q]["receptor"],
+                    "decoy_cell": d, "decoy_receptor": rdock[d]["receptor"],
+                    "n_shared": len(shared),
+                    "auroc_quadruplex": round(aq, 4), "auroc_decoy": round(ad, 4),
+                    "gap": round(aq - ad, 4),
+                    "ci_width_quadruplex": round(cq[1] - cq[0], 4),
+                    "ci_width_decoy": round(cd[1] - cd[0], 4),
+                    "gap_exceeds_both_ci_widths":
+                        "yes" if (aq - ad) > max(cq[1] - cq[0], cd[1] - cd[0]) else "no",
+                    "rho_quadruplex_vs_decoy": round(spearman(a, b), 4)})
+    return out
+
+
 def read_regions(phase3_dir):
     """job_id -> ligand_id -> top_region, for every tagged cell."""
     tab = os.path.join(phase3_dir, "tables")
@@ -402,6 +446,12 @@ def main(phase3_dir, cells_csv):
         print("    repeat: %-30s changed %-22s rho=%s  AUROC %s -> %s"
               % (r["repeat_cell"], r["changed"], r.get("rho", "n/a"),
                  r.get("auroc_reference", "n/a"), r.get("auroc_repeat", "n/a")))
+    dec = part_g_decoy(rdock)
+    write(os.path.join(tab, "phase3_rdock_decoy.csv"), dec)
+    for r in dec:
+        print("    decoy: %-26s vs %-26s AUROC %.4f vs %.4f  gap %.4f  rho %.4f"
+              % (r["quadruplex_cell"], r["decoy_cell"], r["auroc_quadruplex"],
+                 r["auroc_decoy"], r["gap"], r["rho_quadruplex_vs_decoy"]))
     write(os.path.join(tab, "phase3_pose_stability.csv"), part_c_stability(regions))
     write(os.path.join(tab, "phase3_region_occupancy.csv"),
           part_d_occupancy(phase3_dir, regions, vina))
