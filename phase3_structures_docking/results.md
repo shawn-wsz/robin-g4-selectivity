@@ -168,12 +168,13 @@ not an addition to it.
 AUPRC lift exceeds that target's Phase 2 `W-target` ECFP4 cell **converted to this set's base
 rate** *and* its AUROC exceeds that cell's **seed maximum**, not its mean.
 
-`[VERIFIED]` **All six scored cells fail the gate.** `tables/phase3_gate.csv`,
+`[VERIFIED]` **All seven scored cells fail the gate.** `tables/phase3_gate.csv`,
 `tables/phase3_score_validation.csv`.
 
 | Cell | A2 | Receptor | Score fn | n | Base rate | AUROC [95% CI] | vs permuted null | AUPRC | Lift | Top 10% | Phase 2 AUROC seed max | Phase 2 lift converted | Gate |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | **TERRA (primary)** | E2 | 2M18 | vinardo | 248 | 0.3952 | **0.3563** [0.284, 0.428] | **below**, p=0.0010 | 0.3347 | **0.847×** | 20.0% | 0.5396 | 1.082× | **FAIL** |
+| TERRA, seed 2 | E2 | 2M18 | vinardo | 248 | 0.3952 | **0.3566** [0.287, 0.425] | **below**, p=0.0010 | 0.3117 | **0.789×** | 12.0% | 0.5396 | 1.082× | **FAIL** |
 | TERRA | E2 | 2M18 | vina | 248 | 0.3952 | **0.3428** [0.271, 0.413] | **below**, p=0.0010 | 0.3123 | **0.790×** | 20.0% | 0.5396 | 1.082× | **FAIL** |
 | TERRA | E2 | 3IBK | vinardo | 248 | 0.3952 | **0.3900** [0.318, 0.464] | **below**, p=0.0040 | 0.3376 | **0.854×** | 24.0% | 0.5396 | 1.082× | **FAIL** |
 | CKIT | E3 | 2O3M | vinardo | 218 | 0.3119 | 0.5407 [0.454, 0.623] | inside, p=0.32 | 0.3320 | 1.064× | 31.8% | 0.6286 | 1.365× | **FAIL** |
@@ -215,10 +216,11 @@ Read in order:
   deposited poses five times better than `vinardo` (§2), ranks very slightly *worse*: 0.3428
   against 0.3563.
 - `[VERIFIED, prediction scored]` `prereg.md` §4 pre-stated **lift 1.0–1.3× and AUROC 0.50–0.57**.
-  Observed: lift 0.790–1.065× — **below the bottom of the stated range on all three TERRA cells**,
-  inside it on CKIT and KRAS; AUROC 0.343–0.541 — **below the stated range on four of the five
-  cells**, with only CKIT's 0.5407 inside it. The prediction was right about the direction of the
-  verdict and **too generous about its size**; it is recorded as such, not as met.
+  Observed over the seven cells: lift 0.789–1.085× — **below the bottom of the stated range on all
+  four TERRA cells**, inside it on CKIT and both KRAS cells; AUROC 0.343–0.541 — **below the stated
+  range on five of the seven**, with only CKIT's 0.5407 and KRAS/6T2G's 0.5088 inside it. The
+  prediction was right about the direction of the verdict and **too generous about its size**; it
+  is recorded as such, not as met.
 
 ---
 
@@ -283,12 +285,20 @@ own 21 non-quadruplex RNA targets**, so these compounds were screened against it
 | KRAS, **vina**, 7X8M vs 1CSL | 0.4575 | 0.4087 | **0.0488** | **0.655** |
 | *for comparison:* vinardo vs vina, **both into 2M18** | 0.3563 | 0.3428 | 0.0135 | **0.562** |
 
-`[VERIFIED]` **The sharpest single result in this phase: changing the receptor from a
-G-quadruplex to a non-quadruplex RNA duplex perturbs the ranking *less* than changing the scoring
-function on the same receptor.** Swapping the receptor leaves ρ = 0.721 (`vinardo`) or 0.858
-(`vina`); swapping the scoring function on the same receptor leaves only ρ = 0.562. A score that
-moves more when you change the function than when you change what you are docking into is a
-property of the ligands, not a recognition event. The AUROC gap between target and decoy is
+`[VERIFIED]` **The sharpest single result in this phase.** Change one thing at a time on the
+TERRA cell and rank-correlate the score with the original — the hierarchy is unambiguous:
+
+| What changes | ρ with the original ranking |
+|---|---|
+| the random seed, nothing else | **0.880** |
+| the **receptor**, quadruplex → non-quadruplex RNA (`vinardo`) | 0.721 |
+| the **receptor**, quadruplex → non-quadruplex RNA (`vina`) | 0.858 |
+| the **scoring function**, same receptor | **0.562** |
+
+**Changing what you dock into perturbs the ranking less than changing the scoring function you
+score it with.** A score that moves more when you swap `vinardo` for `vina` than when you swap a
+G-quadruplex for something that is not one is a property of the ligands, not a recognition event.
+The AUROC gap between target and decoy is
 0.0045–0.0488 across the five pairs — inside or barely outside any reasonable noise band, each one
 smaller than the bootstrap CI on either cell it compares, and in every pair the decoy sits inside or
 below the null as well. KRAS shows the largest gap (0.0488) and CKIT the one case where the decoy
@@ -423,11 +433,13 @@ fails silently rather than loudly.**
   verdict. Compute was spent on the controls instead, which is where the pre-registration put the
   weight. The remaining cells are in `scripts/phase3_dock.py`'s job list, in priority order, for
   anyone who wants them.
-- `[VERIFIED]` **The seed-to-seed check is thin on the ranking side.** Redocking ran three seeds
-  on every complex and showed the search is reproducible (§2). The scored cells ran one seed each,
-  with the second and third TERRA seeds left at the end of the queue. The permutation null and the
-  bootstrap CI in §3 bound the sampling error of the *metric*; they do not bound the docking
-  program's own run-to-run variation on 248 ligands.
+- `[VERIFIED]` **Run-to-run variation is bounded on the gate cell and only there.** A second seed
+  on TERRA/2M18/`vinardo` gives AUROC 0.3566 against seed 1's 0.3563 — a difference of 0.0003 —
+  with ρ = 0.880 between the two rankings. So the verdict is not a seed artifact. But **the top of
+  the list is much less stable than the global metric**: top-decile precision is 0.200 on seed 1
+  and 0.120 on seed 2, both far below the 0.3952 base rate. The other scored cells ran one seed
+  each. The permutation null and the bootstrap CI in §3 bound the sampling error of the *metric*,
+  not the program's run-to-run variation.
 
 ---
 

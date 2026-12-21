@@ -4,4 +4,5 @@ kras_6t2g_vinardo_s1,KRAS,6T2G,"KRAS, second structure, K+ modelled",236,0.3644,
 kras_7x8m_vina_s1,KRAS,7X8M,"scope Amendment 2: KRAS scored, redocking-validated receptor",236,0.3644,0.4575,1.0655,0.5258,0.5448,0.1133,1.3486,1.0987,0,0,FAIL
 terra_2m18_vina_s1,TERRA,2M18,"gate, second scoring function",248,0.3952,0.3428,0.7904,0.5188,0.5396,0.1291,1.1273,1.0818,0,0,FAIL
 terra_2m18_vinardo_s1,TERRA,2M18,gate (pre-registered primary),248,0.3952,0.3563,0.847,0.5188,0.5396,0.1291,1.1273,1.0818,0,0,FAIL
+terra_2m18_vinardo_s2,TERRA,2M18,"gate, seed 2",248,0.3952,0.3566,0.7888,0.5188,0.5396,0.1291,1.1273,1.0818,0,0,FAIL
 terra_3ibk_vinardo_s1,TERRA,3IBK,multi-structure stability,248,0.3952,0.39,0.8543,0.5188,0.5396,0.1291,1.1273,1.0818,0,0,FAIL
