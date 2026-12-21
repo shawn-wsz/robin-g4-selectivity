@@ -21,8 +21,9 @@ import sys
 import time
 
 SHARD = 16          # ligands per shard, as in the Vina arm
-N_PROC = 4          # one rxcmd process per core
-N_RUNS = 50         # rDock's own default; fixed in Addendum C C.2
+N_PROC = 3          # one rxcmd process per core, one left for the Vina arm
+N_RUNS = 5          # rDock's documented virtual-screening setting; see C.2.3
+N_RUNS_CONVERGENCE = 50  # the one convergence cell, C.2.3
 SEED = 1
 SPHERE_PAD = 5.0    # radius = max heavy-atom distance from centroid + this
 SMALL_SPHERE = 1.5  # rDock documented defaults
@@ -48,6 +49,8 @@ JOBS = [
      "KRAS second structure, blind as pre-registered"),
     ("ckit_4wo2_rdock_blind_s1", "CKIT", "4WO2", "blind", None,
      "CKIT second structure, blind"),
+    ("ckit_2o3m_rdock_blind_n50_s1", "CKIT", "2O3M", "blind", None,
+     "convergence check: the same cell at 50 runs per ligand (C.2.3)"),
     ("ckit_1csl_rdock_blind_s1", "CKIT", "1CSL", "blind", None,
      "DECOY receptor control"),
     ("kras_1csl_rdock_blind_s1", "KRAS", "1CSL", "blind", None,
@@ -303,8 +306,9 @@ def main(phase3_dir, prefix, job_filter=None):
                 s = todo.pop(0)
                 stem = os.path.basename(s)[:-4]
                 out = os.path.join(odir, stem + ".sd")
+                nruns = (N_RUNS_CONVERGENCE if "_n50_" in job_id else N_RUNS)
                 cmd = [rxcmd(prefix), "dock", "-i", s, "-o", out,
-                       "-r", prm, "-p", "dock.json", "-n", str(N_RUNS),
+                       "-r", prm, "-p", "dock.json", "-n", str(nruns),
                        "-s", str(SEED)]
                 running.append((subprocess.Popen(
                     cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,

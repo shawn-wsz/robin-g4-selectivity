@@ -308,3 +308,22 @@ recorded before any ligand was docked: 3IBK 3,015 Å³, 7X8M 1,445 Å³, against
 the blind cells and 1,031 Å³ for the decoy. The site-placed cells therefore search a **larger**
 volume than the blind ones, which if anything works against them, and that direction is stated
 here rather than after the fact.
+
+### C.2.3 Number of GA runs cut to 5, on measured run time alone
+
+C.2 fixed `-n 50`, rDock's interactive default. Measured on the TERRA/3IBK cell, that is
+**12.5 minutes per ligand** on this container: 13 hours for one cell and about four days for the
+eight. The run was stopped and restarted at **`-n 5`, which is rDock's own documented setting
+for large-scale virtual screening**, applied to **every** cell. The Vina arm likewise ran at
+smina's own screening default (exhaustiveness 8), so both arms now sit at their programs'
+documented screening settings.
+
+**This change was made on run time alone. No rDock score of any kind had been written when it
+was made** — the first run was stopped before it produced a single cell's CSV, and the partial
+pose files were deleted.
+
+Because cutting the search could by itself cost ranking power, one extra cell is added as a
+**convergence check**: `ckit_2o3m_rdock_blind_n50_s1` repeats the CKIT cell at the original 50
+runs, and the Spearman correlation between the two rankings is reported with the gate. If the
+two disagree, every rDock number is reported as search-limited rather than score-limited, and
+said to be so.
