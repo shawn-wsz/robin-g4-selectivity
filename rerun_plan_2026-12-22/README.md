@@ -82,6 +82,50 @@ The docking and region-partition work stays on the board as the failure-modes pa
 report, where a well-validated negative with five independent checks is worth more than another
 positive number. It comes off the critical path.
 
+## 3b. On data limitation, augmentation, and the label the project never used
+
+Raised 2026-12-22, after a mentor suggested data augmentation.
+
+**Sample size is not the cap.** The complete-case set is 19,190 compounds with 759 quadruplex
+hits, and the sign that volume is not the constraint is that ECFP4, 207 named descriptors and a
+31.8k-parameter graph network all land within 0.02 AUROC of one another [VERIFIED, Phase 2]. If
+rows were the limit, the high-capacity model would be the one hurt and the low-capacity one would
+lead; they tie instead, which is a signal ceiling. Augmentation also has no purchase here
+specifically, because SMILES enumeration helps sequence models and none of these is one, and there
+is no unlabelled pool to exploit since ROBIN screened the whole library.
+
+**Label resolution is the cap, and part of it was self-inflicted.** ROBIN ships a continuous
+Z-score for every compound against every target, in `SMM_full_results/SMM_Zscore_CV.csv`: 36
+`<target>_Z_final` columns over 24,572 rows, all 15 quadruplex targets present, 337,458 quadruplex
+measurements with 13,000 to 15,600 distinct values per target [VERIFIED, `scope_zscore_check.py`].
+Every phase so far trained on a binary threshold applied to that. Using the Z directly is not
+augmentation and invents nothing — it is the measurement the screen actually reported.
+
+It matters most on the axis that has been stuck. Within-fold discrimination is currently a
+discordant-pair *binary*, which throws away every compound that is a non-hit on both targets and
+leaves 94 to 222 usable compounds per RNA–RNA pair [VERIFIED, Phase 2]. On the Z scale the target
+becomes ΔZ for every compound screened against both, which is thousands per pair. Whether that
+signal survives the assay's noise is unknown and is the pre-registered question, not an assumption.
+
+**The first thing de-thresholding bought was a negative, and it is worth a panel.** The obvious
+objection to Phase 5b — that the three published G4 ligands were threshold casualties — is false.
+Against a pooled quadruplex median of −0.034 and a 99th percentile of 2.54, berberine's best target
+is Z = 0.32 (84th percentile) and its KRAS value is the library median; CX-5461's best is 1.30
+(97th) with everything else at or below the 70th; and mitoxantrone sits in the **bottom decile on
+ten of its eleven targets**, four of them in the bottom 1 % [VERIFIED, `scope_zscore_anchors.csv`].
+These are not near misses. On the continuous measurement the published ligands are unremarkable,
+which closes that objection with a number rather than an argument. Mitoxantrone reading as
+depleted almost everywhere is also flagged as a probable assay artefact in a deeply coloured
+compound, and goes in the limitations.
+
+**The counterfactual probe** is the other half of the question, and it is a probe of the model
+rather than evidence about reality. Matched variants of real hits that break planarity while
+holding heavy-atom count constant, scored by the fitted model to test whether its planarity curve
+responds in the direction the mechanism claims. Three constraints: every variant is checked against
+the project's 0.4 Tanimoto applicability gate before its prediction is read, the probe runs in both
+directions rather than only breaking hits, and the write-up says it produces predictions and not
+measurements, for which published ligand series with measured affinities are the only source.
+
 ## 4. Three weeks, three items
 
 **Week 1 — the model. The only part that must happen.**
@@ -93,6 +137,13 @@ optional bet, pre-registered with its own threshold: GFN2-xTB electronic descrip
 quantities that govern π-stacking, which is an overnight job locally. The bet is declared a bet
 because the existing 12-term 3D geometry block already underperformed the 2D descriptors at 0.597
 against 0.6653 [VERIFIED], so 3D is not assumed to help.
+
+Two items from §3b join the same week, both cheap. **Refit on the continuous Z** rather than the
+binary hit, as a ranking target on the fold axis and as ΔZ on the within-fold axis, with the
+binary fit kept beside it so the comparison is visible; the threshold is that Z must beat the
+binary by more than the seed spread, and the failure branch is that the thresholding was costing
+nothing and the binary stands. And the **counterfactual planarity probe**, run after the model is
+fitted and reported as a probe of the model.
 
 **Week 2 — the comparison.** GerNA-Bind and SMRTnet on the same compounds and the same scaffold
 splits, each turned from a binding predictor into a preference predictor by scoring both members
