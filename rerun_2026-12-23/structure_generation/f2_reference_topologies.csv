@@ -149,3 +149,91 @@ pdb_id,n_tetrads,directions,topology_class,onz,loop_types,n_loops,status
 6AC7,3,hybrid|hybrid,hybrid,,lateral-|lateral+|propeller-,3,ok
 6GZN,2,antiparallel,antiparallel,,lateral-|diagonal|lateral+,3,ok
 7OQT,2,antiparallel,antiparallel,,lateral-|diagonal|lateral+,3,ok
+8KF9,3,hybrid|parallel,hybrid,,diagonal|propeller-|lateral-,3,ok
+8KFL,3,hybrid|parallel,hybrid,,diagonal|propeller-|lateral-,3,ok
+9YYP,4,hybrid|parallel|parallel|hybrid|parallel|parallel,hybrid,Oh+,propeller-|propeller-|propeller-|propeller-|propeller+|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller+|propeller-|propeller-|propeller-,16,ok
+4U5M,4,parallel|parallel|hybrid,hybrid,,propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-,7,ok
+6MC2,0,,no quadruplex found,,,0,ok
+6MC3,0,,no quadruplex found,,,0,ok
+7V6V,3,parallel|parallel,parallel,Op+,propeller-,1,ok
+8UTG,4,parallel|parallel,parallel,,propeller-|propeller-|propeller-|propeller-|propeller-|propeller-,6,ok
+8TWH,6,parallel|parallel|parallel|parallel|parallel|parallel|parallel|parallel|parallel|parallel|parallel|parallel|parallel|parallel|parallel|parallel|parallel|parallel|parallel|parallel,parallel,,propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-,30,ok
+2KF8,2,antiparallel,antiparallel,,lateral-|diagonal|lateral+,3,ok
+6FTU,4,antiparallel|antiparallel|antiparallel|antiparallel|antiparallel|antiparallel|antiparallel|antiparallel|antiparallel|antiparallel|antiparallel|antiparallel|antiparallel|antiparallel|antiparallel|antiparallel|antiparallel|antiparallel|antiparallel|antiparallel|antiparallel,antiparallel,,lateral+|diagonal|lateral-|lateral+|diagonal|lateral-|lateral+|diagonal|lateral-|lateral+|diagonal|lateral-|lateral+|diagonal|lateral-|lateral+|diagonal|lateral-|lateral+|lateral-,20,ok
+7W0X,3,antiparallel|antiparallel,antiparallel,Oa*,,0,ok
+5OPH,4,antiparallel|antiparallel|antiparallel,antiparallel,,lateral-|lateral+|lateral-,3,ok
+1K2L,0,,no quadruplex found,,,0,ok
+2AVJ,4,antiparallel|antiparallel|antiparallel|antiparallel|antiparallel|antiparallel|antiparallel|antiparallel|antiparallel,antiparallel,Na*,lateral-|lateral-|lateral+|lateral-|lateral-|lateral+,6,ok
+6N4G,0,,no quadruplex found,,,0,ok
+6LNZ,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-,3,ok
+6GH0,2,antiparallel,antiparallel,,lateral-|lateral+|lateral-,3,ok
+6M05,2,hybrid,hybrid,,lateral-|lateral-,2,ok
+9WNM,3,hybrid|hybrid,hybrid,,lateral-|lateral+|propeller-,3,ok
+5YEY,3,antiparallel|antiparallel,antiparallel,,lateral+|lateral-|lateral+,3,ok
+2KF7,2,antiparallel,antiparallel,,lateral-|diagonal|lateral+,3,ok
+2KPR,3,hybrid|parallel,hybrid,,lateral-|lateral-|propeller-,3,ok
+6JJ0,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-,3,ok
+7KBW,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-,3,ok
+7KBX,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-,3,ok
+7NWD,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-,3,ok
+3IBK,3,parallel|parallel,parallel,Op+,propeller-|propeller-,2,ok
+8ABD,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-|lateral-,4,ok
+3UYH,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-,3,ok
+6GZ6,4,hybrid|parallel|hybrid,hybrid,Oh+,propeller-|propeller-|propeller-|propeller-|propeller+|propeller-|propeller-|propeller-|propeller-,9,ok
+6JJG,4,antiparallel|parallel|parallel,hybrid,,lateral-|propeller-|lateral-|propeller-,4,ok
+6KXZ,0,,no quadruplex found,,,0,ok
+7X7G,6,parallel|hybrid|hybrid|parallel|parallel,hybrid,,propeller-|propeller-|propeller-|propeller-|propeller-|propeller-,6,ok
+7XDH,6,parallel|hybrid|hybrid|parallel|parallel|parallel|hybrid|hybrid|parallel|parallel,hybrid,,propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-|propeller-,12,ok
+7XH9,6,parallel|hybrid|hybrid|parallel|parallel,hybrid,,propeller-|propeller-|propeller-|propeller-|propeller-|propeller-,6,ok
+8X1V,3,parallel|parallel,parallel,Op+,propeller-|propeller-,2,ok
+9TNQ,3,hybrid|hybrid,hybrid,,lateral-|lateral+|propeller-,3,ok
+9TNR,3,hybrid|hybrid,hybrid,,lateral-|lateral+|propeller-,3,ok
+1C38,2,antiparallel,antiparallel,,lateral+|lateral-|lateral+,3,ok
+6MC4,0,,no quadruplex found,,,0,ok
+6K3Y,2,parallel,parallel,,propeller-|propeller-|propeller-,3,ok
+8Q4O,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-,3,ok
+9WHV,2,parallel,parallel,Op+,,0,ok
+4DA3,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-,3,ok
+4DAQ,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-,3,ok
+7ALU,3,hybrid|hybrid,hybrid,,lateral-|lateral+|propeller-,3,ok
+8R4E,3,hybrid|hybrid,hybrid,,lateral+|propeller-|propeller-,3,ok
+22QK,2,antiparallel,antiparallel,,lateral+|lateral-|lateral+,3,ok
+6JKN,3,antiparallel|antiparallel,antiparallel,,lateral-|lateral+|lateral-,3,ok
+2RQJ,4,parallel|parallel,parallel,,propeller-|propeller-|propeller-|propeller-|propeller-|propeller-,6,ok
+7PNG,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-|lateral-,4,ok
+8ABN,2,antiparallel,antiparallel,,lateral+|lateral-|lateral+,3,ok
+8R6H,3,hybrid|hybrid,hybrid,,lateral-|lateral+|propeller-,3,ok
+6A7Y,3,hybrid|parallel,hybrid,,lateral-|lateral-,2,ok
+7Q48,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-,3,ok
+7Q6L,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-,3,ok
+7QA2,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-,3,ok
+5J05,3,antiparallel|antiparallel,antiparallel,,lateral+|diagonal|lateral-,3,ok
+3EUI,4,antiparallel|antiparallel|antiparallel|antiparallel|antiparallel|antiparallel,antiparallel,,diagonal|diagonal|diagonal|diagonal,4,ok
+2MB3,3,hybrid|hybrid,hybrid,,propeller-|lateral-|lateral+,3,ok
+8ZVE,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-,3,ok
+9JO0,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-,3,ok
+9KG4,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-,3,ok
+6ZL2,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-,3,ok
+6ZL9,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-,3,ok
+6ZTE,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-|diagonal,4,ok
+9IMY,3,hybrid|hybrid,hybrid,,propeller-|diagonal|lateral+,3,ok
+8P6B,3,antiparallel|antiparallel,antiparallel,,lateral-|lateral+|lateral-,3,ok
+7N7D,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-,3,ok
+7N7E,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-,3,ok
+5MJX,2,antiparallel,antiparallel,,lateral+|lateral-|lateral+,3,ok
+6O2L,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-,3,ok
+7CV3,3,hybrid|hybrid,hybrid,,propeller-|lateral-|lateral+,3,ok
+7CV4,2,antiparallel,antiparallel,,lateral+|lateral-|lateral+,3,ok
+7CSK,0,,no quadruplex found,,,0,ok
+7PNE,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-|lateral-,4,ok
+4WO3,6,parallel|parallel|parallel|parallel,parallel,Mp+,propeller-|propeller-|lateral-|propeller+|propeller-|propeller-|lateral-|propeller+,8,ok
+5I2V,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-,3,ok
+5LIG,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-,3,ok
+9JI9,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-,3,ok
+3TVB,0,,no quadruplex found,,,0,ok
+4G0F,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-,3,ok
+6V0L,3,hybrid|parallel,hybrid,Mh+,propeller-|propeller-|propeller-|propeller+,4,ok
+7PNL,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-,3,ok
+7Z9L,3,antiparallel|antiparallel,antiparallel,,lateral+|lateral-|lateral+,3,ok
+6YY4,3,parallel|parallel,parallel,,propeller-|propeller-|propeller-,3,ok
+5J6U,4,antiparallel|antiparallel|antiparallel,antiparallel,,lateral-|diagonal|lateral+,3,ok

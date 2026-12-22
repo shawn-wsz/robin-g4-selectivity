@@ -24,7 +24,7 @@ for pass in $(seq 1 "$PASSES"); do
   missing=0
   for t in CKIT:ckit:218 KRAS:kras:236 TERRA:terra:248; do
     low=$(echo "$t" | cut -d: -f2); want=$(echo "$t" | cut -d: -f3)
-    for d in 2gdi:blind 2qwy:ref 3q50:ref 4plx:ref; do
+    for d in 2gdi:ref 2qwy:ref 3q50:ref 4plx:ref; do
       dd=$(echo "$d" | cut -d: -f1); mm=$(echo "$d" | cut -d: -f2)
       f="phase3_structures_docking/rdock/phase3_rdock_${low}_${dd}_rdock_${mm}_s1.csv"
       got=0; [ -f "$f" ] && got=$(( $(wc -l < "$f") - 1 ))

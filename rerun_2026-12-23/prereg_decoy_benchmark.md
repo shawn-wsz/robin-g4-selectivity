@@ -219,3 +219,50 @@ Three consequences, fixed now:
 
 This weakens the benchmark relative to §2's design and it is better than reporting a win rate whose
 cells were searched unequally without saying so.
+
+---
+
+# Amendment 3 — widening to eight targets, 2026-12-23
+
+**Written before any extension cell was run, and before any benchmark win rate had been
+computed.** Only the three pre-registered targets' cells existed at this point and none had been
+analysed.
+
+§2 narrowed plan v5 §2's *"N decoy receptors against all 15 real targets"* to three targets for
+time. Amendment 2's move to site-placed cavities made cells cost about a minute rather than the
+budgeted 4.9 core-hours, so the width is affordable and is restored in part.
+
+**Five more ROBIN quadruplex targets join, one deposited receptor each, all graded E2 by the
+Phase 4x audit:**
+
+| target | receptor | blind cavities | volume Å³ | mode |
+|---|---|---|---|---|
+| NRAS | 7SXP | 2 | 347.5 | blind |
+| VEGF | 2M27 | 2 | 547.875 | blind |
+| BCL2 | 6ZX6 | 5 | 1135.5 | blind |
+| MYC_Pu22 | 6YY4 | 3 | 435.5 | blind |
+| MYB | 1MYQ | **0** | 0.0 | **tetrad-face**, the declared site placement Phase 3 used for TERRA 3IBK |
+
+Modes follow §4's existing rule — blind where detection returns a cavity — applied to receptors
+the probe had not seen, and the probe was run before the job list was built. 1MYQ carries no
+deposited ligand, so its fallback is the terminal tetrad face from the committed finder rather
+than a reference ligand.
+
+**Two caveats carried from the Phase 3 receptor table, which travel with every number these two
+produce:** 6YY4 is a close variant by sequence and **is not a MYC construct**, and 1MYQ is a
+(GGA)₄ repeat quadruplex and **is not a MYB construct**. They are receptors of the right fold
+class for the right gene's neighbourhood, not of the screened sequence, and the benchmark asks
+whether scoring separates quadruplex receptors from non-quadruplex ones, which is a question they
+can still answer. They are reported as a declared sub-stratum and excluded from any win rate
+quoted as construct-exact.
+
+**New totals.** 8 targets, 10 real receptors (the 5 pre-registered plus these 5), 5 decoys, so up
+to **50 comparisons** against the 25 in §2. Ligand sets are each target's own Phase 3 set — every
+ROBIN hit plus 150 non-hits at seed 0 — and the hit counts reproduce Phase 2's table exactly
+(NRAS 92, VEGF 97, BCL2 79, MYC_Pu22 59, MYB 70).
+
+**The primary analysis is still §2's 25 comparisons on the three pre-registered targets.** The
+extension is reported as a declared secondary with its own win rate and interval, and if the two
+disagree the pre-registered three-target figure is the one that carries the claim. Widening after
+seeing that cells were cheap is a scope change, not a result-driven one, and it is recorded here
+so that it cannot be mistaken for the latter.
