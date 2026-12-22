@@ -25,6 +25,19 @@ The primary and mode-matched readings **agree**, so Amendment 2's tie-break — 
 mode-matched figure where they disagree — is not invoked. The pooled figure is shown as the less
 controlled number, per that amendment.
 
+## No individual gap is a result, and now that is measured rather than asserted
+
+The prereg's rule — report the win rate, never an individual gap — was a methodological choice. It
+is now a measurement:
+
+> **0 of 40 comparisons have a gap larger than either of its own cells' bootstrap CI widths.**
+
+Not one. `RUN_CORRECTIONS.md` established this for the five committed Phase 3 rows, all of which
+carry `gap_exceeds_both_ci_widths = no` with gaps of 0.0175 to 0.0948 against intervals near 0.15.
+It now holds across the whole benchmark, the extension included. Every sign flip in the table below
+is a sign flip inside noise, and anyone quoting one of them as a finding — in either direction —
+is quoting noise.
+
 ## The statistic that explains the win rate
 
 A win rate at 0.5 has two possible mechanisms: real and decoy receptors are *equally informative*, or
