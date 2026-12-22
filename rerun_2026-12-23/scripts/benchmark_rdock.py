@@ -26,7 +26,7 @@ NEW_PROBE = [("2GDI", "non-G4 decoy"), ("2QWY", "non-G4 decoy"),
 # per prereg_decoy_benchmark.md Amendment 1: blind where blind detection returns a cavity,
 # declared site placement on the deposited cognate ligand where it returns none. That is the
 # same rule Phase 3 applied to KRAS 7X8M, whose cavity was placed on deposited berberine.
-DECOYS = [("2gdi", "2GDI", "blind", None),          # 7 cavities, 2990.88 A^3
+DECOYS = [("2gdi", "2GDI", "reference", "TPP"),      # 7 cavities, 2990.88 A^3 -- see Amendment 2
           ("2qwy", "2QWY", "reference", "SAM"),     # 0 cavities -> deposited SAM
           ("3q50", "3Q50", "reference", "PRF"),     # 0 cavities -> deposited preQ1
           ("4plx", "4PLX", "reference", "A23")]     # 0 cavities -> deposited A23
@@ -41,7 +41,29 @@ for tlow, TGT in TARGETS:
             f"DECOY receptor, benchmark: {TGT} ligand set into {DPDB} ({MODE}), "
             f"prereg_decoy_benchmark.md section 2"))
 
+SHARD_TIMEOUT = int(os.environ.get("SHARD_TIMEOUT", "1500"))
+
+
+def _with_timeout(orig):
+    """Prefix every rxcmd command with coreutils timeout.
+
+    rxcmd 0.1.0 can hang indefinitely on a single ligand in a large multi-cavity blind search
+    (CKIT L00068 into 2GDI ran 35 min against ~30 s for its shard-mates). The committed driver
+    waits on its children, so one hang stalls the queue. A shard killed by timeout writes no
+    .done and is retried by the next pass; a shard that hangs every pass loses its ligands, and
+    they are reported as unscored rather than silently dropped.
+    """
+    def wrapped(cmd, *a, **kw):
+        if isinstance(cmd, list) and cmd and cmd[0].endswith("rxcmd"):
+            cmd = ["timeout", "-s", "KILL", str(SHARD_TIMEOUT)] + cmd
+        return orig(cmd, *a, **kw)
+    return wrapped
+
+
 if __name__ == "__main__":
+    import subprocess as _sp
+    _sp.Popen = _with_timeout(_sp.Popen)
+    R.subprocess.Popen = _sp.Popen
     if len(sys.argv) < 3:
         raise SystemExit(__doc__)
     phase3_dir, prefix = sys.argv[1], sys.argv[2]

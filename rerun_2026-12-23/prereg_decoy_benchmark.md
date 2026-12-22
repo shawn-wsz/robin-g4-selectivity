@@ -163,3 +163,59 @@ the only non-quadruplex, non-pocket receptor in the set.
 
 **Cavity mode travels with every number**, so a blind cell is never silently compared with a
 site-placed one, per Phase 3's own convention.
+
+---
+
+# Amendment 2 — 2GDI's cavity mode and a shard timeout, 2026-12-23
+
+**Written after a technical failure and before any benchmark AUROC was read.** Nothing here was
+decided from a score; the two scores quoted below are reproductions of committed Phase 3 numbers,
+used as the toolchain check.
+
+## The failure
+
+Blind docking into 2GDI hangs. CKIT ligand **L00068** (28 heavy atoms, 8 rotatable bonds,
+MW 399.5 — an unremarkable molecule, and one that docked without incident into 2O3M in Phase 3)
+ran for **35 minutes against roughly 30 seconds for its shard-mates** and never finished. The
+committed driver waits on its children, so one hang stalls the whole queue. 2GDI's blind cavity is
+the outlier of the set at **7 cavities and 2,990.88 Å³**, roughly three times 1CSL's single
+1,031.25 Å³, and that is the search space the hang occurred in.
+
+## Two changes
+
+**1. 2GDI moves from blind to reference mode, on its deposited TPP**, which is the rule already
+applied to 2QWY, 3Q50 and 4PLX, and to KRAS 7X8M in Phase 3. Its cavity becomes **1 cavity at
+1,279.75 Å³** and the CKIT cell completes in 1.2 minutes. The decoy set therefore has **one blind
+cell (1CSL) and four site-placed**, and the reason is recorded here as mechanical, not chosen.
+
+**2. Every rxcmd invocation is wrapped in a hard 25-minute timeout.** A shard killed by timeout
+writes no `.done` and the next pass retries it; a shard that hangs on every pass loses its ligands,
+and those ligands are **reported as unscored rather than silently dropped**. Phase 3's driver had
+no such guard, which is why this stalled rather than failed.
+
+## Toolchain check, which the move made possible
+
+Recomputing AUROC on the committed cells with this analysis path reproduces Phase 3 exactly:
+**CKIT into 1CSL 0.5342** and **CKIT into 2O3M 0.4501**, both matching `phase3_rdock_decoy.csv` to
+four decimals. Together with the cavity probe reproducing all seven committed volumes, the rDock
+arm is verified end to end on this machine.
+
+## The cost, stated rather than buried
+
+**Cavity mode changes the search effort by more than an order of magnitude.** A site-placed cavity
+is a single small sphere and costs ~1 minute a cell; a blind multi-cavity search costs tens of
+minutes. So the benchmark now compares cells that did not receive equal search, and the real
+stratum is itself mixed — 2O3M, 4WO2 and 6T2G blind, 3IBK and 7X8M site-placed.
+
+Three consequences, fixed now:
+
+1. **Cavity mode is a column on every row of the result table**, per Phase 3's convention and §4.
+2. The win rate is reported **additionally split by mode-matched comparisons** — blind-vs-blind and
+   site-placed-vs-site-placed — so a result driven by unequal search is visible. With one blind
+   decoy and two site-placed real receptors the mode-matched subsets are small, and their counts
+   are reported with them.
+3. **If the mode-matched and pooled win rates disagree, the mode-matched reading is the one
+   reported**, and the pooled figure is shown beside it as the less controlled number.
+
+This weakens the benchmark relative to §2's design and it is better than reporting a win rate whose
+cells were searched unequally without saying so.

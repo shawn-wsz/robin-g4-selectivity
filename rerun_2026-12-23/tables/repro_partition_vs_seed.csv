@@ -1,0 +1,7 @@
+task,representation,n,n_pos,n_partitions,partition_mean,partition_min,partition_max,partition_sd,partition_spread,seed_mean,seed_min,seed_max,seed_spread
+F-RNA-primary,desc,438,143,50,0.6467,0.6003,0.6731,0.0158,0.0728,0.6173,0.5954,0.6355,0.0401
+F-RNA-primary,ecfp,438,143,50,0.6575,0.6309,0.6863,0.0129,0.0554,0.6633,0.6522,0.679,0.0268
+F-RNA-primary,geom3d,438,143,50,0.5548,0.509,0.597,0.0187,0.088,0.5936,0.5839,0.6101,0.0262
+F-RNA-vs-silent,desc,19035,604,10,0.6874,0.6792,0.6925,0.0038,0.0133,0.6847,0.6729,0.6969,0.024
+F-RNA-vs-silent,ecfp,19035,604,10,0.6971,0.6886,0.71,0.007,0.0214,0.7067,0.6976,0.7158,0.0183
+F-RNA-vs-silent,geom3d,19032,604,10,0.5343,0.5218,0.5448,0.0071,0.023,0.5547,0.5368,0.5665,0.0297
