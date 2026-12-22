@@ -71,7 +71,7 @@ Retention % = (AUROC − 0.5) / (AUROC_`desc+intensive` − 0.5) × 100.
 | `intensive` only, 17 terms | 0.6281 | 61.8 % | 0.7014 | **106.5 %** |
 | **size-only**, heavy-atom count | 0.5249 | **12.0 %** | 0.4161 | **−44.4 %** |
 | **permutation null** | 0.4832 | −8.1 % | 0.4732 | −14.2 % |
-| receptor one-hot | *see §3* | | *long form only* | |
+| **receptor one-hot** | *long form only, §3* | **39.0 %** | *long form only* | |
 | leave-one-target-out | *see §4* | | | |
 
 **The permutation null validates the scale**, which the prereg made a precondition: 0.4832 and
@@ -84,15 +84,53 @@ matching worked: the cell was constructed so that molecular size cannot discrimi
 discriminates *backwards*. Phase 4's embarrassment — heavy-atom count reproducing a docking AUROC to
 four decimal places — cannot recur on this cell by construction, and now by measurement.
 
-## 3. Receptor one-hot — pending at the time of writing
+## 3. Receptor one-hot — the registered comparison passes decisively
 
-Running as `s1_receptor_onehot.py` on the long form: 114,192 rows = 19,032 compounds × 6 RNA
-quadruplex targets, 884 positives, base rate 0.0077. Per-target hit rate in this pool: AKTIP 0.0090,
-EWSR1 0.0125, NRAS 0.0048, TERRA 0.0051, Zika3PrimeUTR 0.0079, Zika_NS5 0.0071 — a **2.6-fold spread
-between EWSR1 and NRAS**, which is why the control is needed: a model can score above chance on the
-long form from that spread alone. First partitions of `ligand_only` are at 0.700 and 0.687. The
-decisive comparison, `ligand+receptor` versus `receptor_only`, is registered in the prereg and is
-reported when it completes.
+Long form: 114,192 rows = 19,032 compounds × 6 RNA quadruplex targets, 884 positives, base rate
+0.0077, grouped on scaffold so a compound's six rows never straddle the split. Per-target hit rate in
+this pool: AKTIP 0.0090, EWSR1 0.0125, NRAS 0.0048, TERRA 0.0051, Zika3PrimeUTR 0.0079,
+Zika_NS5 0.0071 — a **2.6-fold spread between EWSR1 and NRAS**, which is exactly why the control is
+needed: a model can score above chance on the long form from that spread alone. Five partitions.
+
+| block | features | AUROC | sd | retention | AUPRC lift |
+|---|---|---|---|---|---|
+| `ligand+receptor` | 230 | **0.7026** | 0.0050 | 100 % | 3.19 |
+| `ligand_only` | 224 | 0.6914 | 0.0051 | 94.5 % | 2.80 |
+| `receptor_only` | 6 | **0.5791** | 0.0027 | **39.0 %** | 1.30 |
+
+| paired comparison | difference | sd | wins |
+|---|---|---|---|
+| **`ligand+receptor` − `receptor_only`** | **+0.1235** | 0.0050 | **5/5** |
+| `ligand_only` − `receptor_only` | +0.1123 | 0.0044 | 5/5 |
+| `ligand+receptor` − `ligand_only` | +0.0112 | 0.0043 | 5/5 |
+
+**Both pre-registered expectations are met, and the decisive one is met by a wide margin.**
+`receptor_only` scores 0.5791, above chance as predicted, and **39 % of the full model's retention
+comes from target base rates alone** — which is the quantity this control exists to put a number on,
+and it is not small. But adding 224 ligand terms to that 6-column one-hot is worth **+0.1235**
+against a partition sd of 0.0050, on every partition. That is 25 standard deviations, so on the long
+form the spine's performance is chemistry and not base rate, and §1's per-target framing is
+supported rather than assumed.
+
+Knowing *which* target, on top of the chemistry, is worth +0.0112 — real (5/5) and an order of
+magnitude smaller than the chemistry term. On this data the receptor contributes about a tenth of
+what the ligand does.
+
+## 3a. The explainable model is not a compromise — it is the better fit
+
+§1 asked for the descriptor block to be refit as an explainable boosting machine, which normally
+means accepting some accuracy cost for readability. Measured on **identical partitions and identical
+rows**, there is no cost and the sign is the other way:
+
+| cell | block | EBM − HistGradientBoosting | sd | wins |
+|---|---|---|---|---|
+| `F-RNA-primary` | `desc207` | **+0.0386** | 0.0199 | **10/10** |
+
+The additive model with one curve per named term and no interactions beats the black-box boosting
+machine by 0.039 AUROC on the backbone-matched cell, on every partition. **On this cell the
+interpretable model is the more accurate one.** That is the most consequential single number in §1
+for how the rest of the project should be built: there is no accuracy argument left for preferring
+an opaque model here.
 
 ## 4. Leave-one-target-out — pending at the time of writing
 
