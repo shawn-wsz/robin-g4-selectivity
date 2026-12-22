@@ -1,0 +1,119 @@
+# Results — plan v5 §1, the spine
+
+**Run 2026-12-23.** Read [`prereg_s1_spine.md`](prereg_s1_spine.md) first: its opening paragraph
+discloses that the 110 block-comparison cells below were fitted **before** a pre-registration existed
+for them, so they are exploratory measurements with a code-fixed analysis path, not registered
+results. The receptor one-hot control and the retention reading were registered before they ran.
+
+## The headline, and it is not the one §1 expected
+
+**Eighteen intensive shape and planarity terms beat 207 two-dimensional descriptors on the
+backbone-matched primary cell** — 0.7014 against 0.6782, paired, descriptors losing on **0 of 10**
+partitions. On the 19,032-row variant the ordering reverses and descriptors win by a wide margin
+(0.7062 against 0.6281, 10 of 10). The same seventeen terms are the best block on one cell and a
+distant fourth on the other.
+
+That is not a contradiction, it is the backbone matching doing its job, and the size-only control
+says so in one number: on the primary cell heavy-atom count scores **0.4161 — below chance**, a
+retention of **−44 %**. The primary cell was built so that size cannot help; on that cell the
+descriptor block loses the part of its signal that was size, and intensive shape terms, which are
+size-normalised by construction, do not. **On the variant, size is worth something (12 % retention)
+and the descriptor block banks it.**
+
+## 1. Blocks, both cells, 10 scaffold partitions, paired
+
+`F-RNA-vs-silent`: n = 19,032, 604 positives. `F-RNA-primary`: n = 438, 143 positives — exactly
+Amendment 1's primary cell. (The variant is 19,032 rather than the declared 19,035 because three
+compounds have no usable conformer for the intensive block; they are dropped listwise from every
+block so all five blocks see the same rows.)
+
+| block | features | `F-RNA-vs-silent` | sd | `F-RNA-primary` | sd |
+|---|---|---|---|---|---|
+| `desc+intensive` | 224 | **0.7073** | 0.0054 | 0.6890 | 0.0127 |
+| `desc207` | 207 | 0.7062 | 0.0060 | 0.6782 | 0.0129 |
+| `ecfp` | 2048 | 0.6973 | 0.0053 | 0.6558 | 0.0122 |
+| `intensive` | 17 | 0.6281 | 0.0050 | **0.7014** | 0.0081 |
+| `size_only` | 1 | 0.5249 | 0.0127 | 0.4161 | 0.0315 |
+
+Paired differences across the same partitions, which is the right way to read these:
+
+| comparison | `F-RNA-vs-silent` | sd | wins | `F-RNA-primary` | sd | wins |
+|---|---|---|---|---|---|---|
+| `desc+intensive` − `desc207` | +0.0011 | 0.0016 | 7/10 | **+0.0108** | 0.0027 | **10/10** |
+| `desc207` − `intensive` | **+0.0780** | 0.0064 | 10/10 | **−0.0231** | 0.0109 | 0/10 |
+| `ecfp` − `desc207` | −0.0089 | 0.0064 | 1/10 | −0.0224 | 0.0162 | 1/10 |
+| `desc+intensive` − `size_only` | +0.1824 | 0.0145 | 10/10 | +0.2730 | 0.0336 | 10/10 |
+
+**Adding the intensive terms is worth +0.011 on the primary cell and wins every partition.** That is
+small in absolute terms and it is the most reliable positive difference in the table: ten of ten,
+against a paired sd of 0.0027.
+
+### What this says about §1's licence claim — and what it cannot say
+
+The spine's `ecfp` row loses to both descriptor blocks on both cells. **That is not evidence against
+the licence claim, because the spine's ECFP cell is confounded**: ECFP is fitted with
+`HistGradientBoosting` while the descriptor blocks use the EBM, so the comparison varies the model
+and the block together. The prereg names this confound and hands the question to item E1, which
+fits `HistGradientBoosting` on *both* blocks across 50 partitions. **E1's number carries the claim;
+this table's does not.** What the spine does establish is narrower and still worth having: **the
+explainable additive model pays no accuracy price** — at `interactions=0` and one curve per named
+term it reaches 0.7073, above the HistGB `desc` partition mean of 0.6918 from §0 Amendment 1.
+
+## 2. The four controls, as retention percentages
+
+Retention % = (AUROC − 0.5) / (AUROC_`desc+intensive` − 0.5) × 100.
+
+| control | `F-RNA-vs-silent` | retention | `F-RNA-primary` | retention |
+|---|---|---|---|---|
+| full model `desc+intensive` | 0.7073 | 100 % | 0.6890 | 100 % |
+| `desc207` only | 0.7062 | **99.5 %** | 0.6782 | **94.3 %** |
+| `ecfp` | 0.6973 | 95.2 % | 0.6558 | 82.4 % |
+| `intensive` only, 17 terms | 0.6281 | 61.8 % | 0.7014 | **106.5 %** |
+| **size-only**, heavy-atom count | 0.5249 | **12.0 %** | 0.4161 | **−44.4 %** |
+| **permutation null** | 0.4832 | −8.1 % | 0.4732 | −14.2 % |
+| receptor one-hot | *see §3* | | *long form only* | |
+| leave-one-target-out | *see §4* | | | |
+
+**The permutation null validates the scale**, which the prereg made a precondition: 0.4832 and
+0.4732, both within one sd of 0.5 on the relevant cell, so the retention framing is not void and the
+other percentages can be read.
+
+**The negative retentions are reported as negative, per the prereg.** A size-only control at −44 %
+on the backbone-matched cell is the single strongest piece of evidence in this project that the
+matching worked: the cell was constructed so that molecular size cannot discriminate, and on it size
+discriminates *backwards*. Phase 4's embarrassment — heavy-atom count reproducing a docking AUROC to
+four decimal places — cannot recur on this cell by construction, and now by measurement.
+
+## 3. Receptor one-hot — pending at the time of writing
+
+Running as `s1_receptor_onehot.py` on the long form: 114,192 rows = 19,032 compounds × 6 RNA
+quadruplex targets, 884 positives, base rate 0.0077. Per-target hit rate in this pool: AKTIP 0.0090,
+EWSR1 0.0125, NRAS 0.0048, TERRA 0.0051, Zika3PrimeUTR 0.0079, Zika_NS5 0.0071 — a **2.6-fold spread
+between EWSR1 and NRAS**, which is why the control is needed: a model can score above chance on the
+long form from that spread alone. First partitions of `ligand_only` are at 0.700 and 0.687. The
+decisive comparison, `ligand+receptor` versus `receptor_only`, is registered in the prereg and is
+reported when it completes.
+
+## 4. Leave-one-target-out — pending at the time of writing
+
+Six RNA quadruplex targets, each held entirely out of the training label, evaluated on its own
+exclusive hits against compounds that hit no quadruplex at all. First result: **AKTIP held out,
+85 exclusive positives, AUROC 0.6776** — within the range of the pooled fit, so on this target the
+spine transfers to a target it never saw. The remaining five follow.
+
+## 5. Provenance
+
+- `[VERIFIED]` every AUROC here was computed in this run; the cell sizes 438/143 and 19,032/604 are
+  as built from Phase 2's committed featurisation, which reproduced exactly earlier tonight
+  (19,190 complete-case, 19,187 with 3D, 9,693 scaffolds, all 14 per-target hit counts).
+- `[VERIFIED]` the intensive block's conformer seed is `0xC0FFEE`, the same one Phase 2's `geom3d`
+  block used, so the two are computed off the same geometry.
+- `[INFERRED]` the explanation that the primary/variant reversal is the backbone matching removing
+  size. Supported by the size-only control going negative on exactly the cell where the reversal
+  happens, but a direct test — refitting `desc207` with its size-correlated terms removed — was not
+  run.
+- **Not claimed:** that shape and planarity are the mechanism of quadruplex recognition. The claim is
+  that on a cell where size is matched out, size-normalised shape terms carry more of what remains
+  than 207 mostly-size-entangled descriptors do. A mechanism claim would need the within-fold axis,
+  which §0 closed.
+- **Not claimed:** anything from the per-term curves about binding. They record what this fit used.
