@@ -9,7 +9,7 @@ without a full read is marked at the citation.
 
 ---
 
-## 1. What "more capable than the 45 named terms" can honestly mean
+## 1. What "more capable" can honestly mean here
 
 Phase 4b's ladder rules out the obvious reading. Adding capacity over the same features gave P4 at
 lift 1.359, below the frozen ligand fingerprint's 1.401 and barely above the learned
@@ -108,7 +108,7 @@ signal is non-linear.
 
 ## 3. What exists in other contexts, and what of it transfers
 
-### The closest adaptable system is RNAmigos2, and part of it must not be adapted
+### RNAmigos2, and the part that must not transfer
 
 RNAmigos2 is structure-based RNA virtual screening built on a graph of the binding site in which
 nodes are nucleotides carrying a language-model embedding and edges are base pairs classified by
@@ -146,7 +146,7 @@ the one adaptation its own data forbids. Separately, RNAmigos2 was never tested 
 and its graph is built from base-pair geometry, so representing a tetrad would need real work
 rather than a configuration change.
 
-### The critique literature is the project's ally, not its competition
+### The critique literature as an ally
 
 A re-benchmark of six machine-learning scoring functions retrained on PDBBind found that
 bias-only baselines match or beat them: ligand descriptors alone reached Pearson R = 0.76 on
@@ -165,7 +165,7 @@ to cite this literature as the reason that control is the correct one and to ado
 project's position is then that it ran the field's recommended diagnostic on its own model and
 reported the answer, which is a stronger claim than a higher number would have been.
 
-### Nothing published does quadruplex-versus-quadruplex, and one standing question closes
+### No published quadruplex-versus-quadruplex endpoint
 
 G4-QuadScreen predicts G-quadruplex interaction, stabilisation, selectivity and cytotoxicity with
 multi-task linear-discriminant and random-forest models over PaDEL descriptors, trained on G4LDB
@@ -185,7 +185,7 @@ recognition.
 The other quadruplex comparator, AGAPE, predicts binding affinity rather than between-target
 preference ([D'Anna 2024](https://doi.org/10.1101/2024.11.14.623389)) (not read in full, preprint).
 
-### The RNA-specific deep models remain out of domain, and that has not changed
+### RNA-specific deep models, still out of domain
 
 GerNA-Bind ([Xia 2025](https://doi.org/10.1101/2025.02.15.638393)) (not read in full, preprint) and
 SMRTnet ([Fei 2026](https://doi.org/10.1038/s41587-025-02942-z)) (not read in full) are both
