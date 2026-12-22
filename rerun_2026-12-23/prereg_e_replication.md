@@ -88,3 +88,35 @@ a pass/fail check, not a reported quantity.
 12 grid points × 4 inner folds × 5 outer folds × 10 partitions × 2 blocks × 2 cells = 9,600 fits on
 the 19k cell and the 438-row cell. At the observed ~2 s per 19k-row fit this is the night's most
 expensive item after docking, and it is budgeted to run while the benchmark finishes.
+
+---
+
+# Amendment 1 — E1's variant arm cut from 50 partitions to 3, 2026-12-23 04:55
+
+**Written at the moment of the change, before any E2 number existed.** This is a scope decision taken
+on cost, not on a result, and it is recorded here rather than applied silently.
+
+**What happened.** E1 completed all three blocks × 50 partitions on `F-RNA-primary` — the cell the
+licence claim lives on — and `desc207` × 50 on `F-RNA-vs-silent`. The variant's `ecfp` arm was
+running at ~180 s a partition, so finishing E1 as specified would have taken a further **~4 hours**
+and E2 would not have started tonight.
+
+**The decision.** E1's variant arm is cut to **3 partitions per block**, enough for a sanity check
+against §1's spine, and E2 runs now. The reasoning, stated so it can be disagreed with:
+
+- The licence claim is a statement about `F-RNA-primary`, and that cell is complete at 50 partitions
+  in all three blocks. Nothing about the claim depends on the variant arm.
+- The variant cell's block ordering was already measured twice — by Phase 2 and by §1's spine — and
+  both agree. A third measurement at 50 partitions buys precision on a question nobody disputes.
+- **E2 is the control that could overturn the night's largest finding**, that the EBM beats
+  HistGradientBoosting by +0.0386 on the primary cell. That finding was made *at library defaults*,
+  and the stated caution on it is that HistGB was never given a tuning budget. Leaving that control
+  unrun while spending four hours on precision elsewhere would be the wrong trade.
+
+**What is given up, explicitly:** the model-matched `ecfp` − `desc207` difference on the 19,032-row
+variant is reported on 3 partitions, not 50, and its error bar is correspondingly useless. **No claim
+is made from it.** If a later session wants that number properly it is one command away, and the
+script resumes from the 3 that exist.
+
+Nothing else in this file changes: E2's grid, folds, cells and the three declared branches are as
+written above.
