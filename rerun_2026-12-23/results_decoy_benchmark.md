@@ -147,6 +147,38 @@ against five decoys that happen to sit a little lower, on n = 5, with six target
 in six reaching nominal significance is what multiplicity produces. It is reported because it was
 pre-specified, not because it is believed.
 
+## The size control — Phase 4's embarrassment does not recur here
+
+Phase 4 found that **heavy-atom count reproduced a docking AUROC to four decimal places**, which made
+"is this arm a size proxy?" a standing question for every docking number in this project. It is now
+answered for the rDock arm, across all 42 cells:
+
+| quantity | value |
+|---|---|
+| mean AUROC of **heavy-atom count alone** | **0.4441** (range 0.3862 – 0.5407) |
+| mean AUROC of **docking** | 0.5024 |
+| mean \|AUROC(docking) − AUROC(heavy atoms)\| | **0.0909** |
+| mean \|ρ(score, heavy atoms)\| | **0.269** (max 0.698) |
+| cells within 0.01 of the heavy-atom AUROC | **2 of 42** |
+
+**Docking is not heavy-atom count in a new coat.** The two AUROCs differ by 0.09 on average, and the
+score-to-size rank correlation is moderate at 0.27 — the scoring function is not simply ranking by
+volume. The two coincidences (CKIT→1CSL 0.5342 against 0.5407, NRAS→2QWY 0.4169 against 0.4150) are
+what two near-misses out of 42 look like.
+
+Per-cell: [`tables/benchmark_size_control.csv`](tables/benchmark_size_control.csv).
+
+**This strengthens the benchmark's conclusion rather than weakening it.** The cells are at chance for
+some reason other than being size proxies — had they merely tracked molecular size, "at chance" would
+have been a statement about the ligand sets. It is not.
+
+One incidental fact worth recording: **heavy-atom count alone sits at 0.444, below chance**, on these
+per-target sets of all hits plus 150 non-hits at seed 0. On this construction ROBIN's hits are
+systematically *smaller* than its non-hits, which is the opposite of the usual assay-size bias and is
+the reverse of the direction §1's `size_only` control shows on the 19k variant (0.5249, above
+chance). The two sets are built differently and the sign of the size effect follows the construction,
+which is one more reason no size-entangled figure in this project should be read across cells.
+
 ## Ligand sets, verified
 
 Every target's ligand set is its own Phase 3 set — all ROBIN hits plus 150 non-hits at seed 0 — and
