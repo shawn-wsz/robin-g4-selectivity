@@ -207,6 +207,28 @@ explicitly, and [`results_s2_xtb.md`](results_s2_xtb.md) found 14 explicit elect
 already an electronic description, computed cheaply and in two dimensions.** §2's negative is not
 that electronic structure is irrelevant; it is that this block had already captured it.
 
+### The planarity curve, read
+
+`pbf` is the plane-of-best-fit distance: 0 Å is a perfectly flat molecule. Its curve is **monotone
+decreasing over the whole range** — Spearman of the curve **−0.923**, 85 % of its 1,021 steps
+non-increasing — running from **+0.0897 at pbf = 0** to **−0.0481 at pbf = 1.60 Å**, and crossing
+zero at **0.758 Å**. In the model's own terms: flat molecules are scored up, non-flat molecules are
+scored down, and the switch is at about three-quarters of an ångström of out-of-plane deviation.
+
+Three other intensive curves, by the direction of their endpoints:
+
+| term | low end | high end | reading |
+|---|---|---|---|
+| `largest_fused_frac` | −0.307 | **+0.462** | more of the molecule in one fused ring system → scored up |
+| `tpsa_per_heavy` | **+0.437** | −0.047 | less polar surface per heavy atom → scored up |
+| `rotb_per_heavy` | −0.032 | **+0.218** | **more** rotatable bonds per heavy atom → scored up |
+
+**Two of these three agree with the planarity story and the third contradicts it**, which is reported
+rather than dropped: a flat, fused, apolar molecule is what `pbf` and `largest_fused_frac` jointly
+favour, and `rotb_per_heavy` favouring flexibility cuts against it. Endpoint values are the least
+stable part of an EBM curve, so that third row is the weakest of the four, but it is not nothing and
+no single mechanism should be read off a set of curves that disagree.
+
 **These are statements about what the fit used, never about mechanism.** `pbf` ranking fifth is
 consistent with planarity mattering for π-stacking on a G-tetrad face and is not evidence for it; no
 pairwise terms were fitted, so no interaction can be read off these curves either.
