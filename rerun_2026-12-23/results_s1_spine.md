@@ -170,6 +170,47 @@ NRAS being hardest here is worth noting beside the benchmark's result that NRAS 
 whose real receptor beat all five decoys — the two findings point in opposite directions and neither
 is strong enough to reconcile the other.
 
+## 4a. The named terms the model actually used — §1's readable output
+
+One EBM on the full variant, 224 terms, `interactions=0`, so every term is a single readable curve.
+Importances: [`tables/s1_ebm_term_importance.csv`](tables/s1_ebm_term_importance.csv); the curves
+themselves: [`tables/s1_ebm_curves.csv`](tables/s1_ebm_curves.csv).
+
+| rank | term | importance | |
+|---|---|---|---|
+| 1 | `VSA_EState4` | 0.1307 | surface area by electrotopological state |
+| 2 | `MinAbsEStateIndex` | 0.1134 | smallest absolute E-state index |
+| 3 | `BCUT2D_CHGHI` | 0.0912 | charge-weighted Burden eigenvalue, high |
+| 4 | `SMR_VSA4` | 0.0876 | surface area by molar refractivity |
+| **5** | **`pbf`** | **0.0841** | **plane-of-best-fit — planarity, an intensive term** |
+| 6 | `VSA_EState3` | 0.0812 | |
+| 7 | `PEOE_VSA7` | 0.0808 | surface area by partial charge |
+| 8 | `VSA_EState2` | 0.0703 | |
+| 9 | `fr_NH2` | 0.0694 | primary amine count |
+| 10 | `PEOE_VSA13` | 0.0647 | |
+
+**Two things fall out of this, and the second one closes a loop with §2.**
+
+**1. Planarity is the one intensive term the model leans on hard.** `pbf` is rank 5 of 224 and the
+only intensive term in the top 10. Across the top 50, intensive terms appear 7 times against the 3.8
+expected from their share of the feature set (17 of 224) — a ~1.8× over-representation. The rest of
+the intensive block sits mid-table: `tpsa_per_heavy` 20th, `largest_fused_frac` 33rd, `spherocity`
+42nd, and the remaining shape terms from 43rd to 117th. So the block's primary-cell win is not one
+term; it is `pbf` plus a long tail.
+
+**2. The top of the table is charge distribution, which is why §2's electronic terms added nothing.**
+Of the top 30 terms, **17 are surface-area-partitioned-by-property descriptors** — 8 `VSA_EState`,
+5 `PEOE_VSA`, 2 `SMR_VSA`, 2 `SlogP_VSA` — all of which encode how charge, polarisability or
+refractivity is distributed over the molecular surface. That is the same physics GFN2-xTB computes
+explicitly, and [`results_s2_xtb.md`](results_s2_xtb.md) found 14 explicit electronic terms add
+**−0.002** on top of this block. **The two results agree: the descriptor block's leading terms are
+already an electronic description, computed cheaply and in two dimensions.** §2's negative is not
+that electronic structure is irrelevant; it is that this block had already captured it.
+
+**These are statements about what the fit used, never about mechanism.** `pbf` ranking fifth is
+consistent with planarity mattering for π-stacking on a G-tetrad face and is not evidence for it; no
+pairwise terms were fitted, so no interaction can be read off these curves either.
+
 ## 5. Provenance
 
 - `[VERIFIED]` every AUROC here was computed in this run; the cell sizes 438/143 and 19,032/604 are
