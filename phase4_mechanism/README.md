@@ -1,10 +1,25 @@
 # Phase 4 — Mechanism
 
-**Status: not started.**
+**Status: run 2026-12-22. The core-versus-loop mechanism claim does not survive.**
+Results in [`results.md`](results.md); the one-page version, covering Phase 4b too, is in
+[`brief_notes.md`](brief_notes.md).
 
 **Question.** What interactions distinguish a binder of one quadruplex from a binder of another?
 
-Blocked on the Phase 3 gate.
+**Answer, in one line.** Not the region a ligand's contacts land in: no structural feature block
+separates from a ligand-only block on any of five docked cells, and fitting the same terms to
+randomly reassigned region labels scores as well or better.
+
+**What ran.** Five cells (KRAS/7X8M, TERRA/3IBK, CKIT/2O3M, CKIT/4WO2, and 1CSL as the
+non-quadruplex control), 10 seeds, Murcko-scaffold GroupKFold(5), rankers only, no docked-pose
+score anywhere. The region partition comes from ElTetrado 1.12.4, declared in the prereg as the
+substitute for licence-gated DSSR and validated against 11 published tetrad counts before use.
+Phase 3's own region tables were reproduced exactly (236/236, 248/248, 218/218, 218/218,
+248/248) as the prereg's stop condition before any new descriptor was allowed to matter.
+
+**Gate dependency.** Phase 3's gate failed, so this phase used contact geometry as a hypothesis
+generator and no docked-pose scores at all, as that failure pre-registered. Phase 4x's evidence
+grade travels with every per-target claim.
 
 **Blocked on Phase 4x as well as Phase 3 (2026-12-16).** Every per-target claim carries that
 target's Phase 4x evidence grade on the figure. The interaction descriptors, including

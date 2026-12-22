@@ -1,0 +1,5 @@
+job_id,target,receptor_pdb,n_compounds,p_two_sided,spearman_loopfrac_vs_z
+ckit_2o3m_vinardo_s1,CKIT,2O3M,218,0.83927,-0.0138
+ckit_4wo2_vinardo_s1,CKIT,4WO2,218,0.87411,-0.0108
+kras_7x8m_vina_s1,KRAS,7X8M,236,0.74047,0.0217
+terra_3ibk_vinardo_s1,TERRA,3IBK,248,0.96303,0.003

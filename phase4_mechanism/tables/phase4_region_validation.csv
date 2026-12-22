@@ -1,0 +1,12 @@
+entry,published_tetrads,eltetrado_tetrads,eltetrado_verdict,phase3_finder_tetrads,phase3_finder_verdict,barred_by_phase3,published_source
+1CSL,0,0,OK,0,OK,0,"RRE high-affinity site: an RNA duplex, no tetrad -- the negative control for this finder"
+1MYQ,1,0,MISMATCH,0,MISMATCH,1,"(GGA)4: one G:G:G:G tetrad plus a G(:A):G(:A):G heptad (J Mol Biol 313:255, 2001)"
+2M18,6,6,OK,5,MISMATCH,1,"TERRA 10-mer: two dimeric THREE-LAYER blocks stacked at their 5' ends, so six tetrads; the 5'-end layer of each block also forms an A.(G.G.G.G).A hexad with the UUA loop adenines (Biochemistry 52:2176, 2013, doi:10.1021/bi301606u)"
+2M27,3,3,OK,3,OK,0,"VEGF promoter, three layers (Nucleic Acids Res 41:10584, 2013)"
+2O3M,3,3,OK,3,OK,0,"c-kit1, three G-tetrad layers (J Am Chem Soc 129:4386, 2007)"
+3IBK,3,3,OK,3,OK,0,"bimolecular parallel TERRA quadruplex, three layers (Nucleic Acids Res 38:5569, 2010)"
+3MIJ_asm1,3,3,OK,3,OK,0,"the same bimolecular parallel TERRA fold as 3IBK, with an acridine ligand (R14) stacked on the 5' face (J Am Chem Soc 133:2721, 2011). Biological assembly 1: the deposited asymmetric unit holds one strand and therefore no complete tetrad at all."
+4WO2,3,6,OK,6,OK,0,"c-kit1 native crystal, three layers"
+6T2G,3,3,OK,2,MISMATCH,1,"KRAS32R, three layers (Nucleic Acids Res 48:9336, 2020)"
+7SXP,3,3,OK,3,OK,0,"NRAS rG4, parallel three-layer (Cell Chem Biol 30:643, 2023)"
+7X8M,3,3,OK,3,OK,0,"bulge-containing KRAS promoter G4 with berberine: a 2:1 complex in which each berberine stacks over one of 'the two external G-tetrads', i.e. a three-layer fold (Nat Commun 13:6016, 2022, doi:10.1038/s41467-022-33761-4)"
