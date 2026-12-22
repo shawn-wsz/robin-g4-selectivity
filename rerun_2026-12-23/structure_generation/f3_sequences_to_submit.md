@@ -106,6 +106,30 @@ by dimerisation. But it means **Gate 1 is a DNA measurement, and it transfers to
 stratum only by assumption.** Any write-up that uses a Gate 1 pass to license an RNA receptor must
 say so in the same sentence.
 
+### Supplement — nine RNA references, a declared secondary (Amendment 2)
+
+Added after the reference set was widened to the full 399-entry pull. **Reported separately from the
+24 above and never pooled with them**; two non-parallel RNA references cannot pass or fail a 0.50
+threshold, so no gate verdict is computed on this set. Build them if there is time after Part 2.
+
+| PDB | topology | tetrads | nt | sequence |
+|---|---|---|---|---|
+| 8U5J | hybrid | 2 | 36 | `GUACGAAGGAAGGUUUGGUAUGUGGUAGAUUCGUAC` |
+| 9HRF | hybrid | 2 | 70 | `GGGCGCAUUUUGGUAGGUCGGUCGCUGCUUCGGCAGUGAGGGGUAGGCAUUGCUGGCCUAGGGUGCCCUU` |
+| **7SXP** | parallel | 3 | 22 | `UGUGGGAUGGGCGGGUCUGGGA` |
+| 7PS8 | parallel | 3 | 23 | `CAGGGAGGUGUGGCCUGGGCGGG` |
+| 7Q48 | parallel | 3 | 22 | `GGGCCAUUGGGUGGGAUCUGGG` |
+| 7Q6L | parallel | 3 | 22 | `GGGCCAUAGGGUGGGAUCUGGG` |
+| 7QA2 | parallel | 3 | 22 | `GGGCCAUGGGGUGGGAGCUGGG` |
+| 8Q4O | parallel | 3 | 23 | `CGGUAGCGGGUAUGGGUCCGGGU` |
+| 8TNS | parallel | 3 | 24 | `GUGUGUGUGUGUGUGUGUGUGUGU` |
+
+**Build 7SXP first.** It is NRAS's own receptor in the decoy benchmark, so its core RMSD against the
+deposited coordinates is a direct Gate 2 test on a receptor the benchmark actually uses — the single
+most informative structure in either list. Note its deposited sequence here differs slightly from the
+ROBIN NRAS construct in Part 2; build the sequence in this table for the reference test and the Part 2
+sequence for the receptor.
+
 ---
 
 ## Part 2 — the project's own targets (Gate 3, and the one coverage gain)

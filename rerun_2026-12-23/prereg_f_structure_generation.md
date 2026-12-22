@@ -217,3 +217,55 @@ structures fed as their own models give 5/5 topology matches and 0.000 Å core R
 atoms; deliberately mismatched structures give 0/2 and 3.47 Å, failing both gates. A pass is
 therefore not an artefact of the best-case alignment convention, and a failure is not an artefact of
 the tetrad parser.
+
+---
+
+# Amendment 2 — the reference set widened to the full pull, 2026-12-23
+
+**Written before any model existed.** The 150-entry classification of Amendment 1 was the first
+slice of a 399-entry RCSB pull; the remaining 249 were classified after the sample was drawn. All
+399 are now classified.
+
+**The drawn sample is NOT redone.** It was registered at seed 0 from the 150-entry population and
+redrawing it from a larger pool after the fact would make a registered object result-contingent,
+even though nothing about a model has been seen. The 24 sequences in
+[`structure_generation/f3_sequences_to_submit.md`](structure_generation/f3_sequences_to_submit.md)
+remain Gate 1's primary population.
+
+What does change: the **baselines and the buildable-population counts** are recomputed on the full
+set, because the gate scorer reads whatever reference CSV it is given and the larger set is the
+better estimate of the parallel-everything floor.
+
+| | 150-entry slice | **full 399-entry pull** |
+|---|---|---|
+| classified | 138 | **271 non-redundant by sequence** (of 361 classified) |
+| parallel | 47 → 39 non-redundant | **117**, of which 62 buildable |
+| hybrid | 50 → 42 | **98**, of which 47 buildable |
+| antiparallel | 41 → 26 | **56**, of which 26 buildable |
+| buildable population | 52 | **135** |
+| no quadruplex found by ElTetrado | 8 | 31 |
+| download failed | 4 | 7 |
+
+## The RNA limitation is improved, from zero to two, and is declared as a secondary
+
+Amendment 1 recorded that **no** buildable non-parallel RNA reference existed. On the full pull there
+are **22 non-redundant RNA references, 9 of them buildable: 7 parallel and 2 hybrid.** Two is not
+many and it is not zero.
+
+Because this addresses the project's own stratum directly, the nine are added as a **declared
+secondary population**, scored and reported separately from the registered 24, never pooled with
+them: [`structure_generation/f3_rna_supplement.csv`](structure_generation/f3_rna_supplement.csv).
+
+- **Reported separately, with n stated on every figure.** Two non-parallel RNA references cannot pass
+  or fail a 0.50 threshold meaningfully, so **no gate verdict is computed on the RNA secondary.** It
+  is descriptive: it says whether the builder produced anything RNA-shaped at all.
+- **One of the nine is 7SXP, NRAS's own receptor in the decoy benchmark.** Building 7SXP from
+  sequence and measuring its core RMSD against the deposited coordinates is a direct Gate 2 test on a
+  receptor this benchmark actually uses, which makes it the single most informative structure in
+  either population. It is called out here so that it is not lost among the other eight.
+- Gate 1's thresholds, Gate 2's thresholds and Gate 3 are unchanged.
+
+**The honest summary of the limitation after this amendment:** Gate 1 is still a DNA measurement.
+Nine RNA references let it be *described* on RNA, and two non-parallel ones are not enough to
+license anything. The sentence Amendment 1 required — that a Gate 1 pass transfers to the RNA
+stratum only by assumption — stands.
