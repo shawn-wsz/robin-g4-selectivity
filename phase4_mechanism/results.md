@@ -221,6 +221,59 @@ The prereg recorded two predictions that disagree with each other, both written 
 Reporting both: a prediction written after Phase 3's failure and still wrong in its strict form
 is worth more on the record than a prediction quietly rewritten to match.
 
+## 8b. Why it failed — a post-hoc decomposition
+
+Added 2026-12-22, **after** the result was in view, and labelled post hoc wherever it is
+quoted. It is not pre-registered, it re-decides nothing, and it exists because the ablation's
+failure invites an obvious question about mechanism. Script `phase4_decomposition.py`, table
+`phase4_region_decomposition.csv` [VERIFIED].
+
+**The receptor fixes the region mix, so the contact partition is close to a constant split of a
+varying total.** The share of a ligand's contacts falling in each region is a property of the
+structure, not of the compound:
+
+| receptor | terminal tetrad | loop | flank | groove / backbone |
+|---|---|---|---|---|
+| 7X8M | 0.440 | 0.108 | 0.265 | 0.164 |
+| 3IBK | 0.229 | 0.053 | 0.561 | 0.148 |
+| 2O3M | 0.137 | 0.571 | 0.200 | 0.089 |
+| 4WO2 | 0.023 | 0.783 | 0.004 | 0.184 |
+
+Those shares differ by a factor of thirty between receptors and, from §5, by at most ten
+percentage points between hits and non-hits on the same receptor.
+
+**The total that the split is applied to is about a third ligand size.** The rank correlation
+between the total number of region-partitioned contacts and heavy-atom count is +0.567 on 7X8M,
++0.546 on 3IBK, +0.613 on 2O3M, +0.571 on 4WO2 and +0.850 on 1CSL [VERIFIED].
+
+Those two measurements together give the mechanism the ablation result implies. Each region
+column is approximately a receptor-fixed fraction of a total whose largest single driver is how
+big the molecule is, so permuting the region labels produces a different fixed fraction of the
+same total and therefore carries the same information, which is why scrambling is free. The
+free surface area term, at ρ = 0.88 to 0.93 with heavy-atom count on every cell, is the same
+quantity with the partition removed.
+
+Three structural reasons are consistent with this and are stated as interpretation rather than
+measurement [INFERRED]:
+
+- A quadruplex presents a flat face rather than a pocket. Phase 3's blind cavity probe found
+  **zero** detectable cavities on 3IBK and 7X8M at rDock's defaults, and the non-quadruplex
+  1CSL's cavity is larger than four of the six quadruplexes' [INHERITED]. Binding to a flat
+  aromatic surface is dominated by how much aromatic surface the ligand brings, which is a
+  ligand property.
+- The terminal tetrad is the same four guanines in every parallel quadruplex, so the feature
+  that docking reproduces most reliably (47 of 48 top poses landed on the deposited ligand's own
+  region in Phase 3 [INHERITED]) is also the feature that discriminates least between targets.
+- What does differ between targets is the loops and flanks, and those are flexible, often poorly
+  resolved, and modelled here as rigid with no water and no ion dynamics, so the discriminating
+  part of the structure is the part this method represents worst.
+
+A fourth reason sits in the labels rather than the structures and bounds every mechanism claim
+in the project: the SMM assay has no site resolution and reports one threshold, and Phase 5b
+found that three published G4 ligands present in the ROBIN library are called non-hits on every
+quadruplex they were screened against [INHERITED]. A site preference the assay cannot observe
+cannot be recovered by any descriptor computed from a pose.
+
 ## 9. What this does not establish
 
 - Four quadruplex cells on three genes. Nothing here says what happens on the five E2+ targets
@@ -250,6 +303,7 @@ Tables in `tables/`, figures in `panels/`, scripts in `scripts/`.
 | `phase4_occupancy.csv` | E4-2 |
 | `phase4_loopfrac_vs_z.csv` | E4-3 |
 | `phase4_size_confound.csv` | E4-4, every term against heavy-atom count |
+| `phase4_region_decomposition.csv` | §8b, the post-hoc decomposition of why the partition fails |
 | `phase4_panel_ablation.png` | the primary figure |
 | `phase4_panel_geometry.png` | occupancy and the size confound |
 
