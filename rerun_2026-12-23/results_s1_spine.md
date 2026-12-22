@@ -123,17 +123,21 @@ what the ligand does.
 means accepting some accuracy cost for readability. Measured on **identical partitions and identical
 rows**, there is no cost and the sign is the other way:
 
-| comparison on `F-RNA-primary`, identical partitions | difference | sd | wins |
+| comparison, identical partitions | difference | sd | wins |
 |---|---|---|---|
-| EBM `desc207` − HistGB `desc207` | +0.0386 | 0.0199 | 10/10 |
+| `F-RNA-primary`: EBM `desc207` − HistGB `desc207` | +0.0386 | 0.0199 | 10/10 |
+| **`F-RNA-vs-silent`: EBM `desc207` − HistGB `desc207`** | **+0.0408** | **0.0079** | **10/10** |
 | EBM `desc207` − HistGB `ecfp` | **+0.0278** | 0.0142 | **10/10** |
 | EBM `desc+intensive` − HistGB `ecfp` | **+0.0386** | 0.0145 | **10/10** |
 | **EBM `intensive` (17 terms) − HistGB `ecfp` (2048 bits)** | **+0.0509** | 0.0104 | **10/10** |
 
 The additive model with one curve per named term and no interactions beats the black-box boosting
-machine by 0.039 on the same block, and **seventeen interpretable shape terms beat 2048 fingerprint
-bits by 0.051, on every partition.** On this cell the interpretable model is simply the more accurate
-one, so there is no accuracy argument left for preferring an opaque model here.
+machine on the descriptor block **on both cells** — +0.0386 and +0.0408, 10 of 10 partitions each —
+and on the primary cell **seventeen interpretable shape terms beat 2048 fingerprint bits by 0.051,
+on every partition.** The interpretable model is simply the more accurate one here, so there is no
+accuracy argument left for preferring an opaque one. (The 17-term block's advantage is primary-cell
+only and reverses on the variant, which is the same size-matching story told above; the two-cell
+result is the `desc207` one.)
 
 This also resolves §1's licence question in a way §1 did not anticipate. Item E1, which fits
 `HistGradientBoosting` on *both* blocks across 50 partitions, confirms the claim within a model class

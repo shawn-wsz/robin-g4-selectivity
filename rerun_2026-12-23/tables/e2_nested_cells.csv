@@ -1,0 +1,2 @@
+task,block,labels,partition,pad,n,n_pos,auroc_flat,auroc_nested,selected_settings
+F-RNA-primary,desc+intensive,real,0,,438,143,0.612896,0.593647,"lr=0.03,ml=15,l2=1|lr=0.03,ml=15,l2=0|lr=0.1,ml=15,l2=1|lr=0.03,ml=15,l2=0|lr=0.03,ml=15,l2=1"

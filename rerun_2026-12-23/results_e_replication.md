@@ -1,8 +1,9 @@
 # Results — plan v5 item E, replication and nested cross-validation
 
 **Run 2026-12-23.** Pre-registered in [`prereg_e_replication.md`](prereg_e_replication.md), committed
-before any number here existed. E1 is complete on the cell that carries the claim; the variant cell
-and E2/E3 were still running at the time of writing and are marked as such.
+before any number here existed. E1 is complete on the cell that carries the claim, and reduced to 3
+partitions on the variant by Amendment 1, a cost decision recorded at the moment it was taken. E2/E3
+were still running at the time of writing and are marked as such.
 
 ## E1 — the licence claim survives 50 partitions, and the model choice outweighs it
 
@@ -53,15 +54,43 @@ direction. **Plan v5 §1 asked whether an explainable model could be afforded; o
 explainable model is simply better, and the fingerprint advantage it was worried about is an
 artefact of comparing both blocks under the weaker model for this data.**
 
-Two cautions on that, stated because the finding is strong enough to be worth attacking:
+### It replicates on the second cell
 
-1. **It is one cell.** 438 rows, 143 positives. The variant cell's E1 arm was still running and the
-   EBM-versus-HistGB comparison has not been made there. The direction could differ; §1 already
-   showed this cell and the variant disagree about which *block* wins.
-2. **The two models were not given equal tuning effort, in either direction.** Both ran at library
-   defaults except that E1's HistGB carries `max_iter=300` (the prereg's fixed setting) against the
-   library's 100. If anything that favours HistGB on a 438-row cell, so it does not explain the gap —
-   but E2 is the test that settles it, and E2 had not finished.
+The first caution written here was that this was one cell. It is not. The same paired comparison on
+the 19,032-row variant, 10 partitions, identical rows:
+
+| cell | comparison | difference | sd | leads |
+|---|---|---|---|---|
+| `F-RNA-primary` | EBM `desc207` − HistGB `desc207` | +0.0386 | 0.0199 | 10/10 |
+| **`F-RNA-vs-silent`** | EBM `desc207` − HistGB `desc207` | **+0.0408** | **0.0079** | **10/10** |
+
+**Both cells, same direction, same magnitude, every partition.** The variant's figure is the tighter
+of the two (sd 0.0079 against 0.0199), as its 44× larger sample should give. So *"the explainable
+additive model is more accurate than the boosting machine on the descriptor block"* is a two-cell
+result, not a 438-row curiosity.
+
+The `intensive` block does not replicate and was never expected to: on the variant, EBM `intensive` −
+HistGB `ecfp` is **−0.0465** (0/3), the mirror of its +0.0509 on the primary cell. That is the same
+size-matching story §1 tells, and it is why the headline above is about `desc207`, where both cells
+agree, rather than about the 17-term block, where they do not.
+
+**One caution remains, and E2 is the test for it.** The two models were not given equal tuning effort:
+both ran at library defaults except that E1's HistGB carries `max_iter=300` (the prereg's fixed
+setting) against the library's 100. If anything that favours HistGB, so it does not explain the gap —
+but a tuning budget might, and E2 is the control that settles it.
+
+### Variant-cell sanity check on the licence claim, n = 3
+
+Per Amendment 1 the variant arm was cut to 3 partitions, so these carry no useful error bar and no
+claim is made from them. They are reported because they agree:
+
+| comparison, `F-RNA-vs-silent` | difference | leads |
+|---|---|---|
+| `ecfp` − `desc207` | **+0.0131** | 3/3 |
+| `desc+intensive` − `desc207` | +0.0051 | 3/3 |
+
+`+0.0131` against the primary cell's `+0.0133` on 50 partitions. **The licence claim holds on both
+cells under a matched model**, which is the one thing the cut arm was kept for.
 
 ## E2 and E3 — nested cross-validation, pending at the time of writing
 

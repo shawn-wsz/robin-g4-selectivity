@@ -202,3 +202,6 @@ F-RNA-vs-silent,desc207,real,49,,19032,604,0.673819
 F-RNA-vs-silent,ecfp,real,0,,19032,604,0.67882
 F-RNA-vs-silent,ecfp,real,1,,19032,604,0.671969
 F-RNA-vs-silent,ecfp,real,2,,19032,604,0.669918
+F-RNA-vs-silent,desc+intensive,real,0,,19032,604,0.674515
+F-RNA-vs-silent,desc+intensive,real,1,,19032,604,0.663548
+F-RNA-vs-silent,desc+intensive,real,2,,19032,604,0.658749
