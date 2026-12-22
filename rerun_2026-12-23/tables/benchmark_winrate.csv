@@ -9,11 +9,11 @@ per decoy: 1CSL,9,4,0.4444,0.1888,0.7333,no,0.0175,-0.0841,0.0948,0,HIV-1 RRE II
 per decoy: 2GDI,9,5,0.5556,0.2667,0.8112,no,-0.0054,-0.0622,0.0827,0,TPP riboswitch
 per decoy: 2QWY,9,3,0.3333,0.1206,0.6458,no,0.0315,-0.0711,0.109,0,SAM-II riboswitch
 per decoy: 3Q50,9,4,0.4444,0.1888,0.7333,no,0.0008,-0.0835,0.0781,0,PreQ1 riboswitch
-per decoy: 4PLX,9,5,0.5556,0.2667,0.8112,no,-0.0004,-0.0204,0.0583,0,MALAT1 ENE triple helix
-per target: BCL2,5,3,0.6,0.2307,0.8824,no,-0.0108,-0.0835,0.045,0,extension
+per decoy: 4PLX,9,5,0.5556,0.2667,0.8112,no,-0.0004,-0.019,0.0583,0,MALAT1 ENE triple helix
+per target: BCL2,5,3,0.6,0.2307,0.8824,no,-0.0072,-0.0835,0.045,0,extension
 per target: CKIT,10,8,0.8,0.4902,0.9433,no,-0.0395,-0.0841,0.0065,0,primary
 per target: KRAS,10,2,0.2,0.0567,0.5098,no,0.0379,-0.019,0.0948,0,primary
 per target: MYC_Pu22,5,0,0.0,0.0,0.4345,yes,0.0347,0.015,0.0656,0,extension
 per target: NRAS,5,0,0.0,0.0,0.4345,yes,0.0475,0.0176,0.109,0,extension
 per target: TERRA,5,4,0.8,0.3755,0.9638,no,-0.0449,-0.0741,0.0315,0,primary
-per target: VEGF,5,4,0.8,0.3755,0.9638,no,-0.0073,-0.0539,0.0325,0,extension
+per target: VEGF,5,4,0.8,0.3755,0.9638,no,-0.0069,-0.04,0.0325,0,extension

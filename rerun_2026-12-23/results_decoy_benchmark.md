@@ -48,7 +48,7 @@ A win rate at 0.5 has two possible mechanisms: real and decoy receptors are *equ
 > **39 of 44 cells (89 %) have a 95 % bootstrap CI that contains 0.5.**
 
 Of the five exceptions, **one is a real receptor above chance** (KRAS/6T2G, 0.6125, CI 0.5374–0.6879),
-**one is a decoy above chance** (VEGF ligands into 1CSL, 0.5924, CI 0.5154–0.6686), and **three are
+**one is a decoy above chance** (VEGF ligands into 1CSL, 0.5754, CI 0.5025–0.6477), and **three are
 decoys significantly below chance** (BCL2→1CSL 0.3901, BCL2→2QWY 0.4214, NRAS→2QWY 0.4169).
 
 So **one of the ten real quadruplex receptors scores above chance**, and a non-quadruplex RNA
@@ -218,15 +218,13 @@ ones rather than merely similar.
 | cell | scored | full set | unscored |
 |---|---|---|---|
 | MYC_Pu22 × 2GDI | 188 | 209 | **21** |
-| VEGF × 1CSL | 232 | 247 | 15 |
 | TERRA × 2GDI | 234 | 248 | 14 |
-| BCL2 × 4PLX | 215 | 229 | 14 |
-| VEGF × 4PLX | 236 | 247 | 11 |
-| VEGF × 3Q50 | 238 | 247 | 9 |
 | MYC_Pu22 × 4PLX | 208 | 209 | 1 |
 
-Repeat passes recovered two cells that were short earlier in the night (NRAS × 1CSL and
-NRAS × 3Q50, both now complete), which is the retry logic working as designed.
+**36 unscored ligand-cell pairs out of 10,474 docked, 0.34 % of the benchmark.** Seven cells were
+short at the first pass; repeat passes recovered four of them in full (NRAS × 1CSL, NRAS × 3Q50,
+VEGF × 1CSL, VEGF × 3Q50, VEGF × 4PLX and BCL2 × 4PLX), which is the retry logic working as designed.
+The three that remain are the two 2GDI cells and a single ligand in MYC_Pu22 × 4PLX.
 
 Each is one shard that `rxcmd` killed with SIGSEGV (rc = −11) under 12-way concurrency, or that the
 25-minute per-shard timeout stopped, and that did not recover across repeat passes.
