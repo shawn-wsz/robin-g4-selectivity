@@ -1,5 +1,20 @@
 # The tool to build, and the three weeks to build it
 
+> **Superseded on scope and ordering by [`plan_v5.md`](plan_v5.md)**, supplied by shawnwang on
+> 2026-12-22 once background compute stopped being a constraint. Plan v5 orders the work by what
+> blocks what rather than by calendar, restores the items that had been cut for cost, and keeps
+> only the items cut for *validity* as dead. **Where this page and plan v5 differ, v5 governs.**
+> Three corrections to v5, established here and carried into the run:
+> its §8 asks whether the "1.04 within the RNA quadruplex" figure is a lift — it is, an AUPRC lift
+> over a 0.3952 base rate on n = 248, not an AUROC [VERIFIED,
+> `../phase4b_physics_interaction_model/results.md`]; its §4 treats G4LDB as unverified, when
+> G4-QuadScreen was built from it over hTel, cMYC, KRAS, cKIT1 and cKIT2, so the dataset exists and
+> the live risk is instead that its endpoint is stabilisation by FRET or melting rather than the
+> SMM binding readout, making §4 cross-assay as well as cross-dataset; and its §7 attributes the
+> atom-pair cut to an inverted signal, when the inversion was TERRA's docking *score* and the
+> contact features failed for the separate measured reasons in §1 of
+> [`diagnosis_and_plan.md`](diagnosis_and_plan.md).
+
 Revised 2026-12-22 after review. The earlier version of this plan was too long and put the
 receptor arm on the critical path. This is the decision, and the four files below are the detail
 behind it.
