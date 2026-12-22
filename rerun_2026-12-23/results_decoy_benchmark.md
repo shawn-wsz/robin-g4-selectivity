@@ -46,6 +46,26 @@ TERRA/3IBK 0.4595 — meaning rDock's score on the deposited quadruplex *anti*-r
 three CIs contain 0.5, so none of them is individually a result; together with the 87 % figure they
 are what "at chance" looks like across a panel.
 
+## The rank agreement, which sharpens the statement
+
+The prereg asks for the Spearman ρ between each pair's two score sets beside the win rate. It
+separates two readings that "win rate ≈ 0.5" cannot:
+
+> **ρ mean 0.306, median 0.326, range −0.045 to 0.645 across 40 comparisons. None exceeds 0.7.**
+
+So the receptor is **not** being ignored. Swapping a quadruplex for a riboswitch changes the ranking
+substantially — at ρ ≈ 0.31 the two orderings share about a tenth of their variance. The scoring
+function is doing receptor-specific work; **none of that work tracks the experiment.** Put together
+with the win rate and the 87 % figure, the finding is not "docking ignores the receptor" but the
+more specific and more damaging *"docking responds to the receptor and the response is noise with
+respect to binding."*
+
+The extremes are informative in the same direction. The highest agreement is TERRA/3IBK against
+2QWY at 0.645 — two site-placed cells, one on a telomeric repeat and one on a SAM-II riboswitch. The
+lowest three are all CKIT/4WO2, at ρ ≈ 0, meaning 4WO2 produces an ordering essentially unrelated to
+any decoy's — and 4WO2's own AUROC is 0.4661, below chance. A receptor can be maximally distinctive
+and maximally uninformative at the same time.
+
 ## The primary stratum, all 25 comparisons
 
 Each row: the same ligands, the same program and settings, docked into the real receptor and into a
