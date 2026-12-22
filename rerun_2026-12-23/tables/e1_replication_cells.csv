@@ -150,3 +150,8 @@ F-RNA-primary,desc+intensive,real,47,,438,143,0.650587
 F-RNA-primary,desc+intensive,real,48,,438,143,0.639611
 F-RNA-primary,desc+intensive,real,49,,438,143,0.650326
 F-RNA-vs-silent,desc207,real,0,,19032,604,0.665164
+F-RNA-vs-silent,desc207,real,1,,19032,604,0.661542
+F-RNA-vs-silent,desc207,real,2,,19032,604,0.654819
+F-RNA-vs-silent,desc207,real,3,,19032,604,0.646744
+F-RNA-vs-silent,desc207,real,4,,19032,604,0.658417
+F-RNA-vs-silent,desc207,real,5,,19032,604,0.684203

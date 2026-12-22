@@ -55,7 +55,8 @@ the licence claim, because the spine's ECFP cell is confounded**: ECFP is fitted
 `HistGradientBoosting` while the descriptor blocks use the EBM, so the comparison varies the model
 and the block together. The prereg names this confound and hands the question to item E1, which
 fits `HistGradientBoosting` on *both* blocks across 50 partitions. **E1's number carries the claim;
-this table's does not.** What the spine does establish is narrower and still worth having: **the
+this table's does not** — and E1 confirms it at +0.0133 over 50 partitions, while also showing the
+model choice to be the larger effect (§3a). What the spine does establish is narrower and still worth having: **the
 explainable additive model pays no accuracy price** — at `interactions=0` and one curve per named
 term it reaches 0.7073, above the HistGB `desc` partition mean of 0.6918 from §0 Amendment 1.
 
@@ -122,15 +123,24 @@ what the ligand does.
 means accepting some accuracy cost for readability. Measured on **identical partitions and identical
 rows**, there is no cost and the sign is the other way:
 
-| cell | block | EBM − HistGradientBoosting | sd | wins |
-|---|---|---|---|---|
-| `F-RNA-primary` | `desc207` | **+0.0386** | 0.0199 | **10/10** |
+| comparison on `F-RNA-primary`, identical partitions | difference | sd | wins |
+|---|---|---|---|
+| EBM `desc207` − HistGB `desc207` | +0.0386 | 0.0199 | 10/10 |
+| EBM `desc207` − HistGB `ecfp` | **+0.0278** | 0.0142 | **10/10** |
+| EBM `desc+intensive` − HistGB `ecfp` | **+0.0386** | 0.0145 | **10/10** |
+| **EBM `intensive` (17 terms) − HistGB `ecfp` (2048 bits)** | **+0.0509** | 0.0104 | **10/10** |
 
 The additive model with one curve per named term and no interactions beats the black-box boosting
-machine by 0.039 AUROC on the backbone-matched cell, on every partition. **On this cell the
-interpretable model is the more accurate one.** That is the most consequential single number in §1
-for how the rest of the project should be built: there is no accuracy argument left for preferring
-an opaque model here.
+machine by 0.039 on the same block, and **seventeen interpretable shape terms beat 2048 fingerprint
+bits by 0.051, on every partition.** On this cell the interpretable model is simply the more accurate
+one, so there is no accuracy argument left for preferring an opaque model here.
+
+This also resolves §1's licence question in a way §1 did not anticipate. Item E1, which fits
+`HistGradientBoosting` on *both* blocks across 50 partitions, confirms the claim within a model class
+— `ecfp` − `desc207` = **+0.0133**, the committed figure being +0.009. But the model choice is worth
+two to four times that in the other direction. **The fingerprint advantage is real and it is smaller
+than the cost of using the wrong model class to measure it.** Full numbers and two cautions in
+[`results_e_replication.md`](results_e_replication.md).
 
 ## 4. Leave-one-target-out — pending at the time of writing
 
