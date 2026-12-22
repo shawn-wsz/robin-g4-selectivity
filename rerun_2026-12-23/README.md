@@ -43,11 +43,15 @@ is informative, not because real and decoy receptors are equally informative. Th
 being ignored either: swapping one in changes the ranking substantially (ρ ≈ 0.29) and none of that
 change tracks binding.
 
-**4. The interpretable model is the accurate one on the cell that matters.** On the backbone-matched
-primary cell, paired on identical partitions: the EBM on 207 descriptors beats HistGradientBoosting
-on the same block by +0.0386, and **17 shape terms in an additive model beat 2048 fingerprint bits in
-a boosting machine by +0.0509, on 10 of 10 partitions.** §1's licence claim is true within a model
-class and smaller than the cost of using the wrong model class to measure it.
+**4. The interpretable model is the accurate one, on both cells.** Paired on identical partitions and
+identical rows, the EBM on 207 descriptors beats HistGradientBoosting on the same block by
+**+0.0386** on the 438-row primary cell and **+0.0408** on the 19,032-row variant, **10 of 10
+partitions each** — and on the primary cell 17 shape terms in an additive model beat 2048 fingerprint
+bits in a boosting machine by **+0.0509**. §1's licence claim (fingerprints over descriptors) is true
+within a model class, confirmed at +0.0133 over 50 partitions, and **smaller than the cost of using
+the wrong model class to measure it**. The one term the model leans on that is readable as chemistry
+is planarity: `pbf` is rank 5 of 224 and its curve falls monotonically, scoring flat molecules up and
+switching sign at 0.76 Å of out-of-plane deviation.
 
 **5. Structure generation is worth one target, so Gate 3 is the only gate that matters.** The
 published loop-length rules call 7 of 15 ROBIN constructs **NOT BUILDABLE** as intramolecular
