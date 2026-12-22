@@ -116,3 +116,50 @@ stratum**, and on a predicted receptor a decoy win is **ambiguous** — it can m
 function cannot tell receptors apart, or that the model is simply wrong. The experimental stratum
 carries the claim; anything built rather than deposited is supporting evidence at most and says so
 in every caption.
+
+---
+
+# Amendment 1 — cavity modes, 2026-12-23
+
+**Written after the cavity probe and before any new docking cell ran.** The probe is a property of
+the receptors, not a result of the benchmark, so running it first does not pre-empt anything; the
+site-placement rule below has to be fixed in writing because the probe's answer decides it.
+
+**The probe reproduces Phase 3 exactly** on all seven committed receptors — 2M18 0, 3IBK 0, 7X8M 0,
+6T2G 1 at 275.625 Å³, 2O3M 4 at 585.25 Å³, 4WO2 8 at 1694.88 Å³, 1CSL 1 at 1031.25 Å³. That is the
+stop condition met for the whole rDock toolchain on this machine, down to the cavity volumes.
+
+On the four new decoys:
+
+| decoy | heavy atoms | blind cavities | volume Å³ | cavity mode used |
+|---|---|---|---|---|
+| 1CSL | 595 | 1 | 1031.25 | blind (as committed) |
+| 2GDI | 1673 | 7 | 2990.88 | blind |
+| 2QWY | 1119 | **0** | 0.0 | **reference, deposited SAM** |
+| 3Q50 | 702 | **0** | 0.0 | **reference, deposited preQ1 (PRF)** |
+| 4PLX | 1568 | **0** | 0.0 | **reference, deposited A23** |
+
+**§3's confound is weaker than §3 assumed, and the benchmark is better for it.** §3 predicted that
+the riboswitches would all return large pockets while the quadruplexes returned none, making a
+decoy win hard to separate from a pocket-geometry effect. Three of the four do not: 2QWY, 3Q50 and
+4PLX return no blind cavity, exactly like the quadruplexes 3IBK and 7X8M. So the decoy set now
+spans both conditions — two cavity-bearing (1CSL, 2GDI) and three cavity-free — and so does the
+real-receptor set — three cavity-bearing (6T2G, 2O3M, 4WO2) and two cavity-free (3IBK, 7X8M).
+Enclosure is therefore **crossed with** receptor class rather than confounded with it, and the
+pre-specified per-decoy breakdown in §3.3 reads it off directly. This is recorded as a change in
+the strength of a declared confound, not as a new hypothesis.
+
+**The site-placement rule, fixed now and applied to both strata alike:** where blind detection
+returns no cavity, the cavity is placed on the entry's **deposited cognate ligand**. That is the
+same rule Phase 3 applied to KRAS 7X8M, whose cavity was placed on deposited berberine, so real and
+decoy receptors are treated identically. Where an entry carries more than one candidate the one
+chosen is named in the table above and in the job list, before the run.
+
+**One limitation this creates, stated now.** 4PLX is a triple helix and its A23 is not a
+small-molecule binding site in the sense berberine is for KRAS; it is a discrete deposited
+heteroatom group at a defined position. 4PLX's cell is therefore the weakest-sited of the five and
+is flagged as such wherever it appears. It remains the within-decoy control of §3.2 because it is
+the only non-quadruplex, non-pocket receptor in the set.
+
+**Cavity mode travels with every number**, so a blind cell is never silently compared with a
+site-placed one, per Phase 3's own convention.

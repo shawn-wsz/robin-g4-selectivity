@@ -6,3 +6,7 @@ receptor,target,is_quadruplex,mode,n_heavy_atoms,sphere_radius_A,n_cavities,tota
 2O3M,CKIT,1,blind,469,23.86,4,585.25,184.5
 4WO2,CKIT,1,blind,944,26.33,8,1694.88,422.75
 1CSL,non-G4 decoy,0,blind,595,29.62,1,1031.25,1031.25
+2GDI,non-G4 decoy,0,blind,1673,42.79,7,2990.88,1519.12
+2QWY,non-G4 decoy,0,blind,1119,41.42,0,0.0,
+3Q50,non-G4 decoy,0,blind,702,31.3,0,0.0,
+4PLX,non-G4 decoy,0,blind,1568,48.53,0,0.0,
