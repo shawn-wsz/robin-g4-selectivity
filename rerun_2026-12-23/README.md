@@ -84,6 +84,23 @@ run.**
 | **§1 spine, 110 block cells** | **NO.** `s1_spine.py` was written and launched without one. Disclosed at the top of [`prereg_s1_spine.md`](prereg_s1_spine.md); those cells are reported as exploratory with a code-fixed analysis path. |
 | §1 receptor one-hot + retention reading | **yes** — registered in that same file before they ran |
 
+## Scope — what this run was and was not asked to do
+
+In scope and done: plan v5 **§0** (ΔZ refit), **§1** (the spine), **§2** (the xTB bet and the decoy
+benchmark), **item E** (replication and nested CV), **item F** (generated structures, preparation
+only — no web service was used), **item G** (external predictors, time-boxed and last).
+
+Not in scope, not started: **§4, the G4LDB arm.** `RUN_CORRECTIONS.md` §2 records why it is harder
+than it looks — every target in G4LDB is a quadruplex, so it supplies **no non-quadruplex negative
+class** and cannot test the fold label as this project defines it. What it can test is enrichment of
+known binders among ranked compounds, a weaker and different claim. That distinction is recorded, not
+acted on.
+
+`RUN_CORRECTIONS.md` §1 was applied throughout: the reported quantity is the win rate, no individual
+gap is described as a defeat, and **0 of 40 comparisons have a gap exceeding their own cells' CI
+widths** — the correction's point, now measured across the whole benchmark rather than the five rows
+it was written about.
+
 ## Plan v5 §7, the validity cuts — not started, as instructed
 
 No MD as an energetics arm. No atom-pair features built on docking scores. No claim about where on a
