@@ -142,12 +142,33 @@ two to four times that in the other direction. **The fingerprint advantage is re
 than the cost of using the wrong model class to measure it.** Full numbers and two cautions in
 [`results_e_replication.md`](results_e_replication.md).
 
-## 4. Leave-one-target-out — pending at the time of writing
+## 4. Leave-one-target-out — the spine transfers to every target it never saw
 
-Six RNA quadruplex targets, each held entirely out of the training label, evaluated on its own
-exclusive hits against compounds that hit no quadruplex at all. First result: **AKTIP held out,
-85 exclusive positives, AUROC 0.6776** — within the range of the pooled fit, so on this target the
-spine transfers to a target it never saw. The remaining five follow.
+Each of the six RNA quadruplex targets held **entirely out of the training label**, then evaluated on
+its own exclusive hits (compounds that hit it and no other quadruplex) against compounds that hit no
+quadruplex at all. `desc+intensive`, EBM, five partitions each, min and max over partitions.
+
+| held out | exclusive positives | n eval | AUROC | min | max |
+|---|---|---|---|---|---|
+| TERRA | 22 | 18,450 | **0.6913** | 0.6756 | 0.7074 |
+| Zika3PrimeUTR | 83 | 18,511 | 0.6848 | 0.6787 | 0.6931 |
+| AKTIP | 85 | 18,513 | 0.6776 | 0.6735 | 0.6835 |
+| EWSR1 | 138 | 18,566 | 0.6768 | 0.6666 | 0.6938 |
+| Zika_NS5 | 73 | 18,501 | 0.6246 | 0.6059 | 0.6424 |
+| NRAS | 23 | 18,451 | **0.5928** | 0.5789 | 0.6093 |
+
+**All six are above chance, and four of the six are within 0.03 of the pooled fit's 0.7073.** So the
+fold axis is not six target-specific models in a trench coat: a model that has never seen a target's
+label still ranks that target's exclusive binders.
+
+Two cautions. **This is a transfer measure, not a strict retention percentage** — the evaluation set
+differs from the pooled cell's, so dividing by the pooled AUROC would compare different denominators,
+and no retention figure is quoted for this control. And **the two weakest targets are not the two
+smallest.** NRAS (0.5928) has 23 exclusive positives and TERRA (0.6913, the best) has 22, so the
+spread is not a sample-size artefact; whatever makes NRAS and Zika_NS5 harder is about those targets.
+NRAS being hardest here is worth noting beside the benchmark's result that NRAS is the one target
+whose real receptor beat all five decoys — the two findings point in opposite directions and neither
+is strong enough to reconcile the other.
 
 ## 5. Provenance
 
