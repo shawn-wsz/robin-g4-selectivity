@@ -1,0 +1,73 @@
+{
+  "experiment": "5b-2 mutant control audit",
+  "a1_self_check": {
+    "checked": true,
+    "rows_matched": 36,
+    "columns": [
+      "g4hunter",
+      "n_tracts_G3",
+      "n_tracts_G2"
+    ],
+    "mismatches": {
+      "g4hunter": 0,
+      "n_tracts_G3": 0,
+      "n_tracts_G2": 0
+    }
+  },
+  "pair": {
+    "length_equal": true,
+    "length": 41,
+    "n_G": {
+      "wt": 24,
+      "mutant": 14,
+      "ratio": 0.583,
+      "pct_change": -41.7
+    },
+    "n_C": {
+      "wt": 11,
+      "mutant": 18
+    },
+    "pct_GC": {
+      "wt": 85.37,
+      "mutant": 78.05,
+      "abs_change": 7.32
+    },
+    "g4hunter": {
+      "wt": 0.805,
+      "mutant": -0.341
+    },
+    "g4hunter_win25_max": {
+      "wt": 1.0,
+      "mutant": -0.16
+    },
+    "max_G_run": {
+      "wt": 2,
+      "mutant": 1
+    },
+    "n_tracts_G2": {
+      "wt": 10,
+      "mutant": 0
+    },
+    "n_tracts_G3": {
+      "wt": 0,
+      "mutant": 0
+    },
+    "intramolecular_4x_G3": {
+      "wt": 0,
+      "mutant": 0
+    },
+    "intramolecular_4x_G2": {
+      "wt": 1,
+      "mutant": 0
+    }
+  },
+  "composition_matched": false,
+  "wt_vs_robin_g4": {
+    "g4hunter_rank_of_wt": 16,
+    "n_robin_g4": 15,
+    "robin_g4_g4hunter_min": 1.119,
+    "robin_g4_g4hunter_max": 3.263,
+    "robin_g4_clearing_A1_G3": 8,
+    "robin_g4_clearing_A1_G2": 11
+  }
+}
