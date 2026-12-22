@@ -7,7 +7,7 @@ results. The receptor one-hot control and the retention reading were registered 
 
 ## The headline, and it is not the one §1 expected
 
-**Eighteen intensive shape and planarity terms beat 207 two-dimensional descriptors on the
+**Seventeen intensive shape and planarity terms beat 207 two-dimensional descriptors on the
 backbone-matched primary cell** — 0.7014 against 0.6782, paired, descriptors losing on **0 of 10**
 partitions. On the 19,032-row variant the ordering reverses and descriptors win by a wide margin
 (0.7062 against 0.6281, 10 of 10). The same seventeen terms are the best block on one cell and a
