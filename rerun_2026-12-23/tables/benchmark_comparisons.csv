@@ -24,10 +24,15 @@ KRAS,primary,kras_7x8m_rdock_ref_s1,7X8M,reference,kras_2gdi_rdock_ref_s1,2GDI,r
 KRAS,primary,kras_7x8m_rdock_ref_s1,7X8M,reference,kras_2qwy_rdock_ref_s1,2QWY,reference,yes,yes,236,86,236,236,0.5352,0.4597,0.6084,0.5519,0.4769,0.6286,-0.0167,yes,no,0.5264
 KRAS,primary,kras_7x8m_rdock_ref_s1,7X8M,reference,kras_3q50_rdock_ref_s1,3Q50,reference,yes,yes,236,86,236,236,0.5352,0.4597,0.6084,0.5344,0.4587,0.6132,0.0008,no,no,0.3879
 KRAS,primary,kras_7x8m_rdock_ref_s1,7X8M,reference,kras_4plx_rdock_ref_s1,4PLX,reference,yes,yes,236,86,236,236,0.5352,0.4597,0.6084,0.5542,0.4725,0.6377,-0.019,yes,no,0.4664
+MYC_Pu22,extension,myc_pu22_6yy4_rdock_blind_s1,6YY4,blind,myc_pu22_1csl_rdock_blind_s1,1CSL,blind,yes,no,209,59,209,209,0.5591,0.47,0.6439,0.5102,0.4251,0.5968,0.0489,no,no,0.0668
+MYC_Pu22,extension,myc_pu22_6yy4_rdock_blind_s1,6YY4,blind,myc_pu22_2gdi_rdock_ref_s1,2GDI,reference,no,no,188,59,209,188,0.5658,0.4739,0.6546,0.5311,0.4409,0.6228,0.0347,no,no,0.0861
+MYC_Pu22,extension,myc_pu22_6yy4_rdock_blind_s1,6YY4,blind,myc_pu22_2qwy_rdock_ref_s1,2QWY,reference,no,no,209,59,209,209,0.5591,0.47,0.6439,0.4934,0.3992,0.5834,0.0656,no,no,0.206
+MYC_Pu22,extension,myc_pu22_6yy4_rdock_blind_s1,6YY4,blind,myc_pu22_3q50_rdock_ref_s1,3Q50,reference,no,no,209,59,209,209,0.5591,0.47,0.6439,0.5441,0.458,0.6262,0.015,no,no,0.4506
+MYC_Pu22,extension,myc_pu22_6yy4_rdock_blind_s1,6YY4,blind,myc_pu22_4plx_rdock_ref_s1,4PLX,reference,no,no,208,59,209,208,0.5577,0.4705,0.6456,0.5246,0.4359,0.6162,0.0331,no,no,0.2158
 NRAS,extension,nras_7sxp_rdock_blind_s1,7SXP,blind,nras_1csl_rdock_blind_s1,1CSL,blind,yes,yes,231,92,242,231,0.5236,0.4462,0.6008,0.4847,0.4068,0.5601,0.0389,no,no,0.3165
 NRAS,extension,nras_7sxp_rdock_blind_s1,7SXP,blind,nras_2gdi_rdock_ref_s1,2GDI,reference,no,yes,242,92,242,242,0.5259,0.448,0.6057,0.4481,0.3712,0.5192,0.0778,no,no,0.2358
 NRAS,extension,nras_7sxp_rdock_blind_s1,7SXP,blind,nras_2qwy_rdock_ref_s1,2QWY,reference,no,yes,242,92,242,242,0.5259,0.448,0.6057,0.4169,0.3406,0.4941,0.109,no,no,0.4497
-NRAS,extension,nras_7sxp_rdock_blind_s1,7SXP,blind,nras_3q50_rdock_ref_s1,3Q50,reference,no,yes,226,76,242,226,0.5383,0.4599,0.619,0.5183,0.4353,0.5977,0.02,no,no,0.4484
+NRAS,extension,nras_7sxp_rdock_blind_s1,7SXP,blind,nras_3q50_rdock_ref_s1,3Q50,reference,no,yes,242,92,242,242,0.5259,0.448,0.6057,0.5083,0.4345,0.5808,0.0176,no,no,0.4272
 NRAS,extension,nras_7sxp_rdock_blind_s1,7SXP,blind,nras_4plx_rdock_ref_s1,4PLX,reference,no,yes,242,92,242,242,0.5259,0.448,0.6057,0.4783,0.397,0.5525,0.0475,no,no,0.4029
 TERRA,primary,terra_3ibk_rdock_face_s1,3IBK,tetrad-face,terra_1csl_rdock_blind_s1,1CSL,blind,no,yes,248,98,248,248,0.4595,0.3858,0.538,0.5044,0.4282,0.5789,-0.0449,yes,no,0.1021
 TERRA,primary,terra_3ibk_rdock_face_s1,3IBK,tetrad-face,terra_2gdi_rdock_ref_s1,2GDI,reference,no,yes,234,98,248,234,0.4425,0.3671,0.5214,0.5047,0.4309,0.5819,-0.0622,yes,no,0.5013

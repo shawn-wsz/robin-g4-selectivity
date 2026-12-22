@@ -8,19 +8,20 @@ The reported quantity is the win rate with its Wilson interval. No individual ga
 | stratum | comparisons | decoy wins | win rate | 95% Wilson | excludes 0.5 | median gap (real − decoy) | gaps beyond both CI widths |
 |---|---|---|---|---|---|---|---|
 | PRIMARY: 3 pre-registered targets | 25 | 14 | 0.560 | 0.371 – 0.733 | **no** | -0.0095 | 0 |
-| SECONDARY: extension targets | 15 | 7 | 0.467 | 0.248 – 0.699 | **no** | +0.0138 | 0 |
-| pooled, all comparisons | 40 | 21 | 0.525 | 0.375 – 0.671 | **no** | -0.0029 | 0 |
-| MODE-MATCHED, all targets | 10 | 5 | 0.500 | 0.237 – 0.763 | **no** | -0.0080 | 0 |
+| SECONDARY: extension targets | 20 | 7 | 0.350 | 0.181 – 0.567 | **no** | +0.0251 | 0 |
+| pooled, all comparisons | 45 | 21 | 0.467 | 0.329 – 0.609 | **no** | +0.0021 | 0 |
+| MODE-MATCHED, all targets | 11 | 5 | 0.455 | 0.213 – 0.720 | **no** | +0.0008 | 0 |
 | mode-matched, primary targets | 7 | 4 | 0.571 | 0.251 – 0.842 | **no** | -0.0167 | 0 |
 | construct-exact only | 40 | 21 | 0.525 | 0.375 – 0.671 | **no** | -0.0029 | 0 |
-| per decoy: 1CSL | 8 | 4 | 0.500 | 0.215 – 0.785 | **no** | -0.0137 | 0 |
-| per decoy: 2GDI | 8 | 5 | 0.625 | 0.306 – 0.863 | **no** | -0.0185 | 0 |
-| per decoy: 2QWY | 8 | 3 | 0.375 | 0.137 – 0.694 | **no** | +0.0226 | 0 |
-| per decoy: 3Q50 | 8 | 4 | 0.500 | 0.215 – 0.785 | **no** | -0.0032 | 0 |
-| per decoy: 4PLX | 8 | 5 | 0.625 | 0.306 – 0.863 | **no** | -0.0049 | 0 |
+| per decoy: 1CSL | 9 | 4 | 0.444 | 0.189 – 0.733 | **no** | +0.0175 | 0 |
+| per decoy: 2GDI | 9 | 5 | 0.556 | 0.267 – 0.811 | **no** | -0.0054 | 0 |
+| per decoy: 2QWY | 9 | 3 | 0.333 | 0.121 – 0.646 | **no** | +0.0315 | 0 |
+| per decoy: 3Q50 | 9 | 4 | 0.444 | 0.189 – 0.733 | **no** | +0.0008 | 0 |
+| per decoy: 4PLX | 9 | 5 | 0.556 | 0.267 – 0.811 | **no** | -0.0004 | 0 |
 | per target: BCL2 | 5 | 3 | 0.600 | 0.231 – 0.882 | **no** | -0.0108 | 0 |
 | per target: CKIT | 10 | 8 | 0.800 | 0.490 – 0.943 | **no** | -0.0395 | 0 |
 | per target: KRAS | 10 | 2 | 0.200 | 0.057 – 0.510 | **no** | +0.0379 | 0 |
+| per target: MYC_Pu22 | 5 | 0 | 0.000 | 0.000 – 0.434 | **yes** | +0.0347 | 0 |
 | per target: NRAS | 5 | 0 | 0.000 | 0.000 – 0.434 | **yes** | +0.0475 | 0 |
 | per target: TERRA | 5 | 4 | 0.800 | 0.376 – 0.964 | **no** | -0.0449 | 0 |
 | per target: VEGF | 5 | 4 | 0.800 | 0.376 – 0.964 | **no** | -0.0073 | 0 |
@@ -54,10 +55,15 @@ The reported quantity is the win rate with its Wilson interval. No individual ga
 | KRAS | 7X8M | reference | 2QWY | reference | 236 | 0.5352 | 0.5519 | -0.0167 | yes |
 | KRAS | 7X8M | reference | 3Q50 | reference | 236 | 0.5352 | 0.5344 | +0.0008 | no |
 | KRAS | 7X8M | reference | 4PLX | reference | 236 | 0.5352 | 0.5542 | -0.0190 | yes |
+| MYC_Pu22 | 6YY4 | blind | 1CSL | blind | 209 | 0.5591 | 0.5102 | +0.0489 | no |
+| MYC_Pu22 | 6YY4 | blind | 2GDI | reference | 188 | 0.5658 | 0.5311 | +0.0347 | no |
+| MYC_Pu22 | 6YY4 | blind | 2QWY | reference | 209 | 0.5591 | 0.4934 | +0.0656 | no |
+| MYC_Pu22 | 6YY4 | blind | 3Q50 | reference | 209 | 0.5591 | 0.5441 | +0.0150 | no |
+| MYC_Pu22 | 6YY4 | blind | 4PLX | reference | 208 | 0.5577 | 0.5246 | +0.0331 | no |
 | NRAS | 7SXP | blind | 1CSL | blind | 231 | 0.5236 | 0.4847 | +0.0389 | no |
 | NRAS | 7SXP | blind | 2GDI | reference | 242 | 0.5259 | 0.4481 | +0.0778 | no |
 | NRAS | 7SXP | blind | 2QWY | reference | 242 | 0.5259 | 0.4169 | +0.1090 | no |
-| NRAS | 7SXP | blind | 3Q50 | reference | 226 | 0.5383 | 0.5183 | +0.0200 | no |
+| NRAS | 7SXP | blind | 3Q50 | reference | 242 | 0.5259 | 0.5083 | +0.0176 | no |
 | NRAS | 7SXP | blind | 4PLX | reference | 242 | 0.5259 | 0.4783 | +0.0475 | no |
 | TERRA | 3IBK | tetrad-face | 1CSL | blind | 248 | 0.4595 | 0.5044 | -0.0449 | yes |
 | TERRA | 3IBK | tetrad-face | 2GDI | reference | 234 | 0.4425 | 0.5047 | -0.0622 | yes |

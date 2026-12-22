@@ -6,14 +6,14 @@ pre-registration is dated and committed before the numbers it governs existed, w
 exception** (§1, see below). Every number carries a provenance tag. What failed is reported as
 plainly as what worked.
 
-## The six results, shortest form
+## The seven results, shortest form
 
 | item | result | where |
 |---|---|---|
 | **§0 ΔZ refit** | **ΔZ does not open; the binary stands.** The declared failure branch, with the mechanism identified. | [`results_s0_deltaZ.md`](results_s0_deltaZ.md) |
 | **§1 spine** | **17 size-normalised shape terms beat 207 descriptors** where size is matched out, and the explainable model beats the black box. | [`results_s1_spine.md`](results_s1_spine.md) |
 | **§2 xTB bet** | **Lost on its own terms.** Electronic structure beats geometry and adds nothing to 2D descriptors. | [`results_s2_xtb.md`](results_s2_xtb.md) |
-| **Decoy benchmark** | **Scoring cannot tell a quadruplex receptor from another structured RNA** — and 34 of 39 cells are at chance. | [`results_decoy_benchmark.md`](results_decoy_benchmark.md) |
+| **Decoy benchmark** | **Scoring cannot tell a quadruplex receptor from another structured RNA** — and 39 of 44 cells are at chance. | [`results_decoy_benchmark.md`](results_decoy_benchmark.md) |
 | **Item E** | **The licence claim survives 50 partitions** at +0.0133; the model choice is the larger effect. | [`results_e_replication.md`](results_e_replication.md) |
 | **Item F** | **Generation would add exactly one target.** Gates fixed, scorer verified, sequences listed. | [`prereg_f_structure_generation.md`](prereg_f_structure_generation.md) |
 | **Item G** | **GerNA-Bind is trained on ROBIN**, so it cannot check this project. | [`results_g_external_predictors.md`](results_g_external_predictors.md) |
@@ -34,11 +34,14 @@ mostly-intensive GFN2 terms failed *despite* not being heavy-atom count — the 
 block is genuinely electronic and the descriptors already knew what it knew. A redundancy result at
 ~0.69 AUROC is what a well-specified feature set hitting a noisy label looks like.
 
-**3. Structure-based scoring is at chance here, and that is a measurement, not a gap.** 34 of 39
+**3. Structure-based scoring is at chance here, and that is a measurement, not a gap.** **39 of 44**
 docking cells have a bootstrap CI containing 0.5. One real quadruplex receptor out of ten clears
-chance; a SAM-II riboswitch manages it too; three real receptors *anti*-rank ROBIN's hits. The decoy
-win rate is 0.560 (0.371–0.733) on the pre-registered 25 comparisons because almost nothing is
-informative, not because real and decoy receptors are equally informative.
+chance; a non-quadruplex RNA manages it too; three real receptors *anti*-rank ROBIN's hits. The decoy
+win rate is 0.560 (0.371–0.733) on the pre-registered 25 comparisons, and **0 of 45 comparisons have
+a gap exceeding their own cells' CI widths** — so the win rate sits at chance because almost nothing
+is informative, not because real and decoy receptors are equally informative. The receptor is not
+being ignored either: swapping one in changes the ranking substantially (ρ ≈ 0.29) and none of that
+change tracks binding.
 
 **4. The interpretable model is the accurate one on the cell that matters.** On the backbone-matched
 primary cell, paired on identical partitions: the EBM on 207 descriptors beats HistGradientBoosting

@@ -15,22 +15,24 @@ win rate alone does not.
 | stratum | comparisons | decoy wins | win rate | 95 % Wilson | excludes 0.5 |
 |---|---|---|---|---|---|
 | **PRIMARY — 3 pre-registered targets** | **25** | 14 | **0.560** | **0.371 – 0.733** | **no** |
-| SECONDARY — extension targets (Amd. 3) | 15 | 7 | 0.467 | 0.248 – 0.699 | no |
-| pooled | 40 | 21 | 0.525 | 0.375 – 0.671 | no |
-| mode-matched, all targets (Amd. 2) | 10 | 5 | 0.500 | 0.237 – 0.763 | no |
+| SECONDARY — extension targets (Amd. 3) | 20 | 7 | 0.350 | 0.181 – 0.567 | no |
+| pooled | 45 | 21 | 0.467 | 0.329 – 0.609 | no |
+| mode-matched, all targets (Amd. 2) | 11 | 5 | 0.455 | 0.213 – 0.720 | no |
 | mode-matched, primary targets | 7 | 4 | 0.571 | 0.251 – 0.842 | no |
 | construct-exact only | 40 | 21 | 0.525 | 0.375 – 0.671 | no |
 
-The primary and mode-matched readings **agree**, so Amendment 2's tie-break — report the
-mode-matched figure where they disagree — is not invoked. The pooled figure is shown as the less
-controlled number, per that amendment.
+**Every interval contains 0.5, so every stratum gives the same answer**, and Amendment 2's tie-break —
+report the mode-matched figure where it disagrees with the pooled one — is not invoked. The point
+estimates do move: the pre-registered 25 lean slightly toward the decoys at 0.560 and the extension's
+20 lean the other way at 0.350. **Neither lean is resolvable**, and per Amendment 3 the
+pre-registered three-target figure is the one that carries the claim.
 
 ## No individual gap is a result, and now that is measured rather than asserted
 
 The prereg's rule — report the win rate, never an individual gap — was a methodological choice. It
 is now a measurement:
 
-> **0 of 40 comparisons have a gap larger than either of its own cells' bootstrap CI widths.**
+> **0 of 45 comparisons have a gap larger than either of its own cells' bootstrap CI widths.**
 
 Not one. `RUN_CORRECTIONS.md` established this for the five committed Phase 3 rows, all of which
 carry `gap_exceeds_both_ci_widths = no` with gaps of 0.0175 to 0.0948 against intervals near 0.15.
@@ -43,13 +45,13 @@ is quoting noise.
 A win rate at 0.5 has two possible mechanisms: real and decoy receptors are *equally informative*, or
 **neither is informative** and the sign of each gap is noise. The data say unambiguously which:
 
-> **34 of 39 cells (87 %) have a 95 % bootstrap CI that contains 0.5.**
+> **39 of 44 cells (89 %) have a 95 % bootstrap CI that contains 0.5.**
 
 Of the five exceptions, **one is a real receptor above chance** (KRAS/6T2G, 0.6125, CI 0.5374–0.6879),
 **one is a decoy above chance** (VEGF ligands into 1CSL, 0.5924, CI 0.5154–0.6686), and **three are
 decoys significantly below chance** (BCL2→1CSL 0.3901, BCL2→2QWY 0.4214, NRAS→2QWY 0.4169).
 
-So **one of ten real quadruplex receptors scores above chance**, and a non-quadruplex riboswitch
+So **one of the ten real quadruplex receptors scores above chance**, and a non-quadruplex RNA
 manages it too. The win rate is near 0.5 because almost every cell is at chance, not because the two
 receptor classes are matched in informativeness. That is the stronger and more useful statement, and
 it is what the benchmark was built to find out.
@@ -64,7 +66,7 @@ are what "at chance" looks like across a panel.
 The prereg asks for the Spearman ρ between each pair's two score sets beside the win rate. It
 separates two readings that "win rate ≈ 0.5" cannot:
 
-> **ρ mean 0.306, median 0.326, range −0.045 to 0.645 across 40 comparisons. None exceeds 0.7.**
+> **ρ mean 0.294, median 0.316, range −0.045 to 0.645 across 45 comparisons. None exceeds 0.7.**
 
 So the receptor is **not** being ignored. Swapping a quadruplex for a riboswitch changes the ranking
 substantially — at ρ ≈ 0.31 the two orderings share about a tenth of their variance. The scoring
@@ -121,11 +123,11 @@ stratum: [`tables/benchmark_winrate.csv`](tables/benchmark_winrate.csv).
 
 | decoy | comparisons | win rate | 95 % Wilson |
 |---|---|---|---|
-| 1CSL (HIV-1 RRE IIB) | 8 | 0.500 | 0.215 – 0.785 |
-| 2GDI (TPP riboswitch) | 8 | 0.625 | 0.306 – 0.863 |
-| 2QWY (SAM-II riboswitch) | 8 | 0.375 | 0.137 – 0.694 |
-| 3Q50 (PreQ1 riboswitch) | 8 | 0.500 | 0.215 – 0.785 |
-| 4PLX (MALAT1 ENE triple helix) | 8 | 0.625 | 0.306 – 0.863 |
+| 1CSL (HIV-1 RRE IIB) | 9 | 0.444 | 0.189 – 0.733 |
+| 2GDI (TPP riboswitch) | 9 | 0.556 | 0.267 – 0.811 |
+| 2QWY (SAM-II riboswitch) | 9 | 0.333 | 0.121 – 0.646 |
+| 3Q50 (PreQ1 riboswitch) | 9 | 0.444 | 0.189 – 0.733 |
+| 4PLX (MALAT1 ENE triple helix) | 9 | 0.556 | 0.267 – 0.811 |
 
 **No decoy's interval excludes 0.5.** The pre-registered confound check — that a triple helix and
 riboswitches might behave differently from each other — comes out flat: 4PLX, a triple helix with no
@@ -135,36 +137,47 @@ quadruplex character at all, wins as often as the TPP riboswitch does.
 |---|---|---|---|---|
 | CKIT | 10 | 0.800 | 0.490 – 0.943 | both real receptors below chance |
 | TERRA | 5 | 0.800 | 0.376 – 0.964 | real receptor below chance |
-| BCL2 | 5 | 0.600 | 0.231 – 0.882 | |
 | VEGF | 5 | 0.800 | 0.376 – 0.964 | |
+| BCL2 | 5 | 0.600 | 0.231 – 0.882 | |
 | KRAS | 10 | 0.200 | 0.057 – 0.510 | the only target with a real receptor above chance |
-| **NRAS** | 5 | **0.000** | **0.000 – 0.435** | **the one interval that excludes 0.5** |
+| **NRAS** | 5 | **0.000** | **0.000 – 0.435** | **excludes 0.5** |
+| **MYC_Pu22** | 5 | **0.000** | **0.000 – 0.435** | **excludes 0.5; 6YY4 is not a MYC construct** |
 
-**NRAS is the single exception and it should not be over-read.** Its real receptor 7SXP beat all five
-decoys, and the interval 0.000–0.435 excludes 0.5. But 7SXP's own AUROC is 0.5259 with a CI of
-0.4480–0.6057 — *it is not itself distinguishable from chance*. The clean sweep is five comparisons
-against five decoys that happen to sit a little lower, on n = 5, with six targets tested. One target
-in six reaching nominal significance is what multiplicity produces. It is reported because it was
-pre-specified, not because it is believed.
+**Two targets are exceptions and neither should be over-read.** NRAS (7SXP) and MYC_Pu22 (6YY4) each
+beat all five decoys, giving intervals of 0.000–0.435 that exclude 0.5. Three reasons they carry
+little weight, all of them checkable in the table above:
+
+1. **Neither receptor is itself distinguishable from chance.** 7SXP scores 0.5259 (CI 0.4480–0.6057)
+   and 6YY4 scores 0.5591 (CI 0.4700–0.6439). A clean sweep of five comparisons against five decoys
+   that happen to sit a little lower is not the same thing as a receptor that works.
+2. **n = 5 each, and seven targets were tested.** Two nominal hits out of seven at the 5 % level is
+   more than the ~0.35 expected, but on intervals this wide it is well inside what multiplicity
+   produces, and both point the same way as the extension stratum's overall lean (0.350).
+3. **6YY4 is not a MYC construct** — it is a close variant by sequence, flagged in the Phase 3
+   receptor table and excluded from the construct-exact stratum. Half of this pair's evidence
+   therefore comes from a receptor of the right fold class and the wrong sequence.
+
+Both are reported because they were pre-specified, not because they are believed. If anything in this
+benchmark deserves a follow-up it is these two, with more decoys rather than more interpretation.
 
 ## The size control — Phase 4's embarrassment does not recur here
 
 Phase 4 found that **heavy-atom count reproduced a docking AUROC to four decimal places**, which made
 "is this arm a size proxy?" a standing question for every docking number in this project. It is now
-answered for the rDock arm, across all 42 cells:
+answered for the rDock arm, across all 46 rDock cells, the two Phase 3 repeat cells included:
 
 | quantity | value |
 |---|---|
-| mean AUROC of **heavy-atom count alone** | **0.4441** (range 0.3862 – 0.5407) |
-| mean AUROC of **docking** | 0.5024 |
-| mean \|AUROC(docking) − AUROC(heavy atoms)\| | **0.0909** |
-| mean \|ρ(score, heavy atoms)\| | **0.269** (max 0.698) |
-| cells within 0.01 of the heavy-atom AUROC | **2 of 42** |
+| mean AUROC of **heavy-atom count alone** | **0.4415** (range 0.3862 – 0.5407) |
+| mean AUROC of **docking** | 0.5035 |
+| mean \|AUROC(docking) − AUROC(heavy atoms)\| | **0.0919** |
+| mean \|ρ(score, heavy atoms)\| | **0.255** (max 0.698) |
+| cells within 0.01 of the heavy-atom AUROC | **2 of 46** |
 
 **Docking is not heavy-atom count in a new coat.** The two AUROCs differ by 0.09 on average, and the
-score-to-size rank correlation is moderate at 0.27 — the scoring function is not simply ranking by
+score-to-size rank correlation is moderate at 0.26 — the scoring function is not simply ranking by
 volume. The two coincidences (CKIT→1CSL 0.5342 against 0.5407, NRAS→2QWY 0.4169 against 0.4150) are
-what two near-misses out of 42 look like.
+what two near-misses out of 46 look like.
 
 Per-cell: [`tables/benchmark_size_control.csv`](tables/benchmark_size_control.csv).
 
@@ -172,7 +185,7 @@ Per-cell: [`tables/benchmark_size_control.csv`](tables/benchmark_size_control.cs
 some reason other than being size proxies — had they merely tracked molecular size, "at chance" would
 have been a statement about the ligand sets. It is not.
 
-One incidental fact worth recording: **heavy-atom count alone sits at 0.444, below chance**, on these
+One incidental fact worth recording: **heavy-atom count alone sits at 0.442, below chance**, on these
 per-target sets of all hits plus 150 non-hits at seed 0. On this construction ROBIN's hits are
 systematically *smaller* than its non-hits, which is the opposite of the usual assay-size bias and is
 the reverse of the direction §1's `size_only` control shows on the 19k variant (0.5249, above
@@ -204,21 +217,24 @@ ones rather than merely similar.
 
 | cell | scored | full set | unscored |
 |---|---|---|---|
+| MYC_Pu22 × 2GDI | 188 | 209 | **21** |
+| VEGF × 1CSL | 232 | 247 | 15 |
 | TERRA × 2GDI | 234 | 248 | 14 |
 | BCL2 × 4PLX | 215 | 229 | 14 |
-| NRAS × 1CSL | 231 | 242 | 11 |
-| NRAS × 3Q50 | 226 | 242 | 16 |
-| VEGF × 1CSL | 232 | 247 | 15 |
-| VEGF × 3Q50 | 238 | 247 | 9 |
 | VEGF × 4PLX | 236 | 247 | 11 |
+| VEGF × 3Q50 | 238 | 247 | 9 |
+| MYC_Pu22 × 4PLX | 208 | 209 | 1 |
+
+Repeat passes recovered two cells that were short earlier in the night (NRAS × 1CSL and
+NRAS × 3Q50, both now complete), which is the retry logic working as designed.
 
 Each is one shard that `rxcmd` killed with SIGSEGV (rc = −11) under 12-way concurrency, or that the
 25-minute per-shard timeout stopped, and that did not recover across repeat passes.
 
 **These failures are stochastic, not receptor-determined, and the cavity table says so.** The same
 receptor is short on one target and complete on another — 2GDI is short for TERRA and MYC_Pu22 and
-complete for CKIT, KRAS, BCL2 and NRAS; 3Q50 is short for NRAS and VEGF and complete for the other
-four. So there is no "hard receptor" to exclude, and no volume threshold to blame:
+complete for CKIT, KRAS, BCL2 and NRAS; 4PLX is short for BCL2, VEGF and MYC_Pu22 and complete for
+the rest. So there is no "hard receptor" to exclude, and no volume threshold to blame:
 
 | receptor | role | blind cavities | blind volume Å3 | mode used | site-placed volume Å3 |
 |---|---|---|---|---|---|
