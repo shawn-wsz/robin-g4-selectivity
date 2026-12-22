@@ -144,3 +144,77 @@ a loss. A continuous arm that wins is therefore checked once more before anythin
 **binarising `dz_fold` at its own median and fitting the classifier on that**: if a classifier on a
 coarsened continuous label also beats the published binary, the gain is the label's, not the loss
 function's.
+
+---
+
+# Amendment 1 — the error bar, 2026-12-23
+
+**Written before the continuous arm was fitted, after the mandatory reproduction check and
+because of what it found.** §3 above specifies the decision bar as the binary arm's *seed* spread,
+following plan v5 §0's wording. The reproduction check shows that for the 438-row cell the seed
+spread is the wrong error bar, and a pre-registered rule built on it would be too easy to clear.
+
+## What the reproduction check found
+
+Phase 2's committed `F-RNA-primary` cell does not reproduce in this environment, and the way it
+fails is informative.
+
+| cell | representation | committed | here | verdict |
+|---|---|---|---|---|
+| `F-RNA-primary` (n = 438) | `ecfp` | 0.6744 (0.6595–0.6896) | 0.6633 (0.6522–0.6790) | overlaps |
+| `F-RNA-primary` (n = 438) | `desc` | 0.6653 (0.6358–0.6837) | **0.6173 (0.5954–0.6355)** | **no overlap** |
+| `F-RNA-vs-silent` (n = 19,035) | `ecfp` | 0.7026 | 0.7067 | reproduces |
+| `F-RNA-vs-silent` (n = 19,035) | `desc` | 0.6833 | 0.6847 | reproduces |
+
+Everything upstream of the fit reproduces exactly: 19,190 complete-case compounds, 19,187 with 3D,
+9,693 scaffolds, 207 descriptors, all 14 per-target hit counts, and n/n_pos/base_rate on every
+cell. The 19,035-row `desc` cell reproduces to 0.0014. So neither the featurisation nor the task
+construction is at fault, and the discrepancy is confined to the 438-row cell.
+
+It is not early stopping. With `early_stopping=False` the fit is fully deterministic — seed spread
+0.0000 — and lands at `desc` 0.6144, `ecfp` 0.6697, so the 438-row `desc` gap survives removing the
+only stochastic component.
+
+**It is the fold partition.** `GroupKFold` is deterministic given the groups, but 190 of the 246
+scaffold groups in this cell have a single member, so group-size ties dominate and the assignment
+depends on library internals rather than on anything the script fixes. Re-running the same
+deterministic fit over 20 random scaffold partitions of the same 438 rows:
+
+| representation | mean | min | max | spread |
+|---|---|---|---|---|
+| `desc` | 0.6503 | 0.6003 | 0.6727 | **0.0724** |
+| `ecfp` | 0.6587 | 0.6402 | 0.6863 | **0.0461** |
+
+Both the committed 0.6653 and this environment's 0.6144 lie inside that range. The cell is
+reproducible; the single number quoted from it is not.
+
+## What this does to §1's licence claim
+
+Plan v5 §1 states the licence as *"0.6653 against 0.6744, a 0.009 difference inside overlapping seed
+ranges."* The partition spread is 0.046 to 0.072, five to eight times the difference being
+interpreted, so **seed range is not an error bar that can carry that claim**.
+
+The claim itself survives, on better evidence. Averaged over partitions, `ecfp − desc` is
+**+0.0084** — within rounding of the 0.009 already quoted — ranging −0.0254 to +0.0560, and
+**`desc` is ahead of `ecfp` in 7 of 20 partitions**. "The 207 named descriptors match ECFP4 on the
+backbone-matched primary fold task" is therefore supported, and supported more strongly by the
+paired partition comparison than by one partition's seed range. §1 should be restated to quote the
+paired difference across partitions, not the seed range.
+
+## The amended rule
+
+The pre-registered bar in §3 is **kept as declared**, and reported, so nothing is moved after the
+fact. A second bar is added and is **primary** for the fold axis:
+
+- **Fold axis, primary — ΔZ wins iff** the mean over ≥ 20 random scaffold partitions of
+  `(AUROC_cont − AUROC_bin)`, **paired within partition**, exceeds the standard deviation across
+  partitions of that paired difference. Pairing within partition removes the partition variance
+  that is common to both arms, which is the whole reason the single-partition comparison was
+  unsafe.
+- **Fold axis, secondary** — the §3 seed-spread rule, reported beside it.
+- **Within-fold axis** — unchanged from §3. The per-pair cells are larger and there are 91 of
+  them, so the median across pairs already averages over the partition noise that §3's bar
+  mishandles for a single 438-row cell.
+
+`early_stopping=False` is used wherever a partition comparison is made, so the only thing varying
+between arms is the label.
