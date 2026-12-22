@@ -422,7 +422,9 @@ def fig_phase4b():
             if abs(d) >= 2.0:
                 x = i + (ci * 2 + 0.5) * width - 0.4 + width / 2
                 y = max(f(h, g, 0.0), f(n, g, 0.0))
-                ax.annotate("%+.0f pp" % d, (x, y), ha="center", va="bottom",
+                # one decimal, because rounding 10.4 to 10 would hide that the
+                # largest gap EXCEEDS the 10-point bound E-C5 pre-registered
+                ax.annotate("%+.1f pp" % d, (x, y), ha="center", va="bottom",
                             fontsize=7, color=META)
     ax.set_xticks(range(len(regs)))
     ax.set_xticklabels([REGION_LABEL[g] for g in regs], fontsize=7)
@@ -437,8 +439,11 @@ def fig_phase4b():
                        and x["class"] == "non-hit"), None)
             if h is not None and nn is not None:
                 gaps.append(abs(f(h, g, 0.0) - f(nn, g, 0.0)))
-    ax.set_title("Hits and non-hits land in the same regions, to within "
-                 "%.0f percentage points" % (100 * max(gaps) if gaps else 0))
+    # Descriptive, not a bound: at 10.4 points the largest gap is just over the
+    # 10 points E-C5 predicted, so a title saying "to within 10" would be false
+    # of the very bar it sits above.
+    ax.set_title("Hits and non-hits land in the same regions; largest gap "
+                 "%.1f percentage points" % (100 * max(gaps) if gaps else 0))
     ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.18), fontsize=7,
               ncol=3, handlelength=1.1)
     ax.annotate("Phase 4b hypothesis generator, not evidence",
