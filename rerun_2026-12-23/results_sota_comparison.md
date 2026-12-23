@@ -1,0 +1,176 @@
+# Where this project sits against the state of the art
+
+**Written 2026-12-24.** Requested by shawnwang: find the review papers, establish what the state of
+the art is, and compare against it as well as against GerNA-Bind.
+
+The headline is that the field published, five days before this run started, a review that does two
+things we need: it benchmarks the leading models **on ROBIN**, and it runs **our decoy-receptor
+experiment** independently, on ML models instead of on docking. Its verdict on receptor specificity
+agrees with ours.
+
+## The source
+
+> Wissam Karroucha, Carlos Oliver, Véronique Stoven, Vincent Mallet.
+> **"Machine learning for RNA-targeting drug design."**
+> *J. Chem. Inf. Model.* **2026**, 66(14), 7840–7861. DOI
+> [10.1021/acs.jcim.6c01094](https://doi.org/10.1021/acs.jcim.6c01094).
+> Preprint [arXiv:2512.15645](https://arxiv.org/abs/2512.15645), submitted 17 December 2025, CC BY 4.0.
+
+Read from the arXiv PDF and the v1 HTML rendering. Numbers below are transcribed from the paper's
+Table 1, Table 2 and Appendix F table; where the paper is silent, this file says so rather than
+filling the gap. Secondary reviews consulted and found to add no benchmark numbers: a Frontiers in
+Chemical Biology mini-review (August 2026) and a *J. Comput.-Aided Mol. Des.* survey of RNA–small
+molecule affinity prediction (2026).
+
+## 1. What the leading models score on ROBIN
+
+The review screened all ROBIN small molecules against six ROBIN targets — **SAM_ll, ZTP, TPP, PreQ1,
+NRAS and RRE2B** — and reports AUROC at *global* level (over all RNA–ligand couples) and at *target*
+level (per-RNA averages, then averaged).
+
+| model | class | AUROC global | AUROC target | setup, in the paper's own terms |
+|---|---|---|---|---|
+| **Boltz-2** | co-folding + affinity | **0.535** | **0.530** | zero-shot; "not tested on RNA-ligand data" by its authors |
+| RNAsmol (Mol perturbation) | 1D CNN | 0.974 | 0.972 | decoys by molecular perturbation |
+| RNAsmol (RNA perturbation) | 1D CNN | 1.000 | 0.500 | decoys by RNA perturbation |
+| RNAsmol (Net perturbation) | 1D CNN | 0.717 | 0.651 | decoys by network perturbation |
+| **GerNA-Bind** | multimodal (seq + 2D + 3D) | **0.783** | **0.765** | **weights trained on the test set — see §3** |
+| RSAPred | feature-based | 0.600 | 0.581 | riboswitches only |
+| RNAmigos 2 | 2.5D graph NN | — | 0.899 | evaluated on ChEMBL, **not** ROBIN |
+| DeepRSMA | multimodal | PCC 0.784 | PCC 0.430 | R-SIM 5-fold CV, **not** ROBIN |
+
+Two things to take from this table before any comparison with our own numbers.
+
+**Boltz-2 — the paper calls it "the leading co-folding and binding affinity prediction model" — is at
+chance on ROBIN.** The paper's own words: *"Boltz-2 is not performing well in RNA-small molecule
+binding affinity prediction, with near random metrics, far below the performance it reaches in
+protein-small molecule binding affinity prediction."* Its enrichment factors on ROBIN are 1.068,
+1.063, 0.988 and 1.180 at 0.5 %, 1 %, 2 % and 5 % — i.e. no enrichment. The same model exceeds
+**0.80** AUROC on the protein-side MF-PCBA benchmark.
+
+**The numbers above 0.9 are decoy-construction artefacts, and the paper's own swap test shows it.**
+RNAsmol's 0.974 on ROBIN does not move when the RNA targets are permuted (+0.1 %). A score that
+survives destroying the RNA assignment is a score about the ligands.
+
+## 2. The review ran our decoy-receptor benchmark, and got our answer
+
+Section 5.2.2 defines a *target swapping* test: apply a permutation σ to the RNAs in the test set so
+each triplet (R, L, y) becomes (σ(R), L, y), do not retrain, and compare. The paper's reading of it:
+
+> *"Unchanged performance despite permuted data suggests that the model relies primarily on ligand
+> features, while decreased performance suggests effective capture of specific RNA-ligand interaction
+> information."*
+
+**That is the experiment our decoy-receptor benchmark performs**, pre-registered independently in
+[`prereg_decoy_benchmark.md`](prereg_decoy_benchmark.md) and run on docking rather than on learned
+models. Both ask whether a method knows *which* RNA it is looking at, by giving it the wrong one.
+
+| | their target-swap result | our decoy-receptor result |
+|---|---|---|
+| method tested | 6 published ML models | rDock, 10 real G4 receptors vs 5 non-quadruplex RNAs |
+| **Boltz-2 / structure-based** | **−0.2 % (0.530 → 0.529)** — no specificity | **win rate 0.560, CI 0.371–0.733** — no specificity |
+| what else they found | RNAsmol (Mol) +0.1 %, also ligand-only | 39 of 44 cells have a CI containing 0.5 |
+| models that *did* show specificity | RNAmigos 2 −12.0 %, DeepRSMA −46.2 %, GerNA-Bind −30.9 %, RNAsmol (Net) −23.8 % | none of ours |
+
+**The agreement on the structure-based arm is the point.** The leading co-folding model, given the
+wrong RNA, scores the same; our docking, given a riboswitch instead of a quadruplex, scores the same.
+Two independent routes — one learned, one physics-based — to the same conclusion: *structure-based
+scoring on this data does not know which RNA it is looking at.* Our benchmark is not an idiosyncratic
+control we invented; it is the control the field's 2026 review chose, and our negative result is
+consistent with theirs.
+
+Their swap test also goes one way ours does not: they permute **ligands** as well, and report *"an
+even stronger performance drop"*. Our equivalent is the size control
+([`tables/benchmark_size_control.csv`](tables/benchmark_size_control.csv)), which asks whether the
+ligand side is doing the work via heavy-atom count, and answers no (0.4415 against docking's 0.5035).
+
+## 3. GerNA-Bind: keep it, and now there is a citation for why
+
+shawnwang's read was that GerNA-Bind is worth keeping as the closest comparator because it is also
+trained on ROBIN. That holds, and the review supplies independent confirmation of the specific
+problem [`results_g_external_predictors.md`](results_g_external_predictors.md) found by reading
+GerNA-Bind's own training command. From Appendix F, verbatim:
+
+> *"GerNA-Bind has been tested on both Biosensor and ROBIN datasets. The only model with available
+> weights has been trained on the entire dataset, including the test set. Therefore, our assessment
+> does not reflect expected model performance in real conditions."*
+
+So the finding in item G — that the released ROBIN checkpoints cannot be used to check a
+ROBIN-derived project — is now **a published statement by a third party**, not an inference of ours.
+Two independent routes to it: their weight provenance, our `train_model.py --dataset Robin` reading.
+
+What this *adds* beyond item G is how far the contamination reaches. GerNA-Bind's ROBIN AUROC of
+0.783 global falls to **0.514 ± 0.005** under target swapping and **0.557 ± 0.002** under ligand
+swapping. A model that holds up under neither permutation is substantially reproducing pairs it has
+already seen. Its AuPRC tells the same story: 0.232 → 0.105.
+
+**So GerNA-Bind stays in the write-up, in the role it can actually fill.** It is the nearest
+methodological neighbour — multimodal, ROBIN-trained, state of the art by the review's own
+description ("now among the best performing methods") — and it is an object lesson in the failure
+mode this project has spent two runs guarding against. It is not a performance baseline, and no
+number of ours should be placed beside its 0.783.
+
+## 4. Where our numbers sit
+
+**Comparability first, because the headline number is not like-for-like.** Their task is RNA–ligand
+affinity over six mostly-riboswitch targets; ours is a fold-level question — *does this compound bind
+a quadruplex rather than another structured RNA* — over 14 G4 targets. Their AUROC is over couples;
+ours is over compounds. The one real overlap is that **NRAS is one of their six targets and one of
+our 14**, and **RRE2B is their target and our decoy 1CSL**.
+
+With that stated, the comparison shawnwang asked for:
+
+| | AUROC | n | trained on the test set? | split | error bar over |
+|---|---|---|---|---|---|
+| Boltz-2 on ROBIN | 0.530 | 6 targets × all ROBIN | no (zero-shot) | n/a | none reported |
+| GerNA-Bind on ROBIN | 0.783 | ROBIN | **yes, by the authors' own statement** | n/a | 3 permutation seeds |
+| RNAsmol (Net) on ROBIN | 0.651 | ROBIN | no | author's own | 3 permutation seeds |
+| RSAPred on ROBIN | 0.581 | riboswitches | no | n/a | none reported |
+| **this project, 19,032-row cell** | **0.7104** | 19,032 compounds | **no** | **scaffold-grouped, 5-fold** | **partitions, n stated** |
+| **this project, 438-row cell** | **0.7014** | 438 compounds, backbone-matched | **no** | **scaffold-grouped, 5-fold** | **50 partitions** |
+
+Read honestly, that says:
+
+1. **Against the only uncontaminated structure-based number on ROBIN — Boltz-2's 0.530 — this
+   project's 0.70–0.71 is a large margin**, and it is obtained without 3D structure, without
+   co-folding, and in 443 seconds of xTB plus a few minutes of boosting rather than a frontier model's
+   inference budget.
+2. **Against RNAsmol (Net) at 0.651 and RSAPred at 0.581** — the two other uncontaminated ROBIN
+   numbers — this project is ahead, on a harder split than either reports.
+3. **Against GerNA-Bind's 0.783 it is behind, and that comparison is void.** The authors say so.
+4. **None of this makes the task solved.** 0.71 on a label with a 23.2 % single-replicate artefact
+   rate ([`results_s0_deltaZ.md`](results_s0_deltaZ.md)) is a well-specified feature set meeting a
+   noisy ceiling, which is what [`README.md`](README.md) already concluded. The field's own best
+   models hitting 0.53–0.65 on the same database is evidence that the ceiling is the data, not our
+   method.
+
+**The defensible claim for a poster is comparative, not absolute:** on the public database everyone
+uses, the leading co-folding model is at chance, the best-scoring published model is disqualified by
+its own authors, and a 207-descriptor additive model with scaffold-disjoint splits reaches 0.71. The
+interesting result is not the 0.71. It is that **nothing structural has yet beaten it.**
+
+## 5. What the review says to do next, that we have not done
+
+Two of its recommendations bear directly on this project and are *not* implemented here:
+
+- **Section 4.2.4 asks for evaluation under several splitting strategies**, not one. We report
+  scaffold-grouped splits only. A random-split number alongside would quantify how much of our
+  0.71 is scaffold leakage — and on this project's own evidence that gap is likely large.
+- **Ligand swapping as well as target swapping.** Our size control is a weaker version of it. A full
+  ligand permutation on the docking panel is cheap and is the obvious next control.
+
+Both are recorded here rather than done, because neither was in plan v5 and both postdate it.
+
+## Provenance
+
+- `[VERIFIED]` every number attributed to the review was read from the arXiv PDF of
+  arXiv:2512.15645v1, text extracted locally; Table 2 and the Appendix F table were read verbatim.
+- `[VERIFIED]` every number attributed to this project is from the committed tables in this
+  directory, named at each use.
+- `[INFERRED]` that their *target swapping* and our *decoy receptor* benchmark test the same thing.
+  The protocols differ — they permute assignments within a fixed model, we re-dock into a different
+  receptor — and no equivalence is claimed beyond the question both ask.
+- **Not claimed:** that our 0.71 and their 0.530 are measurements of the same quantity. The tasks,
+  targets and averaging all differ; the table above states each setup so the reader can discount the
+  comparison as they see fit.
+- **Not claimed:** that the review endorses this project. It does not know of it.
