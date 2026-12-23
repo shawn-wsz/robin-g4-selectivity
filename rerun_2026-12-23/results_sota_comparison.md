@@ -118,36 +118,79 @@ a quadruplex rather than another structured RNA* — over 14 G4 targets. Their A
 ours is over compounds. The one real overlap is that **NRAS is one of their six targets and one of
 our 14**, and **RRE2B is their target and our decoy 1CSL**.
 
-With that stated, the comparison shawnwang asked for:
+Two rules this table follows, both adopted after the review of 2026-12-23 found it breaking them.
 
-| | AUROC | n | trained on the test set? | split | error bar over |
-|---|---|---|---|---|---|
-| Boltz-2 on ROBIN | 0.530 | 6 targets × all ROBIN | no (zero-shot) | n/a | none reported |
-| GerNA-Bind on ROBIN | 0.783 | ROBIN | **yes, by the authors' own statement** | n/a | 3 permutation seeds |
-| RNAsmol (Net) on ROBIN | 0.651 | ROBIN | no | author's own | 3 permutation seeds |
-| RSAPred on ROBIN | 0.581 | riboswitches | no | n/a | none reported |
-| **this project, 19,032-row cell** | **0.7104** | 19,032 compounds | **no** | **scaffold-grouped, 5-fold** | **partitions, n stated** |
-| **this project, 438-row cell** | **0.7014** | 438 compounds, backbone-matched | **no** | **scaffold-grouped, 5-fold** | **50 partitions** |
+**This project enters its pre-specified primary representation, not its best one.**
+[`prereg_s0_deltaZ.md`](prereg_s0_deltaZ.md) names `desc` — the 207 RDKit 2D block — as primary and
+treats everything else as an addition to it. So the rows below are `desc207`, chosen before any of
+these numbers existed. The stronger blocks are in §4b, labelled as what they are.
+
+**The last column says how many configurations each row is a maximum over**, because a best-of-five
+is not a single draw and the reader should not have to work that out. It cuts against this project
+in the secondary table, and it cuts against RNAsmol here.
+
+| | AUROC | *n* | selected from | trained on the test set? | split | error bar over |
+|---|---|---|---|---|---|---|
+| Boltz-2 on ROBIN | 0.530 | 6 targets × all ROBIN | 1 | no — **zero-shot, never trained on RNA–ligand data** | n/a | none reported |
+| GerNA-Bind on ROBIN | 0.783 | ROBIN | 1 | **yes, by the authors' own statement** | n/a | 3 permutation seeds |
+| RNAsmol on ROBIN | 0.974 *best* / 0.651 *worst* | ROBIN | **3 released variants** | no | author's own | 3 permutation seeds |
+| RSAPred on ROBIN | 0.581 | riboswitches | 1 | no | n/a | none reported |
+| **this project, 438-row cell** | **0.6782 ± 0.0129** | 438 compounds, backbone-matched | **1, pre-specified** | **no** | **scaffold-grouped 5-fold** | **10 partitions** |
+| **this project, 19,032-row cell** | **0.7062 ± 0.0060** | 19,032 compounds | **1, pre-specified** | **no** | **scaffold-grouped 5-fold** | **10 partitions** |
 
 Read honestly, that says:
 
-1. **Against the only uncontaminated structure-based number on ROBIN — Boltz-2's 0.530 — this
-   project's 0.70–0.71 is a large margin**, and it is obtained without 3D structure, without
-   co-folding, and in 443 seconds of xTB plus a few minutes of boosting rather than a frontier model's
-   inference budget.
-2. **Against RNAsmol (Net) at 0.651 and RSAPred at 0.581** — the two other uncontaminated ROBIN
-   numbers — this project is ahead, on a harder split than either reports.
-3. **Against GerNA-Bind's 0.783 it is behind, and that comparison is void.** The authors say so.
+1. **This project is ahead of every uncontaminated ROBIN number** — Boltz-2 0.530, RSAPred 0.581,
+   RNAsmol (Net) 0.651 — on a split at least as hard as any of theirs. **But the Boltz-2 comparison
+   is not like-for-like and must never be quoted without saying so in the same breath:** Boltz-2 is
+   zero-shot, was *"not tested on RNA-ligand data"* by its own authors, and is solving affinity
+   prediction rather than our fold-level classification. A trained model beating an untrained one is
+   the expected direction; what is informative is the *size* of the gap and the fact that 3D
+   structure did not help it.
+2. **RNAsmol's 0.974 is a best-of-three and does not survive its own control**, falling to
+   0.486 when ligands are permuted. Its honest number is the 0.651 of the Net-perturbation variant.
+3. **Against GerNA-Bind's 0.783 this project is behind, and that comparison is void.** The authors
+   say so.
 4. **None of this makes the task solved.** 0.71 on a label with a 23.2 % single-replicate artefact
    rate ([`results_s0_deltaZ.md`](results_s0_deltaZ.md)) is a well-specified feature set meeting a
-   noisy ceiling, which is what [`README.md`](README.md) already concluded. The field's own best
-   models hitting 0.53–0.65 on the same database is evidence that the ceiling is the data, not our
-   method.
+   noisy ceiling, which is what [`README.md`](README.md) already concluded. The field's own models
+   hitting 0.53–0.65 on the same database is evidence that the ceiling is the data, not our method.
 
-**The defensible claim for a poster is comparative, not absolute:** on the public database everyone
-uses, the leading co-folding model is at chance, the best-scoring published model is disqualified by
-its own authors, and a 207-descriptor additive model with scaffold-disjoint splits reaches 0.71. The
-interesting result is not the 0.71. It is that **nothing structural has yet beaten it.**
+**One methodological point is squarely in this project's favour and was previously unsaid.** The
+review's own convention is mean ± sd over **three** seeds, reported only on its permuted arm — its
+main benchmark table carries **no error bar at all**, and several of the models it compares report
+none either. This project reports mean ± sd over scaffold partitions with paired per-partition win
+counts, and has measured what that *n* buys ([`results_error_bars.md`](results_error_bars.md) §7).
+On error-bar practice this work is ahead of the standard it is being measured against.
+
+### 4b. The stronger configurations, stated as selections
+
+These are the numbers an earlier draft put in the table above. They are better, and each is a maximum
+over a choice this project got and the competitors did not. Nothing is hidden; nothing is promoted.
+
+| configuration | AUROC | *n* | selected from | status |
+|---|---|---|---|---|
+| `F-RNA-primary`, EBM `intensive` (17 terms) | 0.7014 ± 0.0081 | 10 | **best of 5 blocks** | sound, but a best-of-five |
+| `F-RNA-vs-silent`, EBM `desc+intensive` | 0.7073 ± 0.0054 | 10 | **best of 5 blocks** | sound, but a best-of-five |
+| `F-RNA-vs-silent`, **tuned HistGB** `ecfp` | 0.7104 | 6 | best of 5 blocks **× a 12-point grid** | **permutation control was missing when first reported** |
+
+The third row is the one that should never have faced Boltz-2, for two reasons beyond the selection.
+It is the **black-box fingerprint model**, so quoting it while the prose credits a 207-descriptor
+additive model misdescribes the method; and on that cell it beats the EBM by only 0.006, which is the
+trade [`results_s1_spine.md`](results_s1_spine.md) now states explicitly. Its shuffled-label control
+is reported in [`results_e_replication.md`](results_e_replication.md).
+
+### 4c. The one-line version for a poster
+
+> *On ROBIN, the leading co-folding model scores 0.530 zero-shot, the best-scoring published model is
+> disqualified by its own authors for training on the test set, and the highest remaining number
+> comes from a variant whose score survives neither of its own permutation controls. A
+> 207-descriptor additive model on scaffold-disjoint splits reaches 0.706.*
+
+The interesting claim is not the 0.706. It is that **nothing structural has yet beaten it**, and that
+the two published numbers above it both fail a control this project passes. Say the zero-shot caveat
+out loud when you say the Boltz-2 number; it costs one clause and it is the first thing a careful
+judge will ask.
 
 ## 5. What the review says to do next, that we have not done
 
@@ -170,7 +213,9 @@ Both are recorded here rather than done, because neither was in plan v5 and both
 - `[INFERRED]` that their *target swapping* and our *decoy receptor* benchmark test the same thing.
   The protocols differ — they permute assignments within a fixed model, we re-dock into a different
   receptor — and no equivalence is claimed beyond the question both ask.
-- **Not claimed:** that our 0.71 and their 0.530 are measurements of the same quantity. The tasks,
-  targets and averaging all differ; the table above states each setup so the reader can discount the
-  comparison as they see fit.
+- **Not claimed:** that our 0.706 and their 0.530 are measurements of the same quantity. The tasks,
+  targets, averaging and training regimes all differ — Boltz-2 is zero-shot on an affinity task —
+  and the table states each setup so the reader can discount the comparison as they see fit.
+- **Not claimed:** that the project's primary rows are its strongest. They are not; §4b gives the
+  stronger ones and says what each is a maximum over.
 - **Not claimed:** that the review endorses this project. It does not know of it.
