@@ -1,0 +1,3 @@
+reference_cell,repeat_cell,changed,n_shared,rho,auroc_reference,auroc_repeat,top_decile_precision_reference,top_decile_precision_repeat,note
+kras_6t2g_rdock_blind_s1,kras_6t2g_rdock_blind_s2,random seed,236,0.8525,0.6125,0.5867,0.5417,0.5833,
+ckit_2o3m_rdock_blind_s1,ckit_2o3m_rdock_blind_n50_s1,"runs per ligand, 5 -> 50",218,0.776,0.4501,0.4862,0.3182,0.3636,
