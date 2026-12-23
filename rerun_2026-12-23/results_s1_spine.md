@@ -134,10 +134,17 @@ rows**, there is no cost and the sign is the other way:
 The additive model with one curve per named term and no interactions beats the black-box boosting
 machine on the descriptor block **on both cells** — +0.0386 and +0.0408, 10 of 10 partitions each —
 and on the primary cell **seventeen interpretable shape terms beat 2048 fingerprint bits by 0.051,
-on every partition.** The interpretable model is simply the more accurate one here, so there is no
-accuracy argument left for preferring an opaque one. (The 17-term block's advantage is primary-cell
-only and reverses on the variant, which is the same size-matching story told above; the two-cell
-result is the `desc207` one.)
+on every partition.** (The 17-term block's advantage is primary-cell only and reverses on the
+variant, which is the same size-matching story told above; the two-cell result is the `desc207` one.)
+
+**Amended after item E2, which tested this against a tuned opponent.** The claim holds at the scope
+it is now stated: *on the same feature block* the EBM wins everywhere, both cells, against library
+defaults and against a nested-CV-tuned HistGradientBoosting alike, 9 or 10 of 10 partitions every
+time. On `F-RNA-primary` it is the most accurate model available, beating even a tuned fingerprint
+machine by +0.0268. **On `F-RNA-vs-silent` it is not:** a tuned fingerprint machine reaches 0.7104
+against the EBM's 0.7062, winning 5 of 6 shared partitions by **0.006**. So there is no accuracy
+argument against the interpretable model on the backbone-matched cell, and a 0.006 one on the large
+cell — see [`results_e_replication.md`](results_e_replication.md) for the full table.
 
 This also resolves §1's licence question in a way §1 did not anticipate. Item E1, which fits
 `HistGradientBoosting` on *both* blocks across 50 partitions, confirms the claim within a model class

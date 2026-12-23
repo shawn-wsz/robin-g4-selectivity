@@ -14,7 +14,7 @@ plainly as what worked.
 | **§1 spine** | **17 size-normalised shape terms beat 207 descriptors** where size is matched out, and the explainable model beats the black box. | [`results_s1_spine.md`](results_s1_spine.md) |
 | **§2 xTB bet** | **Lost on its own terms.** Electronic structure beats geometry and adds nothing to 2D descriptors. | [`results_s2_xtb.md`](results_s2_xtb.md) |
 | **Decoy benchmark** | **Scoring cannot tell a quadruplex receptor from another structured RNA** — and 39 of 44 cells are at chance. | [`results_decoy_benchmark.md`](results_decoy_benchmark.md) |
-| **Item E** | **The licence claim survives 50 partitions** at +0.0133; the model choice is the larger effect. | [`results_e_replication.md`](results_e_replication.md) |
+| **Item E** | **The licence claim survives 50 partitions** at +0.0133; the model choice is the larger effect; and **tuning pays only on the 19k × 2048 cell, by +0.0315**. | [`results_e_replication.md`](results_e_replication.md) |
 | **Item F** | **Generation would add exactly one target.** Gates fixed, scorer verified, sequences listed. | [`prereg_f_structure_generation.md`](prereg_f_structure_generation.md) |
 | **Item G** | **GerNA-Bind is trained on ROBIN**, so it cannot check this project. | [`results_g_external_predictors.md`](results_g_external_predictors.md) |
 
@@ -43,7 +43,7 @@ is informative, not because real and decoy receptors are equally informative. Th
 being ignored either: swapping one in changes the ranking substantially (ρ ≈ 0.29) and none of that
 change tracks binding.
 
-**4. The interpretable model is the accurate one, on both cells.** Paired on identical partitions and
+**4. The interpretable model is the accurate one on its own feature block, on both cells.** Paired on identical partitions and
 identical rows, the EBM on 207 descriptors beats HistGradientBoosting on the same block by
 **+0.0386** on the 438-row primary cell and **+0.0408** on the 19,032-row variant, **10 of 10
 partitions each** — and on the primary cell 17 shape terms in an additive model beat 2048 fingerprint
@@ -51,7 +51,10 @@ bits in a boosting machine by **+0.0509**. §1's licence claim (fingerprints ove
 within a model class, confirmed at +0.0133 over 50 partitions, and **smaller than the cost of using
 the wrong model class to measure it**. The one term the model leans on that is readable as chemistry
 is planarity: `pbf` is rank 5 of 224 and its curve falls monotonically, scoring flat molecules up and
-switching sign at 0.76 Å of out-of-plane deviation.
+switching sign at 0.76 Å of out-of-plane deviation. **E2 qualifies this**: against a *tuned*
+opponent the EBM still wins every same-block comparison on both cells, and on the primary cell it
+beats a tuned fingerprint machine too — but on the 19k cell a tuned fingerprint machine edges it by
+**0.006**. That is the price of 224 readable curves there, and zero on the cell that matters.
 
 **5. Structure generation is worth one target, so Gate 3 is the only gate that matters.** The
 published loop-length rules call 7 of 15 ROBIN constructs **NOT BUILDABLE** as intramolecular

@@ -2,8 +2,9 @@
 
 **Run 2026-12-23.** Pre-registered in [`prereg_e_replication.md`](prereg_e_replication.md), committed
 before any number here existed. E1 is complete on the cell that carries the claim, and reduced to 3
-partitions on the variant by Amendment 1, a cost decision recorded at the moment it was taken. E2/E3 are complete on
-`desc+intensive`; the `ecfp` block was still running at the time of writing and is marked as such.
+partitions on the variant by Amendment 1, a cost decision recorded at the moment it was taken. E2/E3 are complete on `F-RNA-primary` in both
+blocks and on `F-RNA-vs-silent` for `desc+intensive`; the variant's `ecfp` arm is reported on the 6
+real partitions that had finished, with its permutation control named as missing.
 
 ## E1 — the licence claim survives 50 partitions, and the model choice outweighs it
 
@@ -98,51 +99,75 @@ Outer 5 × inner 4, both grouped on scaffold, a 12-point grid over learning rate
 on `F-RNA-primary`. The flat arm is HistGradientBoosting at library defaults on the same outer folds,
 so flat and nested are scored on identical held-out rows.
 
-### The answer: tuning makes it worse
+### The answer: tuning pays only where there are both rows and features
 
-| `desc+intensive`, `F-RNA-primary` | flat (defaults) | nested (tuned) | difference | nested wins |
-|---|---|---|---|---|
-| **real labels**, 10 partitions | **0.6368** | **0.6283** | **−0.0085** (sd 0.0129) | **3 / 10** |
-| shuffled labels (E3), 3 partitions | 0.4903 | 0.4982 | +0.0079 (sd 0.0131) | 2 / 3 |
+| cell | block | flat (defaults) | nested (tuned) | difference | nested wins |
+|---|---|---|---|---|---|
+| `F-RNA-primary` (438) | `desc+intensive` | 0.6368 | 0.6283 | **−0.0085** (sd 0.0129) | 3 / 10 |
+| `F-RNA-primary` (438) | `ecfp` | 0.6504 | 0.6515 | +0.0010 (sd 0.0074) | 5 / 10 |
+| `F-RNA-vs-silent` (19,032) | `desc+intensive` | 0.6681 | 0.6708 | +0.0028 (sd 0.0231) | 5 / 10 |
+| **`F-RNA-vs-silent` (19,032)** | **`ecfp`** | 0.6789 | **0.7104** | **+0.0315** (sd 0.0093) | **6 / 6** |
 
-**This is branch 3 of the prereg: nested below flat.** Giving the boosting machine a tuning budget it
-never had does not rescue it — it costs 0.0085 AUROC. So the EBM's **+0.0386** on this block is not
-an artefact of unequal tuning effort, and the second caution written above is removed.
+Three of the four cells say tuning is worth nothing: −0.0085, +0.0010, and +0.0028 against an sd of
+0.0231. **The fourth says it is worth 0.0315, on every partition.** The difference between them is
+not subtle — it is 19,032 rows and 2048 sparse features against 438 rows or 207 dense ones.
 
-**E3 passes.** On shuffled labels both arms sit at chance (0.4903 and 0.4982, neither distinguishable
-from 0.5), so the inner loop is not leaking label information into the outer estimate. Without that
-check the E2 number would mean nothing.
+**E3 passes everywhere it was run.** On shuffled labels every arm sits at chance: `F-RNA-primary`
+`desc+intensive` 0.4903 / 0.4982, `F-RNA-primary` `ecfp` 0.4953 / 0.4899, `F-RNA-vs-silent`
+`desc+intensive` 0.4931 / 0.5020. The inner loop leaks nothing. **The one permutation control not yet
+run is `F-RNA-vs-silent` × `ecfp`** — which is, inconveniently, the single cell where tuning helps.
+Its cells cost ~2.2 h each and it was still running; a leak would have to be confined to one block of
+one cell while the same code passes in three others, but the control is not in hand and the gap is
+named rather than argued away.
 
-### Why tuning loses, from the selections themselves
+### The selections explain both halves
 
-The 50 inner-loop selections (10 partitions × 5 outer folds) say what the grid actually found:
+| axis | `F-RNA-primary`, 100 selections | `F-RNA-vs-silent`, 80 selections |
+|---|---|---|
+| `max_leaf_nodes` | **15 in 100 of 100 — unanimous** | 15 in 52, **63 in 19**, 31 in 9 |
+| `learning_rate` | 0.03 in 74, 0.1 in 26 | **0.03 in 77 (96 %)** |
+| `l2_regularization` | 0.0 in 60, 1.0 in 40 | **1.0 in 77 (96 %)** |
 
-| axis | selections |
-|---|---|
-| `max_leaf_nodes` | **15 chosen 50 of 50 — unanimous**, against the library default of 31 |
-| `learning_rate` | 0.03 in 37, 0.1 in 13 |
-| `l2_regularization` | 0.0 in 31, 1.0 in 19 |
+**The inner loop is noisy exactly where tuning fails and stable exactly where it succeeds.** On the
+438-row cell the grid finds one reproducible thing — *use less capacity than the library default of
+31* — and selects the other two axes near-randomly; no two partitions produce the same sequence of
+five selections. On the 19,032-row cell the grid finds a coherent prescription, *go slow and
+regularise*, at 96 % on both axes, and it can afford more capacity in some folds (63 leaves in 19 of
+80). Tuning pays when the selections are reproducible and costs when they are not, which is the
+mechanism rather than the number.
 
-Only **4 of the 12 grid points** are ever chosen, and all four have `max_leaf_nodes=15`. **No two
-partitions produce the same sequence of five selections** — 10 distinct sequences from 10 partitions.
+This also retro-justifies a choice nobody in this project made deliberately: every model in Phases 1–4
+ran at library defaults because no one searched. On the backbone-matched cell that was right. **On
+the 19k cell with fingerprints it was leaving 0.03 AUROC on the table** — the largest single
+improvement found anywhere tonight, and it comes from a tuning loop, not a descriptor.
 
-So the grid contains exactly one reproducible signal, *use less capacity than the default*, which is
-the expected finding on 438 rows and 143 positives. And it does not help: the inner loop pays for
-that one real signal by selecting the other two axes on noise, which adds variance to the fitted
-model without adding fit. **A tuned model that changes with the partition is worse than an untuned
-one that does not.**
+### The qualification this forces on §1
 
-This also retro-justifies a choice nobody in this project ever made deliberately. Every model in
-Phases 1–4 ran at library defaults because no one searched; E2 says that was the right setting on
-this cell, not merely the lazy one.
+The §1 headline — that the explainable model beats the boosting machine — now has to be stated at the
+right scope. Paired against the **tuned** HistGB:
 
-### What E2 does not cover
+| comparison | difference | EBM leads |
+|---|---|---|
+| `F-RNA-primary`: EBM `desc207` − tuned HistGB `desc+intensive` | +0.0500 | 10 / 10 |
+| `F-RNA-primary`: EBM `desc207` − tuned HistGB `ecfp` | +0.0268 | 9 / 10 |
+| `F-RNA-primary`: EBM `intensive` − tuned HistGB `ecfp` | +0.0499 | 10 / 10 |
+| `F-RNA-vs-silent`: EBM `desc207` − tuned HistGB `desc+intensive` | +0.0353 | 9 / 10 |
+| **`F-RNA-vs-silent`: EBM `desc207` − tuned HistGB `ecfp`** | **−0.0062** | **1 / 6** |
+| **`F-RNA-vs-silent`: EBM `intensive` − tuned HistGB `ecfp`** | **−0.0837** | **0 / 6** |
 
-The `ecfp` block and the variant cell were still running when this was written. The `ecfp` arm
-matters because §1's largest single number — 17 intensive terms beating 2048 fingerprint bits by
-+0.0509 — has a fingerprint model on the losing side, and if tuning helps *fingerprints*
-specifically, that gap would narrow. The `desc207`-versus-`desc207` comparison reported above is the
-one the caution was written against, and it is settled.
+So, precisely:
+
+- **On the same feature block, the EBM wins everywhere** — both cells, tuned or untuned opponent,
+  9 or 10 of 10 every time. That claim survives intact.
+- **On the primary cell the EBM is the best model available, full stop**, beating even a tuned
+  fingerprint machine by +0.0268.
+- **On the variant cell it is not.** A tuned fingerprint boosting machine reaches 0.7104 against the
+  EBM's 0.7062 on `desc207` and 0.7073 on `desc+intensive` — it wins by **0.006**, in 5 of 6 shared
+  partitions.
+
+**0.006 AUROC is the price of 224 readable curves on the large cell, and nothing at all on the small
+one.** That is a defensible trade to make and it is also a real loss; §1's write-up has been amended
+to say so rather than left reading as though the EBM won outright everywhere.
 
 ## Provenance
 
@@ -157,4 +182,7 @@ one the caution was written against, and it is settled.
   `scripts/e_replication.py` in this run, with the selected settings recorded per outer fold.
 - **Not claimed:** that EBMs beat boosting machines in general. The claim is about these two cells
   and this feature set — and it now holds both at library defaults and against a tuned opponent.
-- **Not claimed:** anything about the `ecfp` block under tuning, which had not finished.
+- **Not claimed:** that the variant's `ecfp` tuning gain is leak-free — its permutation control had
+  not finished. Three other permutation controls on the same code pass at chance.
+- **Not claimed:** that the EBM is the most accurate model on the variant cell. It is not; a tuned
+  fingerprint machine beats it by 0.006 there, and that is stated in §1 as well as here.
