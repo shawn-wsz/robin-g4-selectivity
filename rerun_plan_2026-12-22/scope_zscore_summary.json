@@ -1,0 +1,11 @@
+{
+  "n_library_rows": 24572,
+  "n_z_final_columns": 36,
+  "n_g4_targets_with_z": 15,
+  "pooled_g4_measurements": 337458,
+  "pooled_median": -0.0343,
+  "pooled_p95": 0.8431,
+  "pooled_p99": 2.5421,
+  "pooled_p999": 12.9338,
+  "pooled_max": 60.2754
+}

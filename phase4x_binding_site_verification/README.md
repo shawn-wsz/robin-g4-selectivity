@@ -1,6 +1,14 @@
 # Phase 4x — Binding-site verification — GATE
 
-**Status: partly run (audits A1, A3, A5 complete).** Blocks Phases 3, 4, 4b and 4c.
+**Status: A1, A2, A3, A5 complete (A2 run 2026-12-21). A4 not started.**
+Blocks Phases 3, 4, 4b and 4c.
+
+**Gate outcome: 8 of 20 rows reach E2 or better, so the threshold of six is
+cleared and Phase 4 is not forced to be a case study** — but only 2 of the 8 are
+in the RNA primary set, 2 are graded on structures that are not their gene's, and
+exactly 1 target (CKIT) reaches E3. Grades and sources:
+[`tables/phase4x_a2_grades.csv`](tables/phase4x_a2_grades.csv); reasoning in
+[`results.md`](results.md) under audit A2.
 
 **Question.** For each target, what evidence is there that a ROBIN hit binds the quadruplex
 rather than another part of the same oligonucleotide — and does that quadruplex form at all?

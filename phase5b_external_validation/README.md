@@ -1,6 +1,11 @@
 # Phase 5b — External validation
 
-**Status: pre-registration written 2026-12-16; nothing run.**
+**Status: part 1 run 2026-12-21** — see [`results.md`](results.md). The two tests `prereg.md`
+ranks strongest are specified as scoring compounds with Phase 4b's contact terms, and Phase 4b
+does not exist yet, so what has run is the half that needs no target-aware model: the
+ROBIN-side transfer prediction, an audit of the mutant control, and the published-ligand test
+in full. What was deferred, and why, is in
+[`prereg_addendum_2026-12-21.md`](prereg_addendum_2026-12-21.md) §5, committed before the run.
 
 **Question.** Does the model hold on targets and compounds from outside ROBIN?
 

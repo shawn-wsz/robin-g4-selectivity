@@ -1,0 +1,58 @@
+{
+  "experiment": "5b-1 cross-backbone transfer, label level",
+  "note": "ROBIN labels only. The external KRAS 5'UTR rG4s have no labels and are not in this table. Consistent-with evidence for prereg.md test 1, not the test itself.",
+  "excluded": [
+    "MYCN"
+  ],
+  "n_compounds": 19190,
+  "n_g4_binders": 759,
+  "targets_dna": [
+    "BCL2",
+    "CKIT",
+    "KRAS",
+    "MTOR",
+    "MYB",
+    "MYC_Pu22",
+    "RB1",
+    "VEGF"
+  ],
+  "targets_rna": [
+    "AKTIP",
+    "EWSR1",
+    "NRAS",
+    "TERRA",
+    "Zika3PrimeUTR",
+    "Zika_NS5"
+  ],
+  "kras_hits": 86,
+  "null": {
+    "kind": "curveball, both margins preserved",
+    "draws": 2000,
+    "burn": 20000,
+    "gap": 2000,
+    "seed": 2
+  },
+  "pooled": {
+    "KRAS_vs_any_RNA_G4": {
+      "observed": 60,
+      "null_mean": 55.387,
+      "oe": 1.0832866918229909,
+      "p_two_sided": 0.31584207896051975,
+      "target_hits": 604
+    },
+    "KRAS_vs_any_other_DNA_G4": {
+      "observed": 64,
+      "null_mean": 44.5485,
+      "oe": 1.4366364748532499,
+      "p_two_sided": 0.0009995002498750624,
+      "target_hits": 296
+    }
+  },
+  "cross_backbone_oe_median": 0.9686593150858227,
+  "within_backbone_oe_median": 1.8832391713747647,
+  "phase1_reference": {
+    "dual_backbone_oe": 0.8,
+    "p": 0.002,
+    "provenance": "INHERITED from Phase 1"
+  }
+}
