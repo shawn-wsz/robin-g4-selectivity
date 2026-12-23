@@ -1,0 +1,30 @@
+job_id,receptor_pdb,region,n,mean_contacts,share_of_contacts,spearman_with_heavy_atoms
+ckit_2o3m_vinardo_s1,2O3M,ALL REGIONS POOLED,218,21.83,1.0,0.6132
+ckit_2o3m_vinardo_s1,2O3M,terminal_tetrad,218,2.98,0.1365,0.2369
+ckit_2o3m_vinardo_s1,2O3M,internal_tetrad,218,0.06,0.0028,-0.0695
+ckit_2o3m_vinardo_s1,2O3M,loop,218,12.47,0.5712,0.3506
+ckit_2o3m_vinardo_s1,2O3M,flank,218,4.37,0.2001,0.2908
+ckit_2o3m_vinardo_s1,2O3M,groove_backbone,218,1.95,0.0894,0.1793
+ckit_4wo2_vinardo_s1,4WO2,ALL REGIONS POOLED,218,20.23,1.0,0.5714
+ckit_4wo2_vinardo_s1,4WO2,terminal_tetrad,218,0.46,0.0229,-0.094
+ckit_4wo2_vinardo_s1,4WO2,internal_tetrad,218,0.09,0.0047,-0.0843
+ckit_4wo2_vinardo_s1,4WO2,loop,218,15.83,0.7826,0.5287
+ckit_4wo2_vinardo_s1,4WO2,flank,218,0.07,0.0037,-0.027
+ckit_4wo2_vinardo_s1,4WO2,groove_backbone,218,3.72,0.184,0.2104
+ckit_4wo2_vinardo_s1,4WO2,cation,218,0.04,0.0021,0.0124
+kras_7x8m_vina_s1,7X8M,ALL REGIONS POOLED,236,27.7,1.0,0.5666
+kras_7x8m_vina_s1,7X8M,terminal_tetrad,236,12.19,0.4401,0.3091
+kras_7x8m_vina_s1,7X8M,internal_tetrad,236,0.65,0.0235,-0.0844
+kras_7x8m_vina_s1,7X8M,loop,236,2.98,0.1077,0.1813
+kras_7x8m_vina_s1,7X8M,flank,236,7.33,0.2646,0.4082
+kras_7x8m_vina_s1,7X8M,groove_backbone,236,4.55,0.1641,0.4126
+terra_1csl_vina_s1,1CSL,ALL REGIONS POOLED,248,17.18,1.0,0.8499
+terra_1csl_vina_s1,1CSL,loop,248,0.0,0.0,nan
+terra_1csl_vina_s1,1CSL,non_quadruplex,248,17.18,1.0,0.8499
+terra_3ibk_vinardo_s1,3IBK,ALL REGIONS POOLED,248,21.54,1.0,0.5459
+terra_3ibk_vinardo_s1,3IBK,terminal_tetrad,248,4.94,0.2291,-0.0207
+terra_3ibk_vinardo_s1,3IBK,internal_tetrad,248,0.04,0.0021,-0.2116
+terra_3ibk_vinardo_s1,3IBK,loop,248,1.15,0.0534,-0.0247
+terra_3ibk_vinardo_s1,3IBK,flank,248,12.09,0.5614,0.5052
+terra_3ibk_vinardo_s1,3IBK,groove_backbone,248,3.18,0.1477,0.0154
+terra_3ibk_vinardo_s1,3IBK,cation,248,0.14,0.0064,-0.1722

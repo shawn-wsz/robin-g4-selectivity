@@ -1,0 +1,16 @@
+job_id,receptor,class,flank,groove_backbone,internal_tetrad,loop,n,non_quadruplex,terminal_tetrad
+ckit_2o3m_vinardo_s1,2O3M,all,0.0367,0.0183,0.0,0.7431,218,0.0,0.2018
+ckit_2o3m_vinardo_s1,2O3M,hit,0.0147,0.0,0.0,0.7941,68,0.0,0.1912
+ckit_2o3m_vinardo_s1,2O3M,non-hit,0.0467,0.0267,0.0,0.72,150,0.0,0.2067
+ckit_4wo2_vinardo_s1,4WO2,all,0.0,0.0734,0.0,0.9266,218,0.0,0.0
+ckit_4wo2_vinardo_s1,4WO2,hit,0.0,0.0588,0.0,0.9412,68,0.0,0.0
+ckit_4wo2_vinardo_s1,4WO2,non-hit,0.0,0.08,0.0,0.92,150,0.0,0.0
+kras_7x8m_vina_s1,7X8M,all,0.0169,0.0042,0.0,0.0381,236,0.0,0.9407
+kras_7x8m_vina_s1,7X8M,hit,0.0116,0.0,0.0,0.0465,86,0.0,0.9419
+kras_7x8m_vina_s1,7X8M,non-hit,0.02,0.0067,0.0,0.0333,150,0.0,0.94
+terra_1csl_vina_s1,1CSL,all,0.0,0.0,0.0,0.0,248,1.0,0.0
+terra_1csl_vina_s1,1CSL,hit,0.0,0.0,0.0,0.0,10,1.0,0.0
+terra_1csl_vina_s1,1CSL,non-hit,0.0,0.0,0.0,0.0,238,1.0,0.0
+terra_3ibk_vinardo_s1,3IBK,all,0.2742,0.0081,0.0,0.0202,248,0.0,0.6976
+terra_3ibk_vinardo_s1,3IBK,hit,0.3367,0.0,0.0,0.0,98,0.0,0.6633
+terra_3ibk_vinardo_s1,3IBK,non-hit,0.2333,0.0133,0.0,0.0333,150,0.0,0.72
