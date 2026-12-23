@@ -1,0 +1,32 @@
+{
+  "question": "how strict is the project's 0.4 applicability floor, on this library's own scale",
+  "source": "phase5b_library_nn_tanimoto.csv, 2000 leave-one-out NN similarities, seed 0",
+  "library_nn_similarity": {
+    "n": 2000,
+    "median": 0.618,
+    "p05": 0.357,
+    "p10": 0.409
+  },
+  "library_nn_distance": {
+    "mean": 0.3705,
+    "sd": 0.1698
+  },
+  "current_floor": 0.4,
+  "current_floor_percentile": 8.7,
+  "published_rule_floor_range": [
+    0.279,
+    0.545
+  ],
+  "current_floor_inside_published_range": true,
+  "n_in_domain_across_all_rules": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "always_in_domain": [
+    "CX-5461",
+    "berberine",
+    "mitoxantrone"
+  ]
+}

@@ -55,13 +55,16 @@ external target shares an axis with a ROBIN target in a ranking table
    BRACO-19 / TMPyP4 cannot be reproduced from anything in this repository because neither the
    structures nor the fingerprint settings behind them were committed. This run's values are
    committed with their accessions and settings. `[VERIFIED]`
-6. **Added 2026-12-23: one of those irreproducible numbers reproduces exactly once the salt is
-   left on.** Pyridostatin, the one ligand `prereg.md` §3.3 names for KRAS, resolved only when
-   the project owner supplied its structure, and it comes back at **0.364** as the salt-stripped
-   parent and at **0.328** exactly as deposited — Phase 1's own figure to three decimals. That
-   is one value, so it is evidence and not proof, but it points at salt handling as the
-   difference and it is the only part of the irreproducibility that now has a named cause.
-   BRACO-19 and TMPyP4 reproduce on neither convention. `[VERIFIED]`
+6. **Added 2026-12-23: the inherited reference-ligand values are superseded, and the salt
+   explanation for them was tested and refuted.** Pyridostatin, the one ligand `prereg.md` §3.3
+   names for KRAS, resolved only when the project owner supplied its structure, and it returns
+   **0.364** as the salt-stripped parent and **0.328** exactly as deposited, which is Phase 1's
+   own figure. That single coincidence suggested salts had been left on, and checking it
+   against the five other inherited values refuted it: Phase 1b's table says *desalted* in its
+   own header, four of its six values match neither convention, and berberine's 0.635 cannot be
+   produced by any salt form or fingerprint setting tested, since berberine is in the library
+   and must score 1.000. The differences are at the level of the structures used, which were
+   never committed, so the old table is replaced rather than reconciled (§4.1.1). `[VERIFIED]`
 
 ---
 
@@ -257,19 +260,29 @@ committed to the script **before** it ran:
 | BRACO-19 | 0.358 | 0.413 | 0.406 |
 | TMPyP4 | 0.238 | 0.189 | 0.189 |
 
-Pyridostatin's as-deposited value matches Phase 1's to three decimals. A Tanimoto coefficient
-over a 24,572-compound library takes many values, so an exact agreement at three decimals is
-unlikely to be coincidence, and the reading it supports is that **Phase 1 fingerprinted
-structures as deposited and did not strip salts** `[INFERRED — one value, not a reproduction of
-the pipeline]`. That reading does not rescue the other two: BRACO-19's as-deposited value is
-0.406 against 0.358, and TMPyP4 is a single fragment, so parent and deposited are the same 0.189
-either way. A plausible remaining difference for BRACO-19 is the structure source, since ChEBI
-deposits it as the trihydrochloride, and for TMPyP4 the charge state, but neither can be
-checked without the original structures.
+Pyridostatin's as-deposited value matches Phase 1's to three decimals, which is unlikely to be
+coincidence over a 24,572-compound library and suggested that **Phase 1 had not stripped
+salts**. That hypothesis was then tested against the other inherited numbers and **does not
+survive**, so it is recorded here as refuted rather than carried forward:
 
-So §4.1's recommendation stands and narrows: adopt this run's committed values, and record
-salt handling as a setting that must be stated with any fingerprint number in this project.
-Pyridostatin at 0.364 is **below** the 0.4 floor on the convention this project has now fixed,
+- Phase 1b's §3 table, the fullest inherited list, states in its own header that it was
+  computed **desalted**, which contradicts its pyridostatin value matching the salted one.
+- Of its six ligands, **four reproduce under neither convention** (BRACO-19 0.358 against 0.413
+  and 0.406; RHPS4 0.400 against 0.236 and 0.238; TMPyP4 0.189 either way against 0.238;
+  berberine 0.635 against 1.000).
+- **Berberine settles it.** It is in the library as `NCGC00016526-11`, so a correct structure
+  must return 1.000. Six salt forms return 0.885 to 0.979 and Morgan radius 1–3 at 1,024, 2,048
+  and 4,096 bits, FCFP and MACCS all return 1.000, so no convention yields 0.635 and the number
+  came from a different molecule.
+
+The conclusion is therefore the plainer one: **the inherited reference-ligand values differ at
+the level of the structures used, which were never committed, so they cannot be reconciled and
+are superseded.** Phase 1b's table now carries that correction. What survives from the
+pyridostatin coincidence is narrower and still worth having, namely that the two conventions
+differ by enough to move a ligand across the floor, which is why salt handling is now stated
+with every fingerprint number (README rule 7).
+
+Pyridostatin at 0.364 is **below** the 0.4 floor on the convention this project has fixed,
 which is what goes in the table below; the 0.328 is reported only as the diagnostic it is.
 
 ### 4.2 What the ligands show
