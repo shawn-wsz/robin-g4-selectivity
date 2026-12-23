@@ -132,6 +132,52 @@ and that is not a defect of the small cell's model. **`size_only` sits below 0.5
 - **Quote the comparison with the review's three seeds.** It is a one-line slide note and it frames
   the whole run as methodologically ahead of its field rather than merely careful.
 
+## 7. How many partitions — measured, not asserted
+
+An earlier draft of this file justified *N* = 50 by saying it is "where the variance of the mean
+stops moving materially". **That was wrong in principle and is withdrawn.** The standard error of a
+mean falls as 1/√N and never stops moving; no amount of data makes that sentence true. The question
+worth asking is the one a reviewer would ask — *is N large enough that the error on the reported mean
+is small next to the smallest difference the project claims?* — so that is what was measured.
+
+`desc207`, both cells, 75 partitions, deterministic settings
+([`scripts/j3_partition_sweep.py`](scripts/j3_partition_sweep.py)). **Partitions 0–49 reproduced
+[`tables/h1_error_bar_axes.csv`](tables/h1_error_bar_axes.csv) to a maximum absolute difference of
+5 × 10⁻⁷ across 100 cells**, which is a free check that the pipeline is deterministic and that the
+two scripts agree.
+
+| *N* | `F-RNA-primary` mean | sd | **sem** | drift vs 75 | `F-RNA-vs-silent` mean | sd | **sem** | drift vs 75 |
+|---|---|---|---|---|---|---|---|---|
+| 5 | 0.6457 | 0.0119 | 0.0053 | 0.0008 | 0.6886 | 0.0052 | 0.0023 | 0.0012 |
+| **10** | 0.6463 | **0.0200** | **0.0063** | 0.0014 | 0.6894 | 0.0081 | 0.0026 | 0.0020 |
+| 20 | 0.6503 | 0.0157 | 0.0035 | 0.0054 | 0.6887 | 0.0076 | 0.0017 | 0.0013 |
+| 30 | 0.6494 | 0.0163 | 0.0030 | 0.0046 | 0.6885 | 0.0069 | 0.0013 | 0.0011 |
+| 40 | 0.6467 | 0.0168 | 0.0027 | 0.0018 | 0.6891 | 0.0076 | 0.0012 | 0.0017 |
+| **50** | 0.6467 | 0.0158 | **0.0022** | 0.0018 | 0.6880 | 0.0080 | **0.0011** | 0.0007 |
+| 75 | 0.6449 | 0.0162 | 0.0019 | — | 0.6874 | 0.0082 | 0.0009 | — |
+
+Three readings, and the third is uncomfortable.
+
+**The spread does settle, by about N = 20.** The sd is the quantity the error bar reports, and on the
+primary cell it moves from 0.0200 at N = 10 to 0.0157 at N = 20 and then hardly at all, ending at
+0.0162. So beyond ~20 partitions the published bar stops changing; it is the *precision of the
+centre*, not the bar, that keeps improving.
+
+**At N = 50 the precision is comfortably inside the effects being claimed.** The error on the mean is
+**0.0022** on the primary cell and **0.0011** on the variant, against a smallest claimed effect of
+**+0.0108** — a factor of **4.8** and **9.6**. Stopping at 50 rather than 75 would have moved the
+reported mean by 0.0018 and 0.0007, both below anything this project calls a result. That is the
+justification for 50, and it is a precision-against-effect-size argument rather than a convergence
+claim.
+
+**N = 10 is the weak spot, and several tables in this run use it.** On the primary cell ten
+partitions give sem 0.0063 — only 1.7× smaller than the smallest claimed effect, and an sd of 0.0200
+that *overstates* the true spread by about a quarter. Every row at *n* = 10 in §5 and in the
+comparison tables should be read accordingly: the paired comparisons built on those partitions are
+sound, because pairing cancels the partition variance, but **the individual means carry roughly three
+times the error of the 50-partition rows**. Where a single number has to stand on its own, it should
+come from 50 partitions.
+
 ## Provenance
 
 - `[VERIFIED]` axes A, B and C were measured in this run by
@@ -141,8 +187,11 @@ and that is not a defect of the small cell's model. **`size_only` sits below 0.5
 - `[VERIFIED]` every number in §5 is a re-aggregation of committed per-partition cells; no model was
   refitted to produce that table.
 - `[VERIFIED]` the review's three-seed convention, read from arXiv:2512.15645v1 Appendix F.
-- **Not claimed:** that 50 partitions is sufficient, or that sd is preferable to a bootstrap CI. 50
-  is where the variance of the mean stops moving materially on these cells; sd is chosen because it
-  is what the paired test uses and what the field reports, so it is directly comparable.
+- `[VERIFIED]` the partition-count sweep in §7, from
+  [`scripts/j3_partition_sweep.py`](scripts/j3_partition_sweep.py); per-N summary in
+  [`tables/j3_partition_sweep.csv`](tables/j3_partition_sweep.csv), the 75 per-partition values in
+  [`tables/j3_partition_values.csv`](tables/j3_partition_values.csv).
+- **Not claimed:** that sd is preferable to a bootstrap CI. sd is chosen because it is what the
+  paired test uses and what the field reports, so it is directly comparable.
 - **Not claimed:** that the committed Phase 1–4 numbers are wrong. They are correct values with an
   error bar over the wrong axis, and §5 restates them rather than replacing them.
