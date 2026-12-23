@@ -7,18 +7,10 @@
   "library_complete_case_n": 19190,
   "library_source": "ROBIN SMM_Target_Hits.csv, the full screened library",
   "n_ligands": 11,
-  "n_resolved": 7,
+  "n_resolved": 9,
   "n_in_domain": 4,
   "n_in_library": 3,
   "in_library_calls": {
-    "berberine": {
-      "library_id": "NCGC00016526-11",
-      "g4_hits": 0,
-      "g4_screened": 11,
-      "nonG4_hits": 0,
-      "nonG4_screened": 20,
-      "g4_targets_hit": ""
-    },
     "mitoxantrone": {
       "library_id": "NCGC00015693-08",
       "g4_hits": 0,
@@ -34,19 +26,27 @@
       "nonG4_hits": 0,
       "nonG4_screened": 20,
       "g4_targets_hit": ""
+    },
+    "berberine": {
+      "library_id": "NCGC00016526-11",
+      "g4_hits": 0,
+      "g4_screened": 11,
+      "nonG4_hits": 0,
+      "nonG4_screened": 20,
+      "g4_targets_hit": ""
     }
   },
   "unresolved": {
-    "pyridostatin": "not in ChEBI; PubChem refused with HTTP 503 PUGREST.ServerBusy after its documented cool-offs on 2026-12-21",
-    "PhenDC3": "RDKit could not parse the deposited SMILES",
     "MBD": "no ChEBI entry carries this name as a synonym; PubChem unavailable (HTTP 503 PUGREST.ServerBusy) on 2026-12-21",
     "anthrathiophenedione": "no match in ChEBI or PubChem for this name"
   },
   "max_tanimoto": {
-    "berberine": 1.0,
     "mitoxantrone": 1.0,
     "CX-5461": 1.0,
+    "berberine": 1.0,
     "BRACO-19": 0.413,
+    "pyridostatin": 0.364,
+    "PhenDC3": 0.352,
     "RHPS4": 0.236,
     "telomestatin": 0.219,
     "TMPyP4": 0.189
@@ -61,12 +61,14 @@
   "phase1_check": {
     "expected": {
       "BRACO-19": 0.358,
+      "pyridostatin": 0.328,
       "TMPyP4": 0.238,
       "mitoxantrone": 1.0
     },
     "observed": {
       "mitoxantrone": 1.0,
       "BRACO-19": 0.413,
+      "pyridostatin": 0.364,
       "TMPyP4": 0.189
     }
   }

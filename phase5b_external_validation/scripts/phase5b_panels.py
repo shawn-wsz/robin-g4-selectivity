@@ -13,6 +13,7 @@ import pandas as pd
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import matplotlib.patheffects as pe
 
 IN, OUT = sys.argv[1], sys.argv[2]
 os.makedirs(OUT, exist_ok=True)
@@ -176,8 +177,12 @@ def panel_9c():
         txt = f'{r["max_tanimoto"]:.3f}'
         if inlib:
             txt += f'  in library, {int(r["n_g4_hits"])} of {int(r["n_g4_screened"])} G4 hits'
+        # A ligand sitting just under the floor puts its label across the floor line
+        # (pyridostatin 0.364 and PhenDC3 0.352 do). A white halo keeps the digits legible
+        # without moving the label away from its own marker, whatever the values turn out to be.
         ax.annotate(txt, (r["max_tanimoto"], y), textcoords="offset points", xytext=(7, 0),
-                    va="center", fontsize=7, color=FOCAL if inlib else META)
+                    va="center", fontsize=7, color=FOCAL if inlib else META, zorder=4,
+                    path_effects=[pe.withStroke(linewidth=2.2, foreground="white")])
         ypos.append(y); labels.append(r["ligand"]); y += 1
     for _, r in unres.iterrows():
         ax.plot(0.02, y, "x", ms=5, color=META, zorder=3)

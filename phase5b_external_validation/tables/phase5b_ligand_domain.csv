@@ -1,12 +1,12 @@
 ligand,rationale,source,accession,resolved_name,max_tanimoto,max_tanimoto_as_deposited,max_tanimoto_complete_case_19190,nearest_library_compound,is_salt_entry,in_library,in_domain,n_g4_hits,n_g4_screened,n_nonG4_hits,n_nonG4_screened,g4_targets_hit,parent_inchikey,status,note
-berberine,"deposited ligand of 7X8M, the Phase 3 KRAS receptor",ChEBI,CHEBI:16118,berberine,1.0,1.0,0.323,NCGC00016526-11,0,1,1,0,11,0,20,,YBHILYKTIRIUTE-UHFFFAOYSA-N,resolved,parent formula C20H18NO4+
 mitoxantrone,in the ROBIN library at Tanimoto 1.000 with zero G4 hits (Phase 1): pipeline control,ChEBI,CHEBI:50729,mitoxantrone,1.0,1.0,0.318,NCGC00015693-08,0,1,1,0,11,2,20,,KKZJGLLVHKMTCM-UHFFFAOYSA-N,resolved,parent formula C22H28N4O6
 CX-5461,clinical G4 stabiliser,ChEBI,CHEBI:156287,CX-5461,1.0,1.0,0.333,NCGC00346627-01,0,1,1,0,11,0,20,,XGPBJCHFROADCK-UHFFFAOYSA-N,resolved,parent formula C27H27N7O2S
+berberine,"deposited ligand of 7X8M, the Phase 3 KRAS receptor",ChEBI,CHEBI:16118,berberine,1.0,1.0,0.323,NCGC00016526-11,0,1,1,0,11,0,20,,YBHILYKTIRIUTE-UHFFFAOYSA-N,resolved,parent formula C20H18NO4+
 BRACO-19,project reference G4 ligand; Phase 1 reference 0.358,ChEBI,CHEBI:39440,BRACO-19,0.413,0.406,0.413,6544961,1,0,1,,,,,,RKPYSYRMIXRZJT-UHFFFAOYSA-N,resolved,parent formula C35H43N7O2
+pyridostatin,prereg.md 3.3 KRAS rG4 stabiliser; Phase 1 reference 0.328,project owner,PubChem CID 117064504,pyridostatin trifluoroacetate,0.364,0.328,0.364,9128181,1,0,0,,,,,,VGHSATQVJCTKEF-UHFFFAOYSA-N,resolved,parent formula C31H32N8O5
+PhenDC3,standard G4 ligand,project owner,CHEBI:235412,PhenDC3,0.352,0.352,0.317,158959,0,0,0,,,,,,CTOLNXAGCUTHBW-UHFFFAOYSA-P,resolved,parent formula C34H26N6O2+2
 RHPS4,standard G4 ligand,ChEBI,CHEBI:235413,RHPS4 methosulfate,0.236,0.238,0.236,16725028,1,0,0,,,,,,FJUYVGXXNUNWDT-UHFFFAOYSA-N,resolved,parent formula C22H17F2N2+
 telomestatin,standard G4 ligand,ChEBI,CHEBI:29689,Telomestatin,0.219,0.219,0.219,9198802,0,0,0,,,,,,YVSQVYZBDXIXCC-UHFFFAOYSA-N,resolved,parent formula C26H14N8O7S
 TMPyP4,prereg.md 3.3 cationic porphyrin; Phase 1 reference 0.238,ChEBI,CHEBI:37447,meso-tetrakis(N-methyl-4-pyridyl)porphine(4+),0.189,0.189,0.163,NCGC00025346-01,0,0,0,,,,,,ULCJFSMXUMHPPS-UHFFFAOYSA-N,resolved,parent formula C44H36N8+4
-pyridostatin,prereg.md 3.3 KRAS rG4 stabiliser; Phase 1 reference 0.328,,,,,,,,0,0,0,,,,,,,unresolved,not in ChEBI; PubChem refused with HTTP 503 PUGREST.ServerBusy after its documented cool-offs on 2026-12-21
-PhenDC3,standard G4 ligand,ChEBI,CHEBI:235412,Phen-DC 3,,,,,0,0,0,,,,,,,unparsed_smiles,RDKit could not parse the deposited SMILES
 MBD,"prereg.md 3.3, tribenzophenazine analog, JBC 2025 301(2):108164",,,,,,,,0,0,0,,,,,,,unresolved,no ChEBI entry carries this name as a synonym; PubChem unavailable (HTTP 503 PUGREST.ServerBusy) on 2026-12-21
 anthrathiophenedione,prereg.md 3.3 names the class; no representative specified,,,,,,,,0,0,0,,,,,,,unresolved,no match in ChEBI or PubChem for this name

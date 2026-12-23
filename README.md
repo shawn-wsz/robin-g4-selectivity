@@ -62,8 +62,12 @@ on every quadruplex it tested them against** (11 of 15 each, KRAS and MYC_Pu22 i
 BRACO-19 is the nearest neighbour above the project's 0.4 Tanimoto applicability floor, at
 0.413. See [`phase5b_external_validation/results.md`](phase5b_external_validation/results.md)
 §4, which **corrects an earlier claim here** that the library held no validated G4 ligand above
-0.4; the Phase 1 figures of BRACO-19 0.358, pyridostatin 0.328 and TMPyP4 0.238 came from
-uncommitted structures and fingerprint settings and do not reproduce.
+0.4. The Phase 1 figures of BRACO-19 0.358, pyridostatin 0.328 and TMPyP4 0.238 came from
+structures and fingerprint settings that were never committed. Two of the three do not
+reproduce (BRACO-19 0.413, TMPyP4 0.189), and **pyridostatin's 0.328 reproduces exactly when
+the salt is left on** — it is 0.364 once the trifluoroacetate is stripped — so quote a
+fingerprint number in this project only with its salt handling stated. Prefer the committed
+values, which are the salt-stripped parents.
 
 ## Phases
 

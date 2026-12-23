@@ -139,7 +139,17 @@ for _, L in lig.iterrows():
                  "g4_targets_hit": "|".join(tl), "parent_inchikey": key,
                  "note": f'parent formula {rdMolDescriptors.CalcMolFormula(parent)}'})
 
-df = pd.DataFrame(rows).sort_values("max_tanimoto", ascending=False, na_position="last")
+# Fix the column order explicitly. Taking it from the first row's keys, as pandas does by
+# default, makes the committed table's layout depend on whether the first ligand in the input
+# happens to be resolved — it shifted once, when pyridostatin was resolved on 2026-12-23.
+COLUMNS = ["ligand", "rationale", "source", "accession", "resolved_name", "max_tanimoto",
+           "max_tanimoto_as_deposited", "max_tanimoto_complete_case_19190",
+           "nearest_library_compound", "is_salt_entry", "in_library", "in_domain", "n_g4_hits",
+           "n_g4_screened", "n_nonG4_hits", "n_nonG4_screened", "g4_targets_hit",
+           "parent_inchikey", "status", "note"]
+df = pd.DataFrame(rows)
+assert set(df.columns) == set(COLUMNS), set(df.columns) ^ set(COLUMNS)
+df = df[COLUMNS].sort_values("max_tanimoto", ascending=False, na_position="last")
 df.to_csv(os.path.join(OUT, "phase5b_ligand_domain.csv"), index=False)
 
 # ---------- 3. the library's own similarity scale, for the panel ----------
