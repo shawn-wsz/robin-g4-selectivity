@@ -24,6 +24,15 @@ with the accession of every row, so this script needs no network. Several databa
 salts; the similarity that matters is the parent compound's, so each structure is reduced to
 its largest fragment and the as-deposited number is reported beside it.
 
+Two structures in that table did not come from a lookup made here, and the deviation from the
+addendum's "database lookup only" is recorded in amendment A1 of
+prereg_addendum_2026-12-21.md: pyridostatin and PhenDC3 were supplied by the project owner on
+2026-12-23, the first because PubChem refused this container on five separate attempts and
+ChEBI has no entry, the second because CHEBI:235412's deposited SMILES does not parse under
+RDKit's valence rules. Both were checked against their records' own formulae before being
+committed; the checks are in the table's note column. Resolving pyridostatin makes the
+pre-registered 0.328 arm of the pipeline check testable, so it is now in phase1_check.
+
     python3 -I phase5b_ligand_domain.py <robin_repo_dir> <ligand_csv> <out_dir>
 """
 import sys, os, json
@@ -168,9 +177,10 @@ summary = dict(
         p05=round(float(np.percentile(nn, 5)), 3), p95=round(float(np.percentile(nn, 95)), 3),
         frac_below_floor=round(float((nn < FLOOR).mean()), 3)),
     phase1_check=dict(
-        expected={"BRACO-19": 0.358, "TMPyP4": 0.238, "mitoxantrone": 1.000},
+        expected={"BRACO-19": 0.358, "pyridostatin": 0.328, "TMPyP4": 0.238,
+                  "mitoxantrone": 1.000},
         observed={r["ligand"]: r["max_tanimoto"] for _, r in res.iterrows()
-                  if r["ligand"] in ("BRACO-19", "TMPyP4", "mitoxantrone")}))
+                  if r["ligand"] in ("BRACO-19", "pyridostatin", "TMPyP4", "mitoxantrone")}))
 with open(os.path.join(OUT, "phase5b_ligand_domain_summary.json"), "w") as f:
     json.dump(summary, f, indent=2)
 
