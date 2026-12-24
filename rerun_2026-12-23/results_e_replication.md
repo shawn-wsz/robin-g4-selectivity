@@ -2,9 +2,8 @@
 
 **Run 2026-12-23.** Pre-registered in [`prereg_e_replication.md`](prereg_e_replication.md), committed
 before any number here existed. E1 is complete on the cell that carries the claim, and reduced to 3
-partitions on the variant by Amendment 1, a cost decision recorded at the moment it was taken. E2/E3 are complete on `F-RNA-primary` in both
-blocks and on `F-RNA-vs-silent` for `desc+intensive`; the variant's `ecfp` arm is reported on the 6
-real partitions that had finished, with its permutation control named as missing.
+partitions on the variant by Amendment 1, a cost decision recorded at the moment it was taken. E2/E3 are complete on both cells, both blocks, with all
+four shuffled-label controls.
 
 ## E1 — the licence claim survives 50 partitions, and the model choice outweighs it
 
@@ -106,19 +105,32 @@ so flat and nested are scored on identical held-out rows.
 | `F-RNA-primary` (438) | `desc+intensive` | 0.6368 | 0.6283 | **−0.0085** (sd 0.0129) | 3 / 10 |
 | `F-RNA-primary` (438) | `ecfp` | 0.6504 | 0.6515 | +0.0010 (sd 0.0074) | 5 / 10 |
 | `F-RNA-vs-silent` (19,032) | `desc+intensive` | 0.6681 | 0.6708 | +0.0028 (sd 0.0231) | 5 / 10 |
-| **`F-RNA-vs-silent` (19,032)** | **`ecfp`** | 0.6789 | **0.7104** | **+0.0315** (sd 0.0093) | **6 / 6** |
+| **`F-RNA-vs-silent` (19,032)** | **`ecfp`** | 0.6775 | **0.7119** | **+0.0343** (sd 0.0096) | **10 / 10** |
 
 Three of the four cells say tuning is worth nothing: −0.0085, +0.0010, and +0.0028 against an sd of
 0.0231. **The fourth says it is worth 0.0315, on every partition.** The difference between them is
 not subtle — it is 19,032 rows and 2048 sparse features against 438 rows or 207 dense ones.
 
-**E3 passes everywhere it was run.** On shuffled labels every arm sits at chance: `F-RNA-primary`
-`desc+intensive` 0.4903 / 0.4982, `F-RNA-primary` `ecfp` 0.4953 / 0.4899, `F-RNA-vs-silent`
-`desc+intensive` 0.4931 / 0.5020. The inner loop leaks nothing. **The one permutation control not yet
-run is `F-RNA-vs-silent` × `ecfp`** — which is, inconveniently, the single cell where tuning helps.
-Its cells cost ~2.2 h each and it was still running; a leak would have to be confined to one block of
-one cell while the same code passes in three others, but the control is not in hand and the gap is
-named rather than argued away.
+**E3 passes on all four cells, including the one that matters most.** On shuffled labels every arm
+sits at chance:
+
+| cell | block | flat | nested | nested − flat |
+|---|---|---|---|---|
+| `F-RNA-primary` | `desc+intensive` | 0.4903 | 0.4982 | +0.0079 |
+| `F-RNA-primary` | `ecfp` | 0.4953 | 0.4899 | −0.0054 |
+| `F-RNA-vs-silent` | `desc+intensive` | 0.4931 | 0.5020 | +0.0089 |
+| **`F-RNA-vs-silent`** | **`ecfp`** | **0.5034** | **0.4936** | **−0.0098 (0 / 3)** |
+
+The last row is the one this run was missing when the section was first written, and it is the one
+that mattered: `F-RNA-vs-silent` × `ecfp` is the single cell where tuning helps, so a leak in the
+inner loop was the live alternative explanation for its +0.0343. **With the labels shuffled the same
+tuning loop gives −0.0098, not +0.03.** The gain is not a leak.
+
+Two notes on how that control was obtained. It was run as three concurrent processes
+([`scripts/j2_perm_control.py`](scripts/j2_perm_control.py)) calling item E's own `flat_oof` and
+`nested_oof`, because the sequential job needed ~15 h to reach it; the sequential job then reached
+the same cells independently and produced **identical** numbers, which is a determinism check neither
+run was designed to provide.
 
 ### The selections explain both halves
 
@@ -155,6 +167,9 @@ right scope. Paired against the **tuned** HistGB:
 | **`F-RNA-vs-silent`: EBM `desc207` − tuned HistGB `ecfp`** | **−0.0062** | **1 / 6** |
 | **`F-RNA-vs-silent`: EBM `intensive` − tuned HistGB `ecfp`** | **−0.0837** | **0 / 6** |
 
+*(the last two rows are over the 6 partitions shared with the spine's 10; the tuned arm has since
+completed all 10 at 0.7119)*
+
 So, precisely:
 
 - **On the same feature block, the EBM wins everywhere** — both cells, tuned or untuned opponent,
@@ -182,7 +197,8 @@ to say so rather than left reading as though the EBM won outright everywhere.
   `scripts/e_replication.py` in this run, with the selected settings recorded per outer fold.
 - **Not claimed:** that EBMs beat boosting machines in general. The claim is about these two cells
   and this feature set — and it now holds both at library defaults and against a tuned opponent.
-- **Not claimed:** that the variant's `ecfp` tuning gain is leak-free — its permutation control had
-  not finished. Three other permutation controls on the same code pass at chance.
+- `[VERIFIED]` all four permutation controls now pass at chance, the variant's `ecfp` cell included,
+  from [`tables/e2_nested_cells.csv`](tables/e2_nested_cells.csv) and reproduced independently in
+  [`tables/e2_perm_control_variant_ecfp.csv`](tables/e2_perm_control_variant_ecfp.csv).
 - **Not claimed:** that the EBM is the most accurate model on the variant cell. It is not; a tuned
   fingerprint machine beats it by 0.006 there, and that is stated in §1 as well as here.
