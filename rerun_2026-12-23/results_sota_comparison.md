@@ -180,6 +180,49 @@ additive model misdescribes the method; and on that cell it beats the EBM by onl
 trade [`results_s1_spine.md`](results_s1_spine.md) now states explicitly. Its shuffled-label control
 is reported in [`results_e_replication.md`](results_e_replication.md).
 
+### 4b-ii. The selection, paid for properly
+
+§4b prices the block choice by labelling it. The better answer is to stop making the choice after
+the fact, and that is what [`scripts/j1_block_selection.py`](scripts/j1_block_selection.py) does: for
+each outer fold the feature block is chosen by a 4-fold inner cross-validation **on the training part
+only**, then fitted and scored on rows that had no part in choosing it. The same correction item E2
+applied to hyperparameters, applied to the representation. 30 partitions, EBM throughout.
+
+| configuration, `F-RNA-primary` | AUROC | *n* |
+|---|---|---|
+| `intensive` (17 terms) — best block, chosen after seeing the scores | 0.7037 ± 0.0083 | 30 |
+| **block chosen inside the CV loop** | **0.6969 ± 0.0105** | **30** |
+| `desc+intensive` | 0.6923 ± 0.0123 | 30 |
+| `desc207` — pre-specified | 0.6821 ± 0.0129 | 30 |
+| `ecfp` | 0.6401 ± 0.0218 | 30 |
+
+| paired comparison | difference | leads |
+|---|---|---|
+| nested selection − best-after-the-fact | **−0.0067** (sd 0.0068) | 3 / 30 |
+| **nested selection − pre-specified `desc207`** | **+0.0148** (sd 0.0098) | **27 / 30** |
+
+**The selection is worth 0.0067 AUROC, and that is the whole of the penalty.** So the honest number
+is 0.6969, not 0.7037 — but it is still **+0.0148 above the pre-specified block, on 27 of 30
+partitions**. This project does not have to choose between reporting honestly and reporting its best:
+nesting the choice keeps roughly nine tenths of the gap.
+
+**Why the penalty is so small: the inner loop agrees with the outer truth.** Across 150 outer folds it
+picked `intensive` **108 times (72 %)** and `desc+intensive` **39 (26 %)** — the two shape-bearing
+blocks take 98 % of folds — with `desc207` twice and `ecfp` once. A selection that reproducible costs
+almost nothing to make honestly. The contrast with E2 is the useful part: **hyperparameter choice on
+this cell was noise and tuning lost 0.0085, while block choice is stable and nesting it costs
+0.0067 against a gain of 0.0148.** Not all selection is overfitting; whether it is depends on whether
+the inner loop can see the same thing the outer fold does.
+
+*The `ecfp` row here is **not** the spine's `ecfp` row: this one is the EBM on 2048 bits, while §1 of
+[`results_s1_spine.md`](results_s1_spine.md) fits that one block with `HistGradientBoosting`. The two
+numbers differ because the models differ, not because either is wrong — and having both on the same
+rows and folds finally splits the confound §1 had to defer. See §1 there.*
+
+**For a poster, 0.6969 ± 0.0105 is the number to show.** It answers "how many feature sets did you
+try?" before it is asked — five, with the choice inside the loop and the cost measured — and it is a
+methods line most posters in this field cannot write.
+
 ### 4c. The one-line version for a poster
 
 > *On ROBIN, the leading co-folding model scores 0.530 zero-shot, the best-scoring published model is

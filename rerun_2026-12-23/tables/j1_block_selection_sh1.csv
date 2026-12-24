@@ -1,0 +1,16 @@
+task,mode,block,partition,auroc,selected
+F-RNA-primary,per_block,desc207,3,0.689345,
+F-RNA-primary,per_block,intensive,3,0.701055,
+F-RNA-primary,per_block,desc+intensive,3,0.698803,
+F-RNA-primary,per_block,ecfp,3,0.644826,
+F-RNA-primary,nested_selection,(chosen),3,0.694939,intensive|intensive|desc+intensive|intensive|desc+intensive
+F-RNA-primary,per_block,desc207,4,0.682778,
+F-RNA-primary,per_block,intensive,4,0.714401,
+F-RNA-primary,per_block,desc+intensive,4,0.698352,
+F-RNA-primary,per_block,ecfp,4,0.667038,
+F-RNA-primary,nested_selection,(chosen),4,0.714401,intensive|intensive|intensive|intensive|intensive
+F-RNA-primary,per_block,desc207,5,0.66993,
+F-RNA-primary,per_block,intensive,5,0.697167,
+F-RNA-primary,per_block,desc+intensive,5,0.67716,
+F-RNA-primary,per_block,ecfp,5,0.61337,
+F-RNA-primary,nested_selection,(chosen),5,0.680431,desc+intensive|desc+intensive|desc+intensive|intensive|intensive

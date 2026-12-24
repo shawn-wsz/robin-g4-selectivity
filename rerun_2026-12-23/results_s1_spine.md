@@ -60,6 +60,39 @@ model choice to be the larger effect (§3a). What the spine does establish is na
 explainable additive model pays no accuracy price** — at `interactions=0` and one curve per named
 term it reaches 0.7073, above the HistGB `desc` partition mean of 0.6918 from §0 Amendment 1.
 
+### The confound, now split — item E1's question, answered on the primary cell
+
+The paragraph above defers the model/block confound. [Item J1](scripts/j1_block_selection.py) settles
+it for `F-RNA-primary`, because it fits **every** block with the EBM, `ecfp` included, on these same
+rows and these same folds. That gives the missing cell.
+
+| `F-RNA-primary`, `ecfp` block (2048 bits) | AUROC | *n* |
+|---|---|---|
+| `HistGradientBoosting` — §1's committed row | 0.6558 | 10 |
+| **EBM** — the cell §1 lacked | 0.6376 | 10 |
+| **paired model effect, EBM − HistGB** | **−0.0182** (sd 0.0243, 3/10) | 10 |
+
+| block effect, **model held fixed at EBM** | difference | leads |
+|---|---|---|
+| **`desc207` − `ecfp`** | **+0.0420** (sd 0.0166) | **30 / 30** |
+| **`intensive` − `ecfp`** | **+0.0636** (sd 0.0206) | **30 / 30** |
+
+**§1's `ecfp` − `desc207` = −0.0224 was two effects added together**: a block effect of −0.042 and a
+model effect of +0.018, the latter being HistGB suiting 2048 sparse binary features slightly better
+than an additive model with one curve per bit — which is what one would expect, and which at sd 0.0243
+over 3 of 10 partitions is not a difference this run can resolve.
+
+**With the model held fixed, the descriptor blocks beat the fingerprints by 0.042 on 30 of 30
+partitions.** That is the licence claim stated without the confound, and it is stronger than §1 could
+put it: not "the spine's ECFP cell loses, but the comparison is confounded", but *the same model,
+given 207 interpretable descriptors instead of 2048 fingerprint bits, does better on every partition
+tried.* The 17 intensive terms beat the fingerprints by 0.064, also 30 of 30.
+
+*(The EBM is bit-exactly reproducible across runs: the three blocks both §1 and J1 fit with it agree
+to 0.0000 on all 30 shared cells, and an independent third run reproduced J1's `ecfp` values exactly.
+The spine's `ecfp` row differs from J1's only because of the `model = "ebm" if block not in ("ecfp",)
+else "hgb"` line in [`scripts/s1_spine.py`](scripts/s1_spine.py).)*
+
 ## 2. The four controls, as retention percentages
 
 Retention % = (AUROC − 0.5) / (AUROC_`desc+intensive` − 0.5) × 100.
