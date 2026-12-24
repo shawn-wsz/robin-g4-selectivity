@@ -1,0 +1,28 @@
+{
+  "score_primary": {
+    "n": 561,
+    "n_pos": 6,
+    "base_rate": 0.0106951871657754,
+    "k": 56,
+    "top_precision": 0.0,
+    "lift": 0.0,
+    "lift_lo": 0.0,
+    "lift_hi": 2.0035714285714286,
+    "screen_to_find_10_ranked": Infinity,
+    "screen_to_find_10_random": 935.0,
+    "auroc": 0.5264264264264265
+  },
+  "score_silent": {
+    "n": 561,
+    "n_pos": 6,
+    "base_rate": 0.0106951871657754,
+    "k": 56,
+    "top_precision": 0.017857142857142856,
+    "lift": 1.6696428571428572,
+    "lift_lo": 0.0,
+    "lift_hi": 5.008928571428571,
+    "screen_to_find_10_ranked": 560.0,
+    "screen_to_find_10_random": 935.0,
+    "auroc": 0.3780780780780781
+  }
+}
