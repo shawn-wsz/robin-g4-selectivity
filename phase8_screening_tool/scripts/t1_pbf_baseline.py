@@ -35,8 +35,18 @@ CROSSING = 0.758          # rerun_2026-12-23 s1 curve table, F-RNA-vs-silent
 SILENT, PRIMARY = "pred_F-RNA-vs-silent", "pred_F-RNA-primary"
 
 d = pd.read_csv(EXT)
-# T6's own primary stratum: in domain, label unambiguous, deduplicated
-sub = d[(d.in_domain & ~d.label_ambiguous & d.dedup_keep)].reset_index(drop=True)
+# T6's own primary stratum: in domain, label unambiguous, deduplicated, AND with
+# ROBIN library members excluded. The exclusion is T6's pre-registered leakage
+# filter and it matters: three compounds in the stratum (CHEMBL2312756,
+# CHEMBL101309 avasimibe, CHEMBL405759) sit at Tanimoto 1.0 to the library, so
+# they are training compounds for anything fitted on ROBIN. All three are
+# inactive, so including them moves the base rate from 0.6271 to 0.6232. An
+# unfitted baseline such as `pbf` may legitimately be scored on all 483, but a
+# fitted cell may not, and comparing the two requires one population, so every
+# figure below uses 480.
+sub = d[(d.in_domain & ~d.label_ambiguous & d.dedup_keep
+         & ~d.in_robin_library)].reset_index(drop=True)
+assert len(sub) == 480, f"expected T6's 480-row stratum, got {len(sub)}"
 
 i_pbf = list(sif.NAMES).index("pbf")
 from multiprocessing import Pool

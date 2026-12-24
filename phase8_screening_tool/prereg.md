@@ -262,3 +262,22 @@ because it is read against the model it is placed beside.
 Nothing was fitted on the external set. No combination of `pbf` with either cell's score was
 tried, because fitting anything on a test set after seeing its labels would destroy the one
 property that makes the set worth having.
+
+### A3, correction logged 2026-12-24 after the external-test thread's check
+
+Two errors in the first run of this amendment, both found by the external-test thread and both
+corrected in place rather than left standing.
+
+**The stratum omitted T6's leakage filter.** The first run used 483 rows where T6 uses 480,
+and the difference is `in_robin_library`: CHEMBL2312756, CHEMBL101309 (avasimibe) and
+CHEMBL405759 sit at Tanimoto 1.0 to the ROBIN library, so they are training compounds for
+anything fitted on ROBIN. All three are inactive, so their inclusion moved the base rate from
+0.6271 to 0.6232 and scored two fitted cells on their own training data. `t1_pbf_baseline.py`
+now asserts the 480-row stratum. Every conclusion survives the correction, and the planarity
+figures reproduce the external thread's independent implementation to four decimal places.
+
+**The block comparison was confounded and the write-up drew a conclusion anyway.** §12.4 noted
+that block and learner vary together in T6's controls table and then priced interpretability at
+0.0960 AUROC from exactly that comparison. Crossing both blocks with both learners reverses
+which block wins depending on the learner, so the claim is withdrawn. §12.4 now records the
+withdrawal rather than deleting the paragraph.
