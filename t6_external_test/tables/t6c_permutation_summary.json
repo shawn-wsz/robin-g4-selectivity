@@ -1,0 +1,20 @@
+{
+  "cell": "F-RNA-primary",
+  "block": "desc207",
+  "model": "ebm",
+  "strategy": "scaffold",
+  "n": 438,
+  "n_pos": 143,
+  "base_rate": 0.3265,
+  "observed_auroc": 0.6805,
+  "n_permutations": 200,
+  "permuted_mean": 0.4802,
+  "permuted_sd": 0.042,
+  "permuted_min": 0.4031,
+  "permuted_max": 0.6048,
+  "permuted_p05": 0.416,
+  "permuted_p95": 0.5518,
+  "n_ge_observed": 0,
+  "empirical_p": 0.00498,
+  "seconds": 4391.8
+}

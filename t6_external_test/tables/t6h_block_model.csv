@@ -1,0 +1,5 @@
+train_cell,block,model,n_features,n,n_pos,base_rate,auroc,auprc,auprc_lift
+F-RNA-primary,desc207,ebm,207,480,301,0.6271,0.6482,0.7256,1.1571
+F-RNA-primary,desc207,hgb,207,480,301,0.6271,0.5589,0.6244,0.9958
+F-RNA-primary,ecfp4,ebm,2048,480,301,0.6271,0.5391,0.6492,1.0353
+F-RNA-primary,ecfp4,hgb,2048,480,301,0.6271,0.7442,0.7851,1.252
