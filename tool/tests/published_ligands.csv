@@ -1,0 +1,10 @@
+ligand,in_domain,nearest_tanimoto,nearest_library_compound,phase5b_max_tanimoto,library_rank,library_size,top_percent,score,pbf_angstrom,below_0.758_crossing,heavy_atoms,driving_terms
+pyridostatin,0,0.3704,9128181,0.364,21021,24505,85.78,-1.0287,1.2406,0,44,pyridine groups -0.461; surface in lipophilicity bin 1 -0.376; acceptors -0.294
+TMPyP4,0,0.1887,NCGC00025346-01,0.189,15689,24505,64.02,-0.3801,0.7501,1,52,imine groups +1.806; pyridine groups -0.727; bridgehead atoms -0.677
+BRACO-19,1,0.4194,6544961,0.413,3621,24505,14.77,0.8951,0.9534,0,44,connectivity index 2v -0.633; surface in partial charge bin 8 +0.603; aniline groups -0.520
+PhenDC3,0,0.3519,158959,0.352,808,24505,3.29,1.7659,0.8535,0,42,surface in lipophilicity bin 8 +1.883; pyridine groups -0.727; connectivity index 2v -0.621
+RHPS4,0,0.2361,16725028,0.236,3119,24505,12.72,0.9919,0.4669,1,26,polar surface per atom +0.437; surface in lipophilicity bin 8 +0.400; surface in partial charge bin 9 -0.307
+telomestatin,0,0.2188,9198802,0.219,8986,24505,36.67,0.2315,0.29,1,42,surface in lipophilicity bin 8 +1.879; bridgehead atoms -0.677; connectivity index 2v -0.621
+CX-5461,1,1.0,NCGC00346627-01,1.0,5088,24505,20.76,0.6695,1.2574,0,37,connectivity index 2v -0.624; surface in partial charge bin 9 -0.376; surface in partial charge bin 2 +0.312
+mitoxantrone,1,1.0,NCGC00015693-08,1.0,3916,24505,15.98,0.8413,0.8306,0,32,phenol without an ortho hydrogen bond groups +0.450; phenol groups +0.436; surface in partial charge bin 9 -0.368
+berberine,1,1.0,NCGC00016526-11,1.0,4327,24505,17.65,0.779,0.4302,1,25,surface in lipophilicity bin 1 +0.307; surface in polarisability bin 9 -0.279; polar surface per atom +0.268

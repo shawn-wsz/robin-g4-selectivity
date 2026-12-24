@@ -1,0 +1,8 @@
+# QUADRANT needs three things, all on PyPI and all installable on a laptop.
+rdkit>=2023.3
+numpy>=1.24
+matplotlib>=3.7
+
+# Not needed to run the tool. tests/test_reconstruction.py uses it to show that the committed
+# curve table reproduces a freshly fitted boosting machine term for term:
+#   interpret-core>=0.5
