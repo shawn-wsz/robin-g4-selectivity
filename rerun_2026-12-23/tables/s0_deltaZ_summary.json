@@ -1,0 +1,131 @@
+{
+  "fold|F-RNA-primary|desc|filtered_max": {
+    "n_partitions": 20,
+    "auroc_binary": 0.6503,
+    "auroc_deltaz": 0.5563,
+    "paired_diff": -0.094,
+    "paired_sd": 0.0312,
+    "deltaz_wins": false
+  },
+  "fold|F-RNA-primary|desc|mean": {
+    "n_partitions": 20,
+    "auroc_binary": 0.6503,
+    "auroc_deltaz": 0.6321,
+    "paired_diff": -0.0182,
+    "paired_sd": 0.0118,
+    "deltaz_wins": false
+  },
+  "fold|F-RNA-primary|desc|ranked": {
+    "n_partitions": 20,
+    "auroc_binary": 0.6503,
+    "auroc_deltaz": 0.6254,
+    "paired_diff": -0.025,
+    "paired_sd": 0.023,
+    "deltaz_wins": false
+  },
+  "fold|F-RNA-primary|desc|rawZ": {
+    "n_partitions": 20,
+    "auroc_binary": 0.6503,
+    "auroc_deltaz": 0.5615,
+    "paired_diff": -0.0889,
+    "paired_sd": 0.0266,
+    "deltaz_wins": false
+  },
+  "fold|F-RNA-primary|ecfp|filtered_max": {
+    "n_partitions": 20,
+    "auroc_binary": 0.6587,
+    "auroc_deltaz": 0.5691,
+    "paired_diff": -0.0896,
+    "paired_sd": 0.0157,
+    "deltaz_wins": false
+  },
+  "fold|F-RNA-vs-silent|desc|filtered_max": {
+    "n_partitions": 10,
+    "auroc_binary": 0.6918,
+    "auroc_deltaz": 0.5155,
+    "paired_diff": -0.1763,
+    "paired_sd": 0.0118,
+    "deltaz_wins": false
+  },
+  "fold|F-RNA-vs-silent|ecfp|filtered_max": {
+    "n_partitions": 10,
+    "auroc_binary": 0.6986,
+    "auroc_deltaz": 0.5454,
+    "paired_diff": -0.1532,
+    "paired_sd": 0.0113,
+    "deltaz_wins": false
+  },
+  "fold_seed|F-RNA-primary|desc": {
+    "auroc_binary": 0.6173,
+    "auroc_deltaz": 0.5682,
+    "diff": -0.0491,
+    "bar": 0.0401,
+    "deltaz_wins": false
+  },
+  "fold_seed|F-RNA-primary|ecfp": {
+    "auroc_binary": 0.6633,
+    "auroc_deltaz": 0.5718,
+    "diff": -0.0915,
+    "bar": 0.0268,
+    "deltaz_wins": false
+  },
+  "fold_seed|F-RNA-vs-silent|desc": {
+    "auroc_binary": 0.6803,
+    "auroc_deltaz": 0.5146,
+    "diff": -0.1657,
+    "bar": 0.0199,
+    "deltaz_wins": false
+  },
+  "fold_seed|F-RNA-vs-silent|ecfp": {
+    "auroc_binary": 0.7056,
+    "auroc_deltaz": 0.5279,
+    "diff": -0.1777,
+    "bar": 0.0267,
+    "deltaz_wins": false
+  },
+  "pair|DNA-DNA|desc|filtered_max": {
+    "pairs": 28,
+    "median_auroc_binary": 0.5139,
+    "median_auroc_deltaz": 0.5509,
+    "median_diff": 0.0458,
+    "bar": 0.1083,
+    "pairs_deltaz_ahead": 22,
+    "deltaz_wins": false
+  },
+  "pair|DNA-RNA|desc|filtered_max": {
+    "pairs": 48,
+    "median_auroc_binary": 0.5711,
+    "median_auroc_deltaz": 0.6228,
+    "median_diff": 0.0476,
+    "bar": 0.0898,
+    "pairs_deltaz_ahead": 39,
+    "deltaz_wins": false
+  },
+  "pair|RNA-RNA|desc|filtered_max": {
+    "pairs": 15,
+    "median_auroc_binary": 0.5609,
+    "median_auroc_deltaz": 0.5811,
+    "median_diff": 0.0202,
+    "bar": 0.0576,
+    "pairs_deltaz_ahead": 10,
+    "deltaz_wins": false
+  },
+  "pair|RNA-RNA|desc|rawZ": {
+    "pairs": 15,
+    "median_auroc_binary": 0.5601,
+    "median_auroc_deltaz": 0.5765,
+    "median_diff": 0.0231,
+    "bar": 0.0622,
+    "pairs_deltaz_ahead": 12,
+    "deltaz_wins": false
+  },
+  "pair|RNA-RNA|ecfp|filtered_max": {
+    "pairs": 15,
+    "median_auroc_binary": 0.565,
+    "median_auroc_deltaz": 0.5891,
+    "median_diff": 0.0367,
+    "bar": 0.0595,
+    "pairs_deltaz_ahead": 10,
+    "deltaz_wins": false
+  }
+}

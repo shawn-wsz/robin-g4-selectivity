@@ -1,0 +1,50 @@
+{
+  "F-RNA-primary|seed_early_stopping_on": {
+    "n": 10,
+    "mean": 0.6258,
+    "sd": 0.0144,
+    "lo": 0.5963,
+    "hi": 0.6483,
+    "spread": 0.052
+  },
+  "F-RNA-primary|seed_early_stopping_off": {
+    "n": 10,
+    "mean": 0.634,
+    "sd": 0.0,
+    "lo": 0.634,
+    "hi": 0.634,
+    "spread": 0.0
+  },
+  "F-RNA-primary|scaffold_partition": {
+    "n": 50,
+    "mean": 0.6467,
+    "sd": 0.0156,
+    "lo": 0.6003,
+    "hi": 0.6731,
+    "spread": 0.0728
+  },
+  "F-RNA-vs-silent|seed_early_stopping_on": {
+    "n": 10,
+    "mean": 0.6879,
+    "sd": 0.0056,
+    "lo": 0.6784,
+    "hi": 0.6952,
+    "spread": 0.0168
+  },
+  "F-RNA-vs-silent|seed_early_stopping_off": {
+    "n": 10,
+    "mean": 0.6908,
+    "sd": 0.0,
+    "lo": 0.6908,
+    "hi": 0.6908,
+    "spread": 0.0
+  },
+  "F-RNA-vs-silent|scaffold_partition": {
+    "n": 50,
+    "mean": 0.688,
+    "sd": 0.0079,
+    "lo": 0.6726,
+    "hi": 0.705,
+    "spread": 0.0324
+  }
+}
