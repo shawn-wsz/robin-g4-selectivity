@@ -1,0 +1,76 @@
+{
+  "source_doi": "10.17632/cn86scxtx3.1",
+  "archive_member": "chembl_curated_records.csv",
+  "deposited": {
+    "n_records": 954,
+    "n_class1": 441,
+    "n_class0": 513
+  },
+  "found": {
+    "n_records": 954,
+    "n_class1": 441,
+    "n_class0": 513
+  },
+  "counts_match": true,
+  "n_unparsed_label": 0,
+  "n_smiles_parsed": 954,
+  "n_nonfinite_descriptors": 0,
+  "n_overlap_with_robin": 4,
+  "overlap": [
+    {
+      "chembl_id": "CHEMBL2312756",
+      "name": "nan",
+      "y_external": 0,
+      "nn": 1.0,
+      "robin_name": "NCGC00346825-01"
+    },
+    {
+      "chembl_id": "CHEMBL2312756",
+      "name": "nan",
+      "y_external": 0,
+      "nn": 1.0,
+      "robin_name": "NCGC00346825-01"
+    },
+    {
+      "chembl_id": "CHEMBL101309",
+      "name": "AVASIMIBE",
+      "y_external": 0,
+      "nn": 1.0,
+      "robin_name": "NCGC00346572-01"
+    },
+    {
+      "chembl_id": "CHEMBL405759",
+      "name": "nan",
+      "y_external": 0,
+      "nn": 1.0,
+      "robin_name": "NCGC00346638-01"
+    }
+  ],
+  "n_surviving": 950,
+  "n_in_domain": 555,
+  "refusal_rate_ad": 0.4158,
+  "nn_tanimoto_median": 0.405,
+  "nn_tanimoto_p90": 0.5278,
+  "n_scaffold_shared": 74,
+  "n_label_ambiguous": 101,
+  "n_compounds_both_classes": 1,
+  "n_duplicate_rows": 22,
+  "n_primary_stratum": 480,
+  "activity_types": [
+    "IC50"
+  ],
+  "relation_counts": {
+    "=": 353,
+    "<": 260,
+    "<=": 206,
+    ">": 135
+  },
+  "ad_floor": 0.4,
+  "fp": {
+    "radius": 2,
+    "bits": 2048
+  },
+  "n_desc": 207,
+  "robin_library_parsed": 24570,
+  "seconds": 183.5
+}

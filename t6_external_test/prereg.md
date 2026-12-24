@@ -280,3 +280,59 @@ The deposit's own README states that its deduplication used **Butina clustering 
 the same construction and the same cutoff T6-B uses for its cluster split, and the same floor
 standing rule 6 derives from this library's internal similarity. The two were arrived at
 independently.
+
+---
+
+# Amendment 2 — controls on the transfer result, 2026-12-24
+
+**Written after T6-A's numbers were in view**, and so declared as a post-hoc addition under the
+project's standing practice rather than presented as pre-registered. What it adds is controls on a
+result, not a new result: nothing here can improve the transfer number, and every outcome is
+reported.
+
+**Why it is needed.** Phase 3 found heavy-atom count reproducing CKIT's docking AUROC to four
+decimal places. A transfer result on this project is therefore not reportable until the trivial
+explanations have been measured. T6-A alone cannot tell a chemotype signal from a size signal.
+
+**Four blocks, same cells, same strata:** `desc207` as in T6-A; `size_only`, heavy-atom count
+alone; `mw_alogp`, the two physicochemical fields the deposit itself ships; and `ecfp4`, the
+2048-bit fingerprint, which is the block the deposit's own model uses and therefore the one
+comparison that is informative about representation rather than about their model.
+
+**A second label permutation, on the transfer itself.** ROBIN labels are shuffled before fitting
+and the external compounds are scored unchanged, 50 permutations, seed 0. T6-C asks whether the
+within-ROBIN result survives shuffling; this asks whether the *external* ranking does.
+
+**Declared readings, fixed before the controls were run:**
+
+- If `size_only` comes within 0.02 AUROC of `desc207`, the transfer is a size effect and the
+  headline becomes that, not the chemotype claim.
+- If `mw_alogp` matches `desc207`, the transfer is carried by two fields the external set ships in
+  its own table, and the named-descriptor model adds nothing on this test.
+- If the permuted mean is near 0.5, the ranking depends on ROBIN's labels; if it is well above,
+  it depends on the feature distribution instead and the result is not about what ROBIN measured.
+- `ecfp4` above `desc207` is reported as such. Interpretability is licensed by the two sitting
+  within noise, not by named descriptors winning.
+
+---
+
+# Amendment 3 — enrichment at the top of the ranking, 2026-12-24
+
+**Written after T6-A's numbers were in view**, and declared as a post-hoc addition for the same
+reason as Amendment 2. It computes no new model and fits nothing: it re-reads the predictions
+T6-A already wrote.
+
+**Why it is needed.** Inspecting the per-compound table showed that the eight highest-scoring
+external compounds are all class 0. AUROC is a whole-ranking statistic and can be good while the
+top of the list is poor, and the top of the list is the only part a screening user reads. Plan v7
+T1 says in its own words to headline the output in enrichment and compounds-to-screen rather than
+AUROC, so the phase cannot report AUROC alone and remain consistent with the plan it serves.
+
+**What is computed:** hit rate among the top 1, 2, 5, 10, 20 and 50 % of the ranking, over the
+stratum's base rate, plus compounds-to-screen-to-find-ten. Every cell and the three main strata.
+
+**Reading, fixed before the table was written.** An enrichment at or below 1.0 at the top decile
+means the ranking's useful separation sits in the middle of the list and not at its head, and the
+phase must say that in those words beside the AUROC. The near-balanced base rate caps enrichment at
+about 1.6 by construction, so a modest figure is not by itself damning — but one below 1.0 is a
+result against the tool's intended use and is reported as one.

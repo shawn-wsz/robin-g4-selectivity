@@ -1,0 +1,4 @@
+comparison,n_partitions,mean_diff,sd_diff,wins,ties,losses,mean_a,mean_b,sd_a,sd_b
+random - scaffold,30,0.0108,0.0205,20,0,10,0.6929,0.6821,0.0135,0.0129
+scaffold - cluster,30,0.0022,0.0185,16,0,14,0.6821,0.6799,0.0129,0.0146
+random - cluster,30,0.013,0.02,23,0,7,0.6929,0.6799,0.0135,0.0146

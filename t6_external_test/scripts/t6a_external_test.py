@@ -148,11 +148,17 @@ if __name__ == "__main__":
         raise SystemExit(f"need a SMILES and a class column; found {list(raw.columns)}")
     print(f"smiles={c_smi!r} class={c_cls!r} id={c_id!r} name={c_name!r}", flush=True)
 
+    c_rel = pick(raw, "relation")
+    c_val = pick(raw, "standard", "value")
+    c_typ = pick(raw, "standard", "type")
     ext = pd.DataFrame({
         "chembl_id": raw[c_id].astype(str) if c_id else "",
         "mol_name": raw[c_name].astype(str) if c_name else "",
         "smiles_deposited": raw[c_smi].astype(str),
         "y_external": pd.to_numeric(raw[c_cls], errors="coerce"),
+        "relation": raw[c_rel].astype(str).str.strip("'\" ") if c_rel else "",
+        "value": pd.to_numeric(raw[c_val], errors="coerce") if c_val else np.nan,
+        "activity_type": raw[c_typ].astype(str) if c_typ else "",
     })
     n_unparsed_label = int(ext["y_external"].isna().sum())
     ext = ext.dropna(subset=["y_external"]).reset_index(drop=True)
@@ -214,6 +220,22 @@ if __name__ == "__main__":
     ext["in_domain"] = ext["nn_tanimoto_to_library"] >= AD_FLOOR
     ext["scaffold_in_library"] = ext["scaffold"].isin(lib_scaf)
 
+    # ---- the two label strata added by prereg Amendment 1, built from labels alone ----
+    # Unambiguous: a class-0 record whose relation is "<" or "<=" states the class-1
+    # condition (IC50 at most the stated value) and is negative only by the boundary
+    # convention at exactly 1,000 nM. Those records are dropped from this stratum.
+    ext["label_ambiguous"] = (ext["y_external"] == 0) & ext["relation"].isin(["<", "<="])
+    # Deduplicated: one row per ChEMBL ID. A compound carrying both classes is dropped
+    # outright rather than resolved, since neither row can be preferred without a rule.
+    byid = ext.groupby("chembl_id")["y_external"].nunique()
+    conflicted = set(byid[byid > 1].index)
+    ext["label_conflicted"] = ext["chembl_id"].isin(conflicted)
+    first = ~ext.duplicated(subset=["chembl_id"], keep="first")
+    ext["dedup_keep"] = first & (~ext["label_conflicted"])
+    print(f"ambiguous class-0 records: {int(ext['label_ambiguous'].sum())} | "
+          f"compounds with both classes: {len(conflicted)} | "
+          f"rows kept after dedup: {int(ext['dedup_keep'].sum())}", flush=True)
+
     # ---- train on each ROBIN cell, predict the externals ----
     cells = build_cells(REPO, C)
     cell_rows, pred_cols = [], {}
@@ -228,12 +250,22 @@ if __name__ == "__main__":
               f"({time.time()-t0:.0f}s)", flush=True)
 
         surv = (~ext["in_robin_library"].to_numpy()) & (~bad)
+        dom = ext["in_domain"].to_numpy()
+        unamb = ~ext["label_ambiguous"].to_numpy()
+        dedup = ext["dedup_keep"].to_numpy()
+        sdis = ~ext["scaffold_in_library"].to_numpy()
         STRATA = {
-            "in_domain":        surv & ext["in_domain"].to_numpy(),
-            "all_surviving":    surv,
-            "scaffold_disjoint": surv & (~ext["scaffold_in_library"].to_numpy()),
-            "in_domain_scaffold_disjoint":
-                surv & ext["in_domain"].to_numpy() & (~ext["scaffold_in_library"].to_numpy()),
+            # declared primary (prereg Amendment 1)
+            "primary_indomain_unamb_dedup": surv & dom & unamb & dedup,
+            # declared secondary strata, each isolating one choice
+            "in_domain":          surv & dom,
+            "all_surviving":      surv,
+            "unamb_dedup_alldomain": surv & unamb & dedup,
+            "in_domain_unambiguous": surv & dom & unamb,
+            "in_domain_dedup":    surv & dom & dedup,
+            "scaffold_disjoint":  surv & sdis,
+            "in_domain_scaffold_disjoint": surv & dom & sdis,
+            "primary_scaffold_disjoint":   surv & dom & unamb & dedup & sdis,
         }
         for sname, mask in STRATA.items():
             yy = ext.loc[mask, "y_external"].to_numpy()
@@ -270,13 +302,25 @@ if __name__ == "__main__":
         n_smiles_parsed=int(len(ext)),
         n_nonfinite_descriptors=int(bad.sum()),
         n_overlap_with_robin=n_overlap,
-        overlap_names=sorted(ext.loc[ext["in_robin_library"], "mol_name"].astype(str).tolist())[:40],
+        overlap=[dict(chembl_id=str(r.chembl_id), name=str(r.mol_name),
+                      y_external=int(r.y_external),
+                      nn=float(r.nn_tanimoto_to_library),
+                      robin_name=str(r.nn_library_compound))
+                 for r in ext.loc[ext["in_robin_library"]].itertuples()][:40],
         n_surviving=int(surv.sum()),
         n_in_domain=int((surv & ext["in_domain"].to_numpy()).sum()),
         refusal_rate_ad=round(float(1 - (surv & ext["in_domain"].to_numpy()).sum() / max(surv.sum(), 1)), 4),
         nn_tanimoto_median=round(float(np.median(ext.loc[surv, "nn_tanimoto_to_library"])), 4),
         nn_tanimoto_p90=round(float(np.percentile(ext.loc[surv, "nn_tanimoto_to_library"], 90)), 4),
         n_scaffold_shared=int((surv & ext["scaffold_in_library"].to_numpy()).sum()),
+        n_label_ambiguous=int(ext["label_ambiguous"].sum()),
+        n_compounds_both_classes=int(ext.loc[ext["label_conflicted"], "chembl_id"].nunique()),
+        n_duplicate_rows=int(len(ext) - ext["chembl_id"].nunique()),
+        n_primary_stratum=int((surv & ext["in_domain"].to_numpy() &
+                               (~ext["label_ambiguous"].to_numpy()) &
+                               ext["dedup_keep"].to_numpy()).sum()),
+        activity_types=sorted(set(ext["activity_type"].astype(str))),
+        relation_counts={k: int(v) for k, v in ext["relation"].value_counts().items()},
         ad_floor=AD_FLOOR, fp=dict(radius=RADIUS, bits=FPSIZE),
         n_desc=len(desc_names), robin_library_parsed=int(len(lkeep)),
         seconds=round(time.time() - t0, 1))
