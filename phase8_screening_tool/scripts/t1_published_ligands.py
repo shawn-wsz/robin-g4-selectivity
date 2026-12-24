@@ -38,7 +38,10 @@ PUBCHEM = ("https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/%s"
            "/property/SMILES,Title,MolecularFormula/CSV")
 
 
-def get(url, tries=8, timeout=45):
+def get(url, tries=3, timeout=45):
+    """PubChem answers this container with an immediate 503 PUGREST.ServerBusy rather than a
+    transient one, as Phase 5b also found on 2026-12-21, so a few tries settle it and a long
+    backoff only burns the clock."""
     delay = 1.0
     last = (0, "no response")
     for _ in range(tries):
@@ -47,14 +50,14 @@ def get(url, tries=8, timeout=45):
                 return r.status, r.read().decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
             last = (e.code, e.read().decode("utf-8", "replace"))
-            if e.code in (400, 404):
+            if e.code in (400, 404, 503):
                 return last
             time.sleep(delay)
-            delay = min(delay * 2, 30)
+            delay = min(delay * 2, 8)
         except Exception as e:
             last = (0, f"{type(e).__name__}: {e}")
             time.sleep(delay)
-            delay = min(delay * 2, 30)
+            delay = min(delay * 2, 8)
     return last
 
 

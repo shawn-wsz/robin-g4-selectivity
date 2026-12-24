@@ -1,0 +1,7 @@
+drug,cell,rank_in_that_cell,pubmed_records,verdict,evidence
+trientine,silent,8,4,hit,Yin 2007 J Biochem 141:669 doi:10.1093/jb/mvm069 (PMID 17339229); Guo 2008 Biotechnol Lett 30:47 doi:10.1007/s10529-007-9513-4; Liu 2008 Biomed Pharmacother 62:480 doi:10.1016/j.biopha.2007.11.003 - triethylene tetramine stabilises the c-MYC promoter quadruplex
+imatinib,silent,19,8,hit,"Ghosal 2024 Comput Biol Med 177:108683 doi:10.1016/j.compbiomed.2024.108683 (PMID 38838555) - binds VEGF quadruplex DNA preferentially over c-MYC, h-Telo and duplex"
+codeine,primary,11,1,"hit, with a caveat","Bing 2017 Sci Rep 7:15467 doi:10.1038/s41598-017-15797-5 (PMID 29133961) - a SELEX-derived codeine-binding aptamer folds into a triplex-quadruplex hybrid; the quadruplex was selected to bind codeine, it is not a genomic one"
+pentamidine,silent,3,1,miss,"PMID 38924701 doi:10.1021/acs.jmedchem.4c00135 names pentamidine only as the standard antitrypanosomal comparator, not as a quadruplex ligand"
+dopamine,silent,16,29,miss,"the records are quadruplex DNAzyme biosensors with dopamine as analyte or electron donor (PMID 24600682, 40425955) and a quadruplex in the DAT1 gene promoter (PMID 37096205)"
+artesunate,primary,2,1,miss,PMID 31763826 doi:10.1021/acssensors.9b01655 uses a luminol-artesunate chemiluminescence system in a quadruplex DNAzyme sensor

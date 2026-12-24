@@ -1,0 +1,16 @@
+{
+  "primary_vs_silent_rho": 0.3379998488435426,
+  "primary_vs_silent_p": 3.385052802647883e-34,
+  "pbf_vs_primary_rho": 0.1717621619046367,
+  "pbf_vs_primary_p": 1.3784378266565338e-09,
+  "pbf_vs_silent_rho": -0.28628887873071757,
+  "pbf_vs_silent_p": 1.3511603206396434e-24,
+  "n_in_domain": 1228,
+  "top50_overlap": 3,
+  "top50_primary_below_crossing": 2,
+  "top50_silent_below_crossing": 19,
+  "all_in_domain_below_crossing": 301,
+  "median_pbf_top50_primary": 1.0731648206710815,
+  "median_pbf_top50_silent": 0.7975440323352814,
+  "median_pbf_all_in_domain": 0.9368246495723724
+}

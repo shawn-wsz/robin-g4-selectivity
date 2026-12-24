@@ -174,6 +174,36 @@ lift here is evidence about those three and is not a measurement of the six-targ
 the tool reports. Scaffold overlap between Library A and the fitted cell is reported beside
 it, because a library outside the fitted rows can still share scaffolds with them.
 
+## Amendment A2 — 2026-12-24, Library B's source, before scoring
+
+**What happened.** §3 named openFDA's Drugs@FDA for the ingredient list and PubChem for the
+structures. openFDA worked and returned 1,000 distinct approved active ingredients. PubChem
+did not: it answers every request from this container with an immediate HTTP 503
+`PUGREST.ServerBusy`, in 0.2 s and for every name tried, which is a standing refusal rather
+than load — Phase 5b recorded the identical behaviour on 2026-12-21. CACTUS, the NCBI FTP
+mirror and ChEBI are all refused here too, so no name-to-structure service is reachable and
+the openFDA list cannot be given structures.
+
+**What is used instead.** A published CC BY 4.0 compilation on GitHub that joins the FDA UNII
+substance registry to ChEMBL and carries `ChEMBL_ID`, `ChEMBL_max_phase` and `ChEMBL_SMILES`
+on every row (Osuna-Ramos JF, v1.0.0, `github.com/osram90/rsvf-fda-approved-library`).
+Filtering it to `ChEMBL_max_phase == 4` and small molecules, taking **ChEMBL's own structures
+and accessions**, and collapsing duplicate structures gives **1,708 approved drugs**. This is
+closer to plan v7's ask than the openFDA route would have been, because the identifiers are
+ChEMBL's and every row can be checked against ChEMBL by accession.
+
+**It is a third-party compilation and is tagged `[INHERITED]`, not `[VERIFIED]`.** Its own
+README reports the master file as 16,777 rows where the published file holds 5,539, so its
+prose has drifted from its files — the same failure mode the 2026-12-24 number audit found six
+times in this repository, and a reason to check rather than trust. Two checks run in the
+builder and both are reported in `results.md`: every structure must parse in RDKit, and the
+three drugs this project resolved independently in Phase 5b must return the same parent
+InChIKey skeleton.
+
+**The `[INHERITED]` tag bounds what Library B can carry.** It supports a ranked candidate list
+and a refusal count. It does not support any claim that rests on the library being a complete
+or unbiased enumeration of approved drugs, and no such claim is made.
+
 ## 7. Counts as they stood when this file was committed
 
 From the deterministic feature step, outcomes not yet computed `[VERIFIED]`:
