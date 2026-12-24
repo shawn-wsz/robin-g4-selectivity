@@ -214,3 +214,51 @@ From the deterministic feature step, outcomes not yet computed `[VERIFIED]`:
 - Non-G4 RNA targets forming the primary cell's negative class: **21**.
 - Terms in the shipped block: **224** = 207 descriptors + 17 intensive, matching
   `rerun_2026-12-23/tables/s1_ebm_term_importance.csv` row for row.
+
+---
+
+## Amendment A3 — 2026-12-24, POST HOC, written after the result was in view
+
+This amendment is post hoc and is marked as such, following the standing practice confirmed
+2026-12-21 of appending a dated amendment to a phase's prereg when an analysis is added after
+a result exists. **No threshold below was fixed before the numbers were seen, so nothing here
+is a pre-registered outcome and nothing here passes or fails a gate.** It is recorded so the
+analysis is on the record with its ordering honest.
+
+### Why it was added
+
+§11 of `results.md` closed with the statement that settling which cell the tool reports
+"needs a test neither cell supplies on its own". The external-test phase (T6, PR 18) then
+produced exactly such a test: 483 compounds from the deposited ChEMBL quadruplex-activity set,
+scored by both cells, with activity labels from an assay ROBIN does not use. Two facts from
+that phase prompted this amendment:
+
+1. Its enrichment table reverses the ranking its AUROC table gives. On its own primary
+   stratum the 19,032-row cell has the better AUROC and yet enriches at 0.8970 in its top
+   decile, below its own base rate, while the 438-row cell reaches 1.4352 at the top 2 %.
+2. Its transfer does not clear a label-permutation null (p = 0.0645), so no claim resting on
+   the external AUROC alone can stand.
+
+### What was run
+
+`scripts/t1_pbf_baseline.py`, on T6's committed `t6a_external_compounds.csv`, restricted to
+its own primary stratum (`in_domain & ~label_ambiguous & dedup_keep`). It adds one column that
+the T6 run did not compute, `pbf`, from the same `s1_intensive_features` featuriser the
+shipped model uses, and asks three questions:
+
+- **A3.1** Does the committed 0.758 Å crossing, fitted inside ROBIN on F-RNA-vs-silent and
+  never exposed to these compounds or this assay, separate external actives from inactives?
+- **A3.2** How does `pbf` alone rank the external set against each fitted cell, paired on the
+  same compounds?
+- **A3.3** Does either cell's top-of-list beat the single term's top-of-list?
+
+A3.1 is the only one of the three that tests a quantity fixed in advance: the 0.758 Å value
+is committed in `rerun_2026-12-23`, so although this amendment is post hoc, the threshold it
+applies was not chosen here. A3.2 and A3.3 are baselines, and a baseline needs no threshold
+because it is read against the model it is placed beside.
+
+### What was not done, deliberately
+
+Nothing was fitted on the external set. No combination of `pbf` with either cell's score was
+tried, because fitting anything on a test set after seeing its labels would destroy the one
+property that makes the set worth having.

@@ -30,6 +30,7 @@ committed featurisers rather than restating them so the tool cannot drift from t
 | `scripts/t1_screen.py` | fits the model, runs the reproduction gate, scores a library, writes the candidate tables |
 | `scripts/t1_label_transfer.py` | separates label transfer from population transfer on the held-out library |
 | `scripts/t1_explain_silent.py` | the F-RNA-vs-silent model's own per-term explanations and importance |
+| `scripts/t1_pbf_baseline.py` | amendment A3: the planarity baseline against both cells, and the committed crossing applied to the external set |
 | `scripts/t1_panel.py` | the two-panel figure |
 | `tables/` | the candidate lists, the gate audit, the reproduction check, the literature check both ways |
 | `panels/` | the figures |

@@ -261,6 +261,153 @@ high in the one that does not control for general RNA binding** `[INFERRED]`. Se
 needs a test neither cell supplies on its own, and the honest interim position is to ship
 both columns with that sentence attached, which is what the candidate tables now do.
 
+## 12. The external test settles §11, and costs the model its headline (amendment A3, post hoc)
+
+§11 closed by saying that settling which cell the tool reports needs a test neither cell
+supplies. The external-test phase supplies it: 483 compounds from the deposited ChEMBL
+quadruplex-activity set, in domain, label unambiguous and deduplicated, scored by both cells,
+with 301 active at a base rate of 0.6232, labelled by assays ROBIN does not run. Everything
+below is **post hoc** (amendment A3) and no threshold was fixed before the numbers were seen,
+with the one exception named in A3.1.
+
+**This section reconstructs the stratum from T6's own committed per-compound table and gets
+483 rows where T6's summary reports 480, with 301 actives in both** `[VERIFIED]`. The three
+extra rows are therefore inactives, adding `~label_conflicted` changes nothing because that
+stratum holds no conflicted rows, and the difference is unexplained. Every figure below is
+quoted against 483 and shifts the base rate by 0.0039 relative to T6's.
+
+### 12.1 The committed 0.758 Å crossing transfers to an independent assay
+
+| side of the crossing | active | inactive | fraction active |
+|---|---|---|---|
+| below 0.758 Å, flatter | 199 | 66 | **0.751** |
+| above 0.758 Å | 102 | 116 | 0.468 |
+
+Odds ratio **3.429**, Fisher exact **p = 1.91 × 10⁻¹⁰**, against a base rate of 0.6232, so the
+flat side enriches at **1.205** `[VERIFIED, tables/t1_pbf_crossing_transfer.csv]`. Actives have
+median plane-of-best-fit **0.649 Å** against inactives' **0.837 Å**, Mann-Whitney
+**p = 8.99 × 10⁻¹⁷**.
+
+**The 0.758 Å value was fitted inside ROBIN on the F-RNA-vs-silent cell and committed in
+`rerun_2026-12-23` before these compounds or this assay were in view, so A3.1 applies a number
+chosen elsewhere rather than one chosen here.** That makes it the one quantity in this section
+that carries a pre-commitment, and it is the strongest mechanistic result the project holds:
+a threshold on a single physical property, read off a curve fitted to a microarray binding
+screen, divides an independently measured quadruplex-activity set at better than three-to-one
+odds.
+
+### 12.2 The single planarity term predicts the external set as well as all 224 terms
+
+| ranking by | AUROC (95 % CI) | AUPRC | lift over 0.6232 | actives in top 24 |
+|---|---|---|---|---|
+| `pbf` alone, flatter first | 0.7257 (0.6804–0.7726) | **0.7848** | **1.259** | 18 |
+| F-RNA-vs-silent, 224 terms | **0.7600** (0.7084–0.8087) | 0.7380 | 1.184 | 12 |
+| F-RNA-primary, 224 terms | 0.6481 (0.5923–0.6985) | 0.7215 | 1.158 | **21** |
+
+Paired on the same compounds, 2,000 resamples `[VERIFIED, tables/t1_pbf_paired_auroc.csv]`:
+
+- `pbf` alone minus F-RNA-vs-silent: **−0.0347, 95 % (−0.1089, +0.0340)** — the interval
+  contains a tie, so the two are indistinguishable here.
+- `pbf` alone minus F-RNA-primary: **+0.0773, 95 % (+0.0056, +0.1464)** — the interval excludes
+  a tie, so one committed descriptor out-ranks the 224-term primary model.
+
+On the project's own required metric, AUPRC against its base rate, **the single term is ahead
+of both fitted cells**. The external-test phase measured a size baseline (heavy atoms 0.3728)
+and a size-and-lipophilicity baseline, and both fail; it did not measure a **shape** baseline,
+which is the one that matters, because shape is the mechanism the project's own term table puts
+at rank 5 of 224.
+
+**Any external number this project reports has to carry this baseline beside it** `[VERIFIED]`.
+The reading that survives is not that the model is worthless but that the model's external
+signal is, within the resolution available, the signal of the one term it identified. That is
+consistent with the project's narrative rather than against it, because a quadruplex presenting
+a flat face predicts exactly this, and it is a stronger claim than an AUROC: the mechanism
+transfers even where the fitted model adds nothing detectable on top of it.
+
+One detail cuts against reading the model as a restatement of planarity: on this set the two
+are nearly uncorrelated, Spearman **−0.0642** for the silent cell and **−0.1221** for the
+primary cell, so the model is not ranking by planarity and arriving at the same place. The two
+rankings carry comparable amounts of signal by separate routes, and whether combining them helps
+cannot be answered here, because fitting anything on this set after seeing its labels would
+destroy the only property that makes it worth having.
+
+### 12.3 At the top of the list the primary cell beats the silent cell, and does not beat planarity
+
+`[VERIFIED, tables/t1_pbf_top_of_list.csv]`, actives found, paired bootstrap on the difference:
+
+| k | chance | F-RNA-primary | `pbf` alone | F-RNA-vs-silent | primary − silent (95 % CI) | P(silent ≥ primary) |
+|---|---|---|---|---|---|---|
+| 5 | 3.1 | 4 | 4 | 0 | **+4 (+1, +5)** | **0.011** |
+| 10 | 6.2 | 9 | 8 | 2 | **+7 (+2, +10)** | **0.004** |
+| 24 | 15.0 | 21 | 18 | 12 | **+9 (+3, +15)** | **0.001** |
+| 48 | 29.9 | 35 | 42 | 27 | +8 (−1, +18) | 0.064 |
+| 97 | 60.4 | 70 | 81 | 70 | 0 (−12, +12) | 0.543 |
+
+**The primary cell places more actives at the top of the external list than the silent cell, and
+the paired interval excludes a tie at the top 1 %, 2 % and 5 %, which is the range a screening
+tool is judged over.** The advantage disappears by the top 20 %, where the two are level at 70
+each. Against `pbf` alone the primary cell's top is not better — +3 at k = 24 with an interval
+of (−3, +7) — and from k = 48 onward the single term is ahead, reaching −11 (−23, −1) at k = 97.
+
+So the three rankings separate by where they are read. The silent cell ranks the whole set best
+and its top is the worst of the three. The primary cell ranks the whole set worst and its top is
+the best, though not better than one descriptor. `pbf` alone ranks the whole set as well as the
+silent cell and its top sits between the other two.
+
+### 12.4 The fingerprint block transfers on the primary cell and the descriptor block does not
+
+T6's own controls table holds one row that bears on the cell choice more directly than anything
+in §12.2, and the T6 write-up does not read it as a result
+`[VERIFIED, .cache/t6_from_pr18/t6d_transfer_controls.csv`, pulled from PR 18`]`:
+
+| train cell | block | model | external AUROC (CI) | external AUPRC | lift over 0.6271 |
+|---|---|---|---|---|---|
+| F-RNA-primary | ecfp4, 2,048 bits | HistGradientBoosting | **0.7442** (0.6961–0.7916) | **0.7851** | **1.252** |
+| F-RNA-primary | desc207 | EBM | 0.6482 (0.5958–0.6998) | 0.7256 | 1.157 |
+| F-RNA-vs-silent | ecfp4, 2,048 bits | HistGradientBoosting | 0.5398 (0.4878–0.5950) | 0.6585 | 1.050 |
+| F-RNA-vs-silent | desc207 | EBM | 0.7591 (0.7026–0.8132) | 0.7396 | 1.180 |
+
+**The two blocks swap which cell transfers.** The fingerprint carries the primary cell to 0.7442
+and the silent cell to 0.5398, while the descriptors carry the silent cell to 0.7591 and the
+primary cell to 0.6482. The primary cell's chemistry therefore does transfer to independent
+quadruplex-activity data, and the block the shipped tool uses is what loses it.
+
+Three limits hold this down, and the first is the project's own standing correction. Block and
+model are confounded in this table exactly as `s1_spine.py` line 117 confounds them, because the
+fingerprint arm is fitted with HistGradientBoosting and the descriptor arm with the explainable
+model, so the 0.7442 figure is a block-and-model result and not a block result. T6 ran its
+label-permutation null on the descriptor block alone, so **no null exists for the 0.7442 figure
+and it carries no external performance claim either.** The AUPRC of 0.7851 also sits on top of
+the `pbf`-alone AUPRC of 0.7848 to four decimal places, on nearly the same compounds, which is a
+coincidence of two numbers rather than a shared mechanism, and it is a reminder of how little
+resolution a 483-compound set at a 0.62 base rate actually carries.
+
+What the row does establish is that the backbone-matched primary cell holds external signal,
+which the descriptor-block result on its own would deny. Plan v7 already withdrew the claim that
+named descriptors beat fingerprints and kept only that the two sit within noise; this row says
+that on external transfer they are not within noise, and that they disagree about which cell
+works. Interpretability therefore costs something here, and the honest statement of the price is
+0.0960 AUROC on the primary cell's external transfer, against the earlier in-ROBIN finding that
+it costs nothing.
+
+### 12.5 What this changes about §11
+
+§11 recommended F-RNA-vs-silent on four grounds: the committed planarity curve, the sign of its
+`pbf` dependence, 6 of 9 published ligands in its top quartile, and a cross-validated lift of
+3.36 against 1.44. **Three of those four survive and the fourth is the one that decides a
+screening tool.** The cross-validated lift and the published-ligand placement both describe
+behaviour inside ROBIN or on nine compounds; the external set measures the thing the tool is for,
+ranking unseen chemistry, and there the primary cell's top is better with the interval excluding
+a tie. The counter-argument Amendment 1 was written for is unchanged and is now supported rather
+than merely argued: a high silent score reads partly as "binds RNA", which is why it ranks a
+broad set well and a top decile badly, falling to 0.8970 against its own base rate in T6's own
+enrichment table.
+
+**Neither cell clears a label-permutation null on external AUROC** (silent p = 0.0645 on 30
+permutations, primary p = 0.3333 on 50, T6's own figures), so neither carries an external
+performance claim at all, and the choice between them rests on the enrichment and
+top-of-list figures rather than on either AUROC.
+
 ## Files
 
 - `scripts/t1_features.py` — features, importing the committed Phase 2 and spine definitions
@@ -269,6 +416,7 @@ both columns with that sentence attached, which is what the candidate tables now
 - `scripts/t1_screen.py` — the gate, the two shipped fits, the scoring and the candidate tables
 - `scripts/t1_label_transfer.py` — label transfer against population transfer (§4)
 - `scripts/t1_explain_silent.py` — the silent cell's own explanations and its term importance
+- `scripts/t1_pbf_baseline.py` — amendment A3: the planarity baseline and the crossing's transfer (§12)
 - `scripts/t1_panel.py` — the two-panel figure
 - `panels/t1_screening_panel.png` — §4 and §6 as one figure
-- `tables/` — 22 committed tables, named in the sections above
+- `tables/` — 27 committed tables, named in the sections above

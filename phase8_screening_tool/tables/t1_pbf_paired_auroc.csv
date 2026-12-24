@@ -1,0 +1,3 @@
+comparison,mean_diff,lo,hi,excludes_tie
+pbf_alone minus F-RNA-vs-silent,-0.034743547665155965,-0.10894596725686863,0.033966955184749716,False
+pbf_alone minus F-RNA-primary,0.07727469357199378,0.005596766967894845,0.14637325007010507,True

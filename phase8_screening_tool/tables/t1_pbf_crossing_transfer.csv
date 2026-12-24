@@ -1,0 +1,2 @@
+crossing_angstrom,n,base_rate,flat_active,flat_inactive,nonflat_active,nonflat_inactive,flat_precision,nonflat_precision,flat_lift_over_base,odds_ratio,fisher_p,median_pbf_active,median_pbf_inactive,mannwhitney_p
+0.758,483,0.6231884057971014,199,66,102,116,0.7509433962264151,0.46788990825688076,1.2050021939447126,3.4289958407605465,1.912737469646163e-10,0.6491342782974243,0.8365773856639862,8.987191007251117e-17
