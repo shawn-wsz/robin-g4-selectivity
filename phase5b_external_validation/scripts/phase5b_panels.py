@@ -13,6 +13,7 @@ import pandas as pd
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import matplotlib.patheffects as pe
 
 IN, OUT = sys.argv[1], sys.argv[2]
 os.makedirs(OUT, exist_ok=True)
@@ -176,8 +177,12 @@ def panel_9c():
         txt = f'{r["max_tanimoto"]:.3f}'
         if inlib:
             txt += f'  in library, {int(r["n_g4_hits"])} of {int(r["n_g4_screened"])} G4 hits'
+        # A ligand sitting just under the floor puts its label across the floor line
+        # (pyridostatin 0.364 and PhenDC3 0.352 do). A white halo keeps the digits legible
+        # without moving the label away from its own marker, whatever the values turn out to be.
         ax.annotate(txt, (r["max_tanimoto"], y), textcoords="offset points", xytext=(7, 0),
-                    va="center", fontsize=7, color=FOCAL if inlib else META)
+                    va="center", fontsize=7, color=FOCAL if inlib else META, zorder=4,
+                    path_effects=[pe.withStroke(linewidth=2.2, foreground="white")])
         ypos.append(y); labels.append(r["ligand"]); y += 1
     for _, r in unres.iterrows():
         ax.plot(0.02, y, "x", ms=5, color=META, zorder=3)
@@ -188,8 +193,12 @@ def panel_9c():
     ax.set_yticks(ypos); ax.set_yticklabels(labels); ax.invert_yaxis()
     ax.set_xlabel("highest ECFP4 Tanimoto to any ROBIN library compound")
     ax.set_title("Published G-quadruplex ligands against this project's applicability floor")
-    ax.text(FLOOR, -0.95, "applicability floor 0.4", color=ALARM, fontsize=7,
-            ha="center", va="bottom")
+    # Put the floor on the library's own scale, so the figure answers "why 0.4, and is it
+    # strict?" without anyone having to ask. Computed, never hard-coded.
+    pct_floor = float((nn < FLOOR).mean() * 100)
+    ax.text(FLOOR + 0.015, -0.95,
+            f"applicability floor {FLOOR:g} = the library's own {pct_floor:.1f}th percentile",
+            color=ALARM, fontsize=7, ha="left", va="bottom")
     ax.set_ylim(len(ypos) - 0.4, -1.35)
     ax.set_xlim(0, 1.95)
     fig.text(0.015, 0.015,
@@ -197,8 +206,10 @@ def panel_9c():
              f'nearest-neighbour similarity ({s["library_nn_tanimoto"]["p05"]:.2f}-'
              f'{s["library_nn_tanimoto"]["p95"]:.2f}, median '
              f'{s["library_nn_tanimoto"]["median"]:.2f}; n={s["library_nn_tanimoto"]["n_sampled"]:,} '
-             f'sampled of {s["library_n"]:,}). Filled circle: the compound is itself in the '
-             f'library, so its\nTanimoto is 1.000 and its own ROBIN hit calls are shown. '
+             f'sampled of {s["library_n"]:,}), so only {pct_floor:.1f}% of the library\'s own '
+             f'compounds would fail the floor against their\nnearest neighbour: the gate is '
+             f'permissive, not strict. Filled circle: the compound is itself in the library, '
+             f'so its Tanimoto is 1.000 and its own\nROBIN hit calls are shown. '
              f'n.d.: no public structure resolved.',
              fontsize=7, color=META, ha="left", va="bottom", wrap=True)
     fig.subplots_adjust(left=0.17, right=0.985, bottom=0.30, top=0.88)

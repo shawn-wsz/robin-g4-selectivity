@@ -62,8 +62,13 @@ on every quadruplex it tested them against** (11 of 15 each, KRAS and MYC_Pu22 i
 BRACO-19 is the nearest neighbour above the project's 0.4 Tanimoto applicability floor, at
 0.413. See [`phase5b_external_validation/results.md`](phase5b_external_validation/results.md)
 §4, which **corrects an earlier claim here** that the library held no validated G4 ligand above
-0.4; the Phase 1 figures of BRACO-19 0.358, pyridostatin 0.328 and TMPyP4 0.238 came from
-uncommitted structures and fingerprint settings and do not reproduce.
+0.4. The older reference-ligand figures — BRACO-19 0.358, pyridostatin 0.328, TMPyP4 0.238,
+RHPS4 0.400, berberine 0.635 — came from structures and settings that were never committed,
+and **they are superseded**: see the correction in
+[`phase1b_cross_fold_offtargets/results.md`](phase1b_cross_fold_offtargets/results.md) §3.
+Berberine shows why, since it is in the library outright and so must score 1.000, while no salt
+form or fingerprint setting tested reproduces 0.635. Use the committed Phase 5b values, which
+are salt-stripped parents with an accession and a settings record for every row.
 
 ## Phases
 
@@ -169,3 +174,58 @@ mid-phase goes in the next phase's README as a question, not into the current ru
 
 **5. Reproducibility.** Seeds fixed in the script (`numpy.random.default_rng(0)`), permutation
 counts stated in the results file, nothing in `data/` committed.
+
+**6. Applicability domain, and where the 0.4 comes from.** No prediction is reported for a
+compound whose maximum ECFP4 Tanimoto to the ROBIN library is below **0.4**. Earlier documents
+cite this as "standing rule 4"; it is this rule, and until 2026-12-23 it appeared in eight
+files without ever being written down or derived, which is the kind of unsourced constant a
+reviewer is entitled to challenge.
+
+**The derivation is the library's own similarity distribution, not a convention borrowed from
+elsewhere.** Take 2,000 library compounds at random (seed 0) and measure each one's
+leave-one-out nearest-neighbour Tanimoto inside the library: the median is **0.618**, the 5th
+percentile **0.357** and the 10th percentile **0.409**. A floor of 0.4 therefore sits at the
+**8.7th percentile** of the library's own internal similarity, so it excludes only compounds
+that are further from ROBIN's chemistry than **91.3 %** of ROBIN's compounds are from each
+other. Read that way the gate is permissive rather than strict, and the number is a property
+of this screen rather than an arbitrary round figure.
+
+**The published alternatives do not make 0.4 look lenient; the most-cited one is stricter.**
+The applicability-domain literature prescribes no universal Tanimoto constant, only that the
+cutoff be derived from the training set's own distribution. Applying both standard families to
+this library, by
+[`phase5b_external_validation/scripts/phase5b_ad_threshold.py`](phase5b_external_validation/scripts/phase5b_ad_threshold.py)
+→ [`phase5b_ad_threshold_rules.csv`](phase5b_external_validation/tables/phase5b_ad_threshold_rules.csv):
+
+| rule | Tanimoto floor | % of library excluded | published ligands in domain |
+|---|---|---|---|
+| APD, mean + 0.5 sd of NN distance | 0.545 | 35.1 % | 3 |
+| APD, mean + 1.0 sd | 0.460 | 17.8 % | 3 |
+| 10th percentile | 0.409 | 10.0 % | 4 |
+| **this project's 0.4** | **0.400** | **8.7 %** | **4** |
+| APD, mean + 1.5 sd | 0.375 | 6.0 % | 4 |
+| 5th percentile | 0.357 | 5.0 % | 5 |
+| APD, mean + 2.0 sd | 0.290 | 1.5 % | 6 |
+| 1st percentile | 0.279 | 1.0 % | 6 |
+
+0.4 sits inside the range these rules produce (0.279 to 0.545) and close to its middle, and
+the Tropsha-style APD at the commonly used Z = 0.5 is **stricter** than 0.4, not looser.
+Berberine, mitoxantrone and CX-5461 are in domain under **every** rule, so any conclusion
+resting on those three is threshold-independent. `[VERIFIED]`
+
+Two consequences follow. A result that changes anywhere inside that 0.279-to-0.545 range is
+**reported with the sensitivity shown**, never at one threshold alone. And a ligand within
+about 0.02 of the floor is described as **on the boundary** rather than in or out, because no
+fingerprint number in this project is accurate to better than that — see rule 7.
+
+**7. Salt handling is part of a fingerprint number.** Any Tanimoto or fingerprint figure states
+whether salts were stripped, because the two conventions disagree by enough to move a
+conclusion: pyridostatin is **0.364** as the parent and **0.328** as the deposited
+trifluoroacetate. **The committed convention is the largest fragment**
+(`rdMolStandardize.LargestFragmentChooser`), applied before fingerprinting. 401 of the 24,572
+library SMILES (**1.6 %**) are multi-fragment, and on a 400-row sample the salt changes the
+ECFP4 fingerprint for all but 2 of them, at a median as-deposited-to-parent Tanimoto of 0.971,
+so the convention is close to immaterial for library-scale models and decisive for individual
+reference ligands. Figures from before this rule are `[INHERITED]`, and stating the convention
+does not retroactively explain them: the older reference-ligand table reproduces under neither
+convention and is superseded, not reinterpreted.

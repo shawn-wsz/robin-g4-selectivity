@@ -4,6 +4,11 @@ Run 2026-12-21. Pre-registered in [`prereg.md`](prereg.md) (2026-12-16) and in
 [`prereg_addendum_2026-12-21.md`](prereg_addendum_2026-12-21.md), committed as `f784f23`
 **before any number below was computed**.
 
+**Experiment 5b-3 was re-run on 2026-12-23** with two structures the project owner supplied,
+after PubChem had refused this container five times; the deviation is amendment A1 of the
+addendum, committed before the re-run. Only §4 changes, and only by adding two rows and the
+fourth arm of the pipeline check (§4.1.1). Experiments 5b-1 and 5b-2 are untouched.
+
 **Phase 5b is not complete.** The two tests that `prereg.md` ranks strongest are specified as
 *"score them against the KRAS 5′UTR rG4 model with the Phase 4b contact terms"*. Phase 4b does
 not exist, and Phase 3's gate barred docked-pose scores, so the model-based half of both tests
@@ -50,6 +55,16 @@ external target shares an axis with a ROBIN target in a ranking table
    BRACO-19 / TMPyP4 cannot be reproduced from anything in this repository because neither the
    structures nor the fingerprint settings behind them were committed. This run's values are
    committed with their accessions and settings. `[VERIFIED]`
+6. **Added 2026-12-23: the inherited reference-ligand values are superseded, and the salt
+   explanation for them was tested and refuted.** Pyridostatin, the one ligand `prereg.md` §3.3
+   names for KRAS, resolved only when the project owner supplied its structure, and it returns
+   **0.364** as the salt-stripped parent and **0.328** exactly as deposited, which is Phase 1's
+   own figure. That single coincidence suggested salts had been left on, and checking it
+   against the five other inherited values refuted it: Phase 1b's table says *desalted* in its
+   own header, four of its six values match neither convention, and berberine's 0.635 cannot be
+   produced by any salt form or fingerprint setting tested, since berberine is in the library
+   and must score 1.000. The differences are at the level of the structures used, which were
+   never committed, so the old table is replaced rather than reconciled (§4.1.1). `[VERIFIED]`
 
 ---
 
@@ -197,11 +212,12 @@ Script: [`scripts/phase5b_ligand_domain.py`](scripts/phase5b_ligand_domain.py). 
 
 ### 4.1 The pre-registered pipeline check failed, and caught a real error
 
-The addendum §4 required BRACO-19, TMPyP4 and mitoxantrone to come back at Phase 1's 0.358,
-0.238 and 1.000, and said a disagreement blocks the rest of the experiment. The first run
-returned **0.413, 0.163 and 0.318**, and mitoxantrone — which Phase 1 reports as being *in* the
-library — came back absent. The experiment was stopped and diagnosed before any number was
-written up. Two separate causes:
+The addendum §4 required BRACO-19, pyridostatin, TMPyP4 and mitoxantrone to come back at Phase
+1's 0.358, 0.328, 0.238 and 1.000, and said a disagreement blocks the rest of the experiment.
+Pyridostatin's structure did not resolve on 2026-12-21, so three arms could be tested then. The
+first run returned **0.413, 0.163 and 0.318**, and mitoxantrone — which Phase 1 reports as being
+*in* the library — came back absent. The experiment was stopped and diagnosed before any number
+was written up. Two separate causes:
 
 1. **A specification error in the addendum, now fixed.** It named the 19,190-compound
    complete-case set as the library. Mitoxantrone is in the full 24,572-compound library at
@@ -223,6 +239,52 @@ written up. Two separate causes:
    retire 0.358 / 0.328 / 0.238 from the top-level README**, which currently quotes them as
    project facts.
 
+#### 4.1.1 Added 2026-12-23 — the fourth arm, and what it says about the missing setting
+
+Pyridostatin was supplied by the project owner on 2026-12-23 (PubChem CID 117064504, the
+trifluoroacetate salt), after PubChem had refused this container five times and ChEBI had
+returned nothing; PhenDC3 came with it, because CHEBI:235412's deposited SMILES does not parse
+under RDKit's valence rules. The deviation from the addendum's "database lookup only" is
+recorded as amendment A1 there, and both structures were checked against their records' own
+stated formulae before being committed — pyridostatin reproduces CID 117064504's
+`C33H33F3N8O7` and 710.7 g/mol exactly, PhenDC3 reproduces CHEBI:235412's `C34H26N6O2` and the
+first block of its InChIKey. The checks sit in the `note` column of the frozen ligand table.
+
+With pyridostatin resolved, the fourth arm of the pipeline check becomes testable and was
+committed to the script **before** it ran:
+
+| arm | Phase 1 expected | this run, parent | this run, as deposited |
+|---|---|---|---|
+| mitoxantrone | 1.000 | **1.000** | 1.000 |
+| pyridostatin | 0.328 | 0.364 | **0.328** |
+| BRACO-19 | 0.358 | 0.413 | 0.406 |
+| TMPyP4 | 0.238 | 0.189 | 0.189 |
+
+Pyridostatin's as-deposited value matches Phase 1's to three decimals, which is unlikely to be
+coincidence over a 24,572-compound library and suggested that **Phase 1 had not stripped
+salts**. That hypothesis was then tested against the other inherited numbers and **does not
+survive**, so it is recorded here as refuted rather than carried forward:
+
+- Phase 1b's §3 table, the fullest inherited list, states in its own header that it was
+  computed **desalted**, which contradicts its pyridostatin value matching the salted one.
+- Of its six ligands, **four reproduce under neither convention** (BRACO-19 0.358 against 0.413
+  and 0.406; RHPS4 0.400 against 0.236 and 0.238; TMPyP4 0.189 either way against 0.238;
+  berberine 0.635 against 1.000).
+- **Berberine settles it.** It is in the library as `NCGC00016526-11`, so a correct structure
+  must return 1.000. Six salt forms return 0.885 to 0.979 and Morgan radius 1–3 at 1,024, 2,048
+  and 4,096 bits, FCFP and MACCS all return 1.000, so no convention yields 0.635 and the number
+  came from a different molecule.
+
+The conclusion is therefore the plainer one: **the inherited reference-ligand values differ at
+the level of the structures used, which were never committed, so they cannot be reconciled and
+are superseded.** Phase 1b's table now carries that correction. What survives from the
+pyridostatin coincidence is narrower and still worth having, namely that the two conventions
+differ by enough to move a ligand across the floor, which is why salt handling is now stated
+with every fingerprint number (README rule 7).
+
+Pyridostatin at 0.364 is **below** the 0.4 floor on the convention this project has fixed,
+which is what goes in the table below; the 0.328 is reported only as the diagnostic it is.
+
 ### 4.2 What the ligands show
 
 | ligand | source | max Tanimoto | in library | ROBIN's own calls |
@@ -231,11 +293,11 @@ written up. Two separate causes:
 | mitoxantrone | CHEBI:50729 | **1.000** | yes, `NCGC00015693-08` | **0 of 11 quadruplexes**; 2 of 20 non-quadruplex (Pre_miR_21, Pre_miR_31) |
 | CX-5461 | CHEBI:156287 | **1.000** | yes, `NCGC00346627-01` | **0 of 11 quadruplexes**; 0 of 20 non-quadruplex |
 | BRACO-19 | CHEBI:39440 | **0.413** | no | — |
+| pyridostatin | PubChem CID 117064504 | 0.364 | no | — |
+| PhenDC3 | CHEBI:235412 | 0.352 | no | — |
 | RHPS4 | CHEBI:235413 | 0.236 | no | — |
 | telomestatin | CHEBI:29689 | 0.219 | no | — |
 | TMPyP4 | CHEBI:37447 | 0.189 | no | — |
-| pyridostatin | — | n.d. | — | not in ChEBI; PubChem refused with HTTP 503 ServerBusy through its own cool-offs on 2026-12-21 |
-| PhenDC3 | CHEBI:235412 | n.d. | — | the deposited SMILES does not parse under RDKit's valence rules |
 | MBD | — | n.d. | — | no public entry carries this name; no SMILES written from memory |
 | anthrathiophenedione | — | n.d. | — | a compound class, no representative named in `prereg.md` |
 
@@ -262,9 +324,18 @@ MYCN, NRAS and TERRA are NaN for all three), and the KRAS and MYC_Pu22 calls are
   narrower and harder to argue with: **the labels this project trains on do not recover the
   three published quadruplex ligands that are in the library**, and every phase that treats a
   ROBIN hit call as ground truth inherits that.
-- **Coverage is thin and four of eleven did not resolve**, which is itself the coverage limit
-  E3a expected. Pyridostatin is the painful one — `prereg.md` §3.3 names it for KRAS — and it
-  failed only because PubChem was refusing requests; it should be re-run.
+- **Coverage is thin, and two of eleven do not resolve** (updated 2026-12-23; it was four until
+  the project owner supplied pyridostatin and PhenDC3). What remains unresolved is **MBD**,
+  which has no public record under that name, and **anthrathiophenedione**, for which
+  `prereg.md` §3.3 names a compound class and no representative. Neither can be fixed by
+  retrying a database: MBD needs its structure read out of the JBC paper, and the
+  anthrathiophenedione needs a representative chosen and pre-registered. Both are left
+  unresolved rather than guessed.
+- **Nothing in the added pair changes the verdict.** Pyridostatin at **0.364** and PhenDC3 at
+  **0.352** both sit below the 0.4 floor and neither is in the library, so the count that
+  carries §4's conclusion is unchanged at **three in the library and four in domain**. They do
+  narrow the coverage gap the first run had to declare, and pyridostatin is the one that
+  mattered most, because `prereg.md` §3.3 names it for KRAS specifically.
 
 ---
 
@@ -275,7 +346,8 @@ MYCN, NRAS and TERRA are NaN for all three), and the KRAS and MYC_Pu22 calls are
 | E1 — transfer from the KRAS promoter DNA G4 to the KRAS 5′UTR rG4 is expected to **fail** | the ROBIN-side half shows **no signal**, not negative transfer | the prediction stands, weakened: *consistent with no transfer*, not *negative transfer* |
 | E2 — the WT / mutant pair separates if the contact terms carry structure | the pair is **not composition-matched** | the pair can falsify but not confirm; a composition-matched third sequence is the fix |
 | E3 — published ligands are out of domain and the test is uninformative | **wrong both ways**: three are in the library, and the screen calls all three non-hits on every quadruplex | the test returns *contradicted by*; label quality joins the limitations of every phase that trains on ROBIN calls |
-| the pipeline check inside E3 | **failed**, then diagnosed: one specification error in the addendum, one unreproducible inherited number | the README's "no G4 ligand above 0.4" is corrected; the project's applicability numbers are re-derived in committed code |
+| the pipeline check inside E3 | **failed**, then diagnosed: one specification error in the addendum, two unreproducible inherited numbers | the README's "no G4 ligand above 0.4" is corrected; the project's applicability numbers are re-derived in committed code |
+| the pipeline check's fourth arm, testable only once pyridostatin resolved (2026-12-23) | **0.364** stripped, **0.328** as deposited against Phase 1's 0.328 | salt handling is named as the likely missing setting and must be stated with any fingerprint number; BRACO-19 and TMPyP4 stay unexplained |
 
 Nothing here is held-out prediction, and nothing here is validation of a model. Held-out
 prediction needs labels. What Phase 5b has bought so far is a frozen transfer prediction with a

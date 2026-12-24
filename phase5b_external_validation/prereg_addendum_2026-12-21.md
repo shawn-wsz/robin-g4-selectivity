@@ -144,3 +144,42 @@ primary table of this phase, and its ROBIN hit calls are reported.
 
 Phase 5b is **not complete** when this run finishes. It is pre-registered, its control is
 audited, its ligand coverage is measured, and its transfer prediction is frozen.
+
+---
+
+## Amendment A1 — 2026-12-23, structures supplied rather than looked up
+
+Written after experiment 5b-3's first run, so it is a **post-hoc amendment** and is labelled as
+one. It changes where two structures came from. It changes no expected outcome, and the
+prediction it makes testable (E3a's pyridostatin arm) was frozen in §4 above on 2026-12-21,
+before any similarity was computed.
+
+**What changed.** §4 says structures are "resolved by database lookup only (ChEMBL preferred,
+PubChem otherwise)". Two of the eleven could not be resolved that way from this container:
+
+- **pyridostatin** — absent from ChEBI, and PubChem answered HTTP 503 `PUGREST.ServerBusy` on
+  five separate attempts across 2026-12-21 and 2026-12-23, each after the documented cool-off,
+  while its own rate-limit gauges read green. The most likely cause is that the shared cloud
+  egress address is throttled, which no retry from here can fix.
+- **PhenDC3** — resolved to CHEBI:235412, but that entry's deposited SMILES does not parse
+  under RDKit's valence rules, so there was no usable structure.
+
+The project owner supplied both on 2026-12-23: pyridostatin as the trifluoroacetate salt with
+PubChem CID 117064504, its molecular formula and its molecular weight; PhenDC3 as a parseable
+SMILES of the dication.
+
+**Why this is not a SMILES written from memory**, which §4 forbids. Each structure was checked
+against a public record's own stated values before it was committed, and the checks are in the
+`note` column of `tables/phase5b_published_ligands.csv`. Pyridostatin reproduces CID 117064504's
+stated `C33H33F3N8O7` and 710.7 g/mol exactly; its largest fragment is `C31H32N8O5`, the salt
+less trifluoroacetic acid; and its amide, 2-aminoethoxy and quinoline counts are those the
+stated IUPAC name requires. PhenDC3 gives `C34H26N6O2` as a dication, matching CHEBI:235412's
+formula, and its InChIKey skeleton block `CTOLNXAGCUTHBW` matches that entry's. Neither
+molecule has a stereocentre, so no stereochemistry is being asserted. The salt is stripped in
+`phase5b_ligand_domain.py` by RDKit's `LargestFragmentChooser`, not by hand.
+
+**Consequence for the pre-registered check.** §4's pipeline check names three Phase 1 values,
+of which only two could be tested on the first run. Pyridostatin's **0.328** is now testable and
+is added to `phase1_check`, reported whatever it returns. Two of those three arms already failed
+and were diagnosed in `results.md` §4.1; this third arm is reported on the same terms, and a
+failure is not a reason to adjust anything.

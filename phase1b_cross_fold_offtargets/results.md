@@ -50,6 +50,35 @@ Panel 3 therefore carries no annotated reference ligand.
 
 Telomestatin and phen-DC3 were not tested — no reliable SMILES on hand. Worth adding.
 
+> **Correction, 2026-12-23. This table is superseded. Use
+> [`phase5b_external_validation/tables/phase5b_ligand_domain.csv`](../phase5b_external_validation/tables/phase5b_ligand_domain.csv),
+> which commits a structure, an accession and a settings record for every row.**
+>
+> Phase 5b recomputed these against the full 24,572-compound library and **four of the six
+> do not reproduce**:
+>
+> | ligand | here | Phase 5b, parent | Phase 5b, as deposited |
+> |---|---|---|---|
+> | mitoxantrone | 1.000, in library | **1.000, in library** | 1.000 |
+> | pyridostatin | 0.328 | 0.364 | **0.328** |
+> | BRACO-19 | 0.358 | 0.413 | 0.406 |
+> | RHPS4 | 0.400 | 0.236 | 0.238 |
+> | TMPyP4 | 0.238 | 0.189 | 0.189 |
+> | berberine | 0.635, passes | **1.000, in library** | 1.000 |
+>
+> **Berberine is the clearest error.** It is in the ROBIN library outright, as
+> `NCGC00016526-11`, so any correct berberine structure returns 1.000. Searching for a setting
+> that yields 0.635 found none: six salt forms (chloride, chloride hydrate and dihydrate,
+> sulfate, hemisulfate) return 0.885 to 0.979, and Morgan radius 1, 2 and 3 at 1,024, 2,048 and
+> 4,096 bits, FCFP and MACCS all return 1.000 for the free cation. The 0.635 is therefore not a
+> convention difference; it came from a different molecule.
+>
+> **No single convention reconciles the rest either.** Pyridostatin's 0.328 is reproduced
+> exactly by the as-deposited trifluoroacetate, which would suggest salts were left on, except
+> that this table's own header says *desalted* and the other four values match neither
+> convention. The differences are therefore structure-level and cannot be localised, because
+> the structures behind this table were never committed. Nothing here is restated as fact.
+
 ## 4. What this means
 
 - **Core stacking buys partial, not complete, fold selectivity.** 90% of quadruplex binders have
