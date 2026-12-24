@@ -190,6 +190,84 @@ if __name__ == "__main__":
     else:
         print("  SKIP  t6c_permutation_summary.json not present")
 
+    print("== 8 the two post-hoc controls (amendment 4) ==")
+    sb_path = os.path.join(TAB, "t6h_shape_baseline.csv")
+    bm_path = os.path.join(TAB, "t6h_block_model.csv")
+    has_4cd = ("## 4c." in MDTEXT) or ("## 4d." in MDTEXT)
+    if not os.path.exists(sb_path) or not os.path.exists(bm_path):
+        print("  SKIP  t6h_*.csv not present")
+    else:
+        sb = pd.read_csv(sb_path)
+        bm = pd.read_csv(bm_path)
+
+        # 8a. The shape baseline, and that it agrees with the table section 3 reports from.
+        pbf_auroc = get(sb, {"score": "pbf_unfitted"}, "auroc")
+        pbf_auprc = get(sb, {"score": "pbf_unfitted"}, "auprc")
+        check("unfitted PBF auroc", round(float(pbf_auroc), 4), 0.7241)
+        check("unfitted PBF auprc", round(float(pbf_auprc), 4), 0.7859)
+        check("unfitted PBF lift", round(float(get(sb, {"score": "pbf_unfitted"}, "auprc_lift")), 4), 1.2533)
+        check("unfitted PBF n", int(get(sb, {"score": "pbf_unfitted"}, "n")), 480)
+        check("unfitted PBF base rate", round(float(get(sb, {"score": "pbf_unfitted"}, "base_rate")), 4), 0.6271)
+
+        for cell, want_auroc, want_auprc, want_lift in [("F-RNA-vs-silent", 0.7591, 0.7396, 1.1795),
+                                                        ("F-RNA-primary", 0.6482, 0.7256, 1.1571)]:
+            row = {"score": f"desc207_{cell}"}
+            check(f"{cell} auroc in shape table", round(float(get(sb, row, "auroc")), 4), want_auroc)
+            check(f"{cell} auprc in shape table", round(float(get(sb, row, "auprc")), 4), want_auprc)
+            check(f"{cell} lift in shape table", round(float(get(sb, row, "auprc_lift")), 4), want_lift)
+            # the same cell must read the same in the table section 3 quotes
+            c = cells[(cells.train_cell == cell) & (cells.stratum == P)]
+            check(f"{cell} auroc agrees with t6a_external_cells",
+                  round(float(c.auroc.iloc[0]), 4), want_auroc)
+
+        # 8b. Each paired difference must equal the two AUROCs it is the difference of.
+        for cell, want_d, want_lo, want_hi, want_frac in [
+                ("F-RNA-vs-silent", -0.0350, -0.1108, 0.0396, 0.181),
+                ("F-RNA-primary", 0.0759, 0.0022, 0.1502, 0.982)]:
+            row = {"score": f"pbf_unfitted minus desc207_{cell}"}
+            d = float(get(sb, row, "delta"))
+            check(f"paired delta vs {cell}", round(d, 4), want_d)
+            check(f"paired lo vs {cell}", round(float(get(sb, row, "delta_lo")), 4), want_lo)
+            check(f"paired hi vs {cell}", round(float(get(sb, row, "delta_hi")), 4), want_hi)
+            check(f"paired frac above zero vs {cell}",
+                  round(float(get(sb, row, "frac_above_zero")), 3), want_frac)
+            implied = float(pbf_auroc) - float(get(sb, {"score": f"desc207_{cell}"}, "auroc"))
+            check(f"paired delta vs {cell} equals the AUROC difference", round(implied, 4), want_d)
+
+        # 8c. AUPRC is the metric plan v7 T1 reports, so state its ordering as a check.
+        for cell in ("F-RNA-vs-silent", "F-RNA-primary"):
+            cell_auprc = float(get(sb, {"score": f"desc207_{cell}"}, "auprc"))
+            check(f"unfitted PBF auprc exceeds {cell}", float(pbf_auprc) > cell_auprc, True)
+
+        # 8d. The block x model grid, and the three differences read off it.
+        grid = {}
+        for _, r in bm.iterrows():
+            grid[(r["block"], r["model"])] = round(float(r["auroc"]), 4)
+        for key, want in [(("desc207", "ebm"), 0.6482), (("desc207", "hgb"), 0.5589),
+                          (("ecfp4", "ebm"), 0.5391), (("ecfp4", "hgb"), 0.7442)]:
+            check(f"grid {key[0]}+{key[1]}", grid[key], want)
+        check("block effect with the EBM held fixed",
+              round(grid[("desc207", "ebm")] - grid[("ecfp4", "ebm")], 4), 0.1091)
+        check("block effect with HGB held fixed",
+              round(grid[("ecfp4", "hgb")] - grid[("desc207", "hgb")], 4), 0.1853)
+        check("the confounded diagonal section 4 reported",
+              round(grid[("ecfp4", "hgb")] - grid[("desc207", "ebm")], 4), 0.0960)
+        # the grid's own two spine cells must match the table section 4 is built from
+        td = pd.read_csv(os.path.join(TAB, "t6d_transfer_controls.csv"))
+        td = td[(td.train_cell == "F-RNA-primary") & (td.stratum == P)]
+        for block, model in [("desc207", "ebm"), ("ecfp4", "hgb")]:
+            spine = float(td[(td.block == block) & (td.model == model)].auroc.iloc[0])
+            check(f"grid {block}+{model} agrees with t6d_transfer_controls",
+                  round(spine, 4), grid[(block, model)])
+
+        # 8e. Section 4's withdrawal must stand in the file whether or not 4c and 4d are written.
+        in_md("no claim should be drawn from it", "section 4 withdrawal still present")
+        if has_4cd:
+            for t in ["0.7241", "0.7859", "+0.0759", "+0.1091", "+0.1853"]:
+                in_md(t, f"post-hoc control figure {t}")
+        else:
+            print("  note  sections 4c/4d not written yet; prose checks skipped")
+
     print()
     if FAIL:
         print(f"{len(FAIL)} MISMATCH(ES): " + "; ".join(FAIL))

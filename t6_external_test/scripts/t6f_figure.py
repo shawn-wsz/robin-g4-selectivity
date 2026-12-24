@@ -1,17 +1,25 @@
-"""Poster figure for plan v7 T6 -- the external test set and the two review controls.
+"""Poster figure for plan v7 T6 -- the external test set, the review controls, and the two
+post-hoc controls of Amendment 4.
 
-Panel A -- transfer AUROC by training cell and stratum, with bootstrap intervals and the
-pre-registered 0.55-0.65 band drawn in, so a reader can see the declared range was exceeded.
+Panel A -- transfer AUROC by training cell and stratum, with bootstrap intervals, the
+pre-registered 0.55-0.65 band, and the label-permutation null beside them, because the null is
+the reason the headline is reported as measured rather than established.
 
 Panel B -- the same two models in user units. Enrichment at the top of the ranking against the
 stratum's base rate, with the 1.0 line and the ceiling the base rate imposes. The cell with the
 better AUROC has the worse head of the list; this panel is why the phase does not lead with AUROC.
 
-Panel C -- feature blocks on external transfer. Named descriptors against the 2048-bit
-fingerprint, heavy-atom count and the two physicochemical fields the deposit ships.
+Panel C -- what else explains the transfer. Heavy-atom count and the two physicochemical fields
+the deposit ships, against the fitted 207-descriptor models, with an unfitted plane-of-best-fit
+score drawn across the panel. The fingerprint row of the old version of this panel is gone: it
+varied block and learner together and is separated in panel D instead.
 
-Panel D -- the two evaluations the review asked for. Splitting strategies as paired
-per-partition differences, and the ligand permutation null against the observed value.
+Panel D -- feature block and learner, separated on the 438-row cell. Holding the learner fixed
+reverses which block wins, so the diagonal the spine happens to fit is not a block comparison.
+
+Panel E -- three splitting strategies as means over 30 partitions.
+
+Panel F -- the ligand permutation null against the observed within-ROBIN value.
 
 Usage: t6f_figure.py TABLES OUT_DIR
 """
@@ -64,8 +72,6 @@ def panel_a(ax):
         ys = np.array(ys)
         ax.errorbar(xs, ys, yerr=[ys - np.array(los), np.array(his) - ys],
                     fmt="o", ms=5, lw=1.3, capsize=3, color=colour, label=lbl, zorder=3)
-    # The label-permutation null on the transfer, drawn in the headline panel because it is
-    # the reason the headline is reported as suggestive rather than established.
     tp = pd.read_csv(os.path.join(TABLES, "t6d_transfer_permutation.csv"))
     rng = np.random.default_rng(0)
     for k, (cell, colour, _) in enumerate(CELLS):
@@ -93,7 +99,8 @@ def panel_b(ax):
     base = float(d.base_rate.iloc[0])
     ax.axhline(1.0, color=GREY, lw=0.9, ls=":")
     ax.axhline(1 / base, color=RED, lw=0.9, ls="--")
-    ax.text(0.52, 1 / base, f"ceiling at this base rate ({1/base:.2f})",
+    ax.text(0.985, 1 / base, f"ceiling at this base rate ({1/base:.2f})",
+            transform=ax.get_yaxis_transform(),
             fontsize=7.5, color=RED, va="bottom", ha="right")
     for cell, colour, lbl in CELLS:
         g = d[d.train_cell == cell].sort_values("top_fraction")
@@ -109,12 +116,18 @@ def panel_b(ax):
 
 
 def panel_c(ax):
+    """Trivial explanations of the transfer, and the shape baseline Amendment 4 added.
+
+    The 2048-bit fingerprint is deliberately absent. In the spine it is the only block fitted
+    with HistGradientBoosting, so putting it on the same axis as the EBM-fitted blocks compares
+    two things at once; panel D separates them instead.
+    """
     d = pd.read_csv(os.path.join(TABLES, "t6d_transfer_controls.csv"))
     d = d[d.stratum == PRIMARY]
-    blocks = [("desc207", "207 named\ndescriptors"), ("ecfp4", "2048-bit\nfingerprint"),
-              ("size_only", "heavy-atom\ncount"), ("mw_alogp", "MW +\nAlogP")]
+    blocks = [("size_only", "heavy-atom\ncount"), ("mw_alogp", "MW +\nAlogP"),
+              ("desc207", "207 named\ndescriptors\n(fitted)")]
     ax.axhline(0.5, color=GREY, lw=0.9, ls=":")
-    w = 0.36
+    w = 0.34
     for k, (cell, colour, lbl) in enumerate(CELLS):
         xs, ys, los, his = [], [], [], []
         for i, (b, _) in enumerate(blocks):
@@ -128,57 +141,133 @@ def panel_c(ax):
         ys = np.array(ys)
         ax.errorbar(xs, ys, yerr=[ys - np.array(los), np.array(his) - ys],
                     fmt="s", ms=5, lw=1.3, capsize=3, color=colour, label=lbl, zorder=3)
+
+    sb = pd.read_csv(os.path.join(TABLES, "t6h_shape_baseline.csv"))
+    pbf = float(sb.loc[sb.score == "pbf_unfitted", "auroc"].iloc[0])
+    pbf_ap = float(sb.loc[sb.score == "pbf_unfitted", "auprc"].iloc[0])
+    ax.axhline(pbf, color=AMBER, lw=1.5, ls="--", zorder=2)
+    ax.text(0.012, pbf + 0.010,
+            f"plane of best fit, nothing fitted \u2014 AUROC {pbf:.4f}, AUPRC {pbf_ap:.4f}",
+            transform=ax.get_yaxis_transform(),
+            fontsize=7.4, color=AMBER, va="bottom", ha="left")
+
+    def paired(cell):
+        r = sb[sb.score == f"pbf_unfitted minus desc207_{cell}"].iloc[0]
+        return float(r.delta), float(r.delta_lo), float(r.delta_hi), float(r.frac_above_zero)
+
+    d19, lo19, hi19, f19 = paired("F-RNA-vs-silent")
+    d43, lo43, hi43, f43 = paired("F-RNA-primary")
+    ax.annotate("paired bootstrap of the difference:\n"
+                f"vs 19,032-row cell {d19:+.4f} [{lo19:+.4f}, {hi19:+.4f}], "
+                f"above zero {f19:.1%}\n"
+                f"vs 438-row cell {d43:+.4f} [{lo43:+.4f}, {hi43:+.4f}], "
+                f"above zero {f43:.1%}\n"
+                "one unfitted number matches the larger cell\nand beats the smaller one",
+                (-0.48, 0.635), fontsize=7.2, color=AMBER, ha="left", va="center")
     ax.set_xticks(range(len(blocks)))
     ax.set_xticklabels([l for _, l in blocks], fontsize=7.5)
     ax.set_ylabel("external AUROC")
-    ax.set_ylim(0.30, 0.88)
-    ax.set_title("C  Which representation transfers", loc="left", fontsize=9.5)
-    ax.legend(fontsize=7.5, frameon=False, loc="lower left")
+    ax.set_ylim(0.28, 0.93)
+    ax.set_xlim(-0.55, len(blocks) - 0.40)
+    ax.set_title("C  What else explains the transfer", loc="left", fontsize=9.5)
+    ax.legend(fontsize=7.5, frameon=False, loc="lower right")
 
 
 def panel_d(ax):
+    """Block crossed with learner on the 438-row cell, which withdraws the block claim."""
+    bm = pd.read_csv(os.path.join(TABLES, "t6h_block_model.csv"))
+    blocks = [("desc207", "207 named\ndescriptors"), ("ecfp4", "2048-bit\nfingerprint")]
+    models = [("ebm", INK, "explainable model (EBM)"), ("hgb", RED, "boosting (HGB)")]
+    grid = {(r["block"], r["model"]): float(r["auroc"]) for _, r in bm.iterrows()}
+    ax.axhline(0.5, color=GREY, lw=0.9, ls=":")
+    w = 0.3
+    for k, (m, colour, lbl) in enumerate(models):
+        xs = [i + (k - 0.5) * w for i, _ in enumerate(blocks)]
+        ys = [grid[(b, m)] for b, _ in blocks]
+        ax.plot(xs, ys, "o-", ms=6, lw=1.4, color=colour, label=lbl, zorder=3)
+        for x, y in zip(xs, ys):
+            ax.annotate(f"{y:.4f}", (x, y), textcoords="offset points", xytext=(0, 8),
+                        fontsize=7.4, color=colour, ha="center")
+    # ring the two combinations the spine actually fits
+    for i, (b, _) in enumerate(blocks):
+        m = "hgb" if b == "ecfp4" else "ebm"
+        k = [mm for mm, _, _ in models].index(m)
+        ax.plot([i + (k - 0.5) * w], [grid[(b, m)]], "o", ms=13, mfc="none",
+                mec=AMBER, mew=1.6, zorder=4)
+    ax.annotate("ringed: the pair the spine fits.\n"
+                f"holding the EBM fixed, descriptors win by "
+                f"{grid[('desc207','ebm')] - grid[('ecfp4','ebm')]:+.4f};\n"
+                f"holding boosting fixed, the fingerprint wins by "
+                f"{grid[('ecfp4','hgb')] - grid[('desc207','hgb')]:+.4f}.\n"
+                f"the ringed diagonal reads "
+                f"{grid[('ecfp4','hgb')] - grid[('desc207','ebm')]:+.4f} and is neither.",
+                (-0.45, 0.432), fontsize=7.2, color=AMBER, ha="left", va="center")
+    ax.set_xticks(range(len(blocks)))
+    ax.set_xticklabels([l for _, l in blocks], fontsize=7.5)
+    ax.set_xlim(-0.5, len(blocks) - 0.5)
+    ax.set_ylim(0.37, 0.86)
+    ax.set_ylabel("external AUROC, 438-row cell")
+    ax.set_title("D  Feature block and learner, separated", loc="left", fontsize=9.5)
+    ax.legend(fontsize=7.5, frameon=False, loc="upper left")
+
+
+def panel_e(ax):
     sp = pd.read_csv(os.path.join(TABLES, "t6b_split_strategies.csv"))
     g = sp.groupby("strategy")["auroc"]
-    order = ["random", "scaffold", "cluster"]
-    means = [float(g.mean()[s]) for s in order if s in g.mean().index]
-    sds = [float(g.std(ddof=0)[s]) for s in order if s in g.std().index]
-    present = [s for s in order if s in g.mean().index]
-    ax.errorbar(range(len(present)), means, yerr=sds, fmt="o", ms=5, lw=1.3,
+    order = [s for s in ("random", "scaffold", "cluster") if s in g.mean().index]
+    means = [float(g.mean()[s]) for s in order]
+    sds = [float(g.std(ddof=0)[s]) for s in order]
+    ax.errorbar(range(len(order)), means, yerr=sds, fmt="o", ms=6, lw=1.4,
                 capsize=3, color=INK, zorder=3)
-    for i, s in enumerate(present):
-        ax.annotate(f"{means[i]:.4f}", (i, means[i]), textcoords="offset points",
-                    xytext=(9, -3), fontsize=7.5, color=INK)
+    for i, s in enumerate(order):
+        n_g = int(sp[sp.strategy == s].n_groups.iloc[0])
+        ax.annotate(f"{means[i]:.4f} \u00b1 {sds[i]:.4f}\n{n_g} groups",
+                    (i, means[i]), textcoords="offset points", xytext=(10, -4),
+                    fontsize=7.4, color=INK)
+    ax.set_xticks(range(len(order)))
+    ax.set_xticklabels(["random", "scaffold", "cluster\n(Butina 0.4)"], fontsize=7.5)
+    ax.set_xlim(-0.5, len(order) - 0.15)
+    ax.set_ylabel("within-ROBIN AUROC, 30 partitions")
+    ax.set_title("E  Three splitting strategies", loc="left", fontsize=9.5)
 
+
+def panel_f(ax):
     with open(os.path.join(TABLES, "t6c_permutation_summary.json")) as fh:
         pc = json.load(fh)
     perm = pd.read_csv(os.path.join(TABLES, "t6c_permutation.csv"))
     nul = perm.loc[perm.labels == "permuted", "auroc"].to_numpy()
-    x = len(present) + 0.6
-    ax.scatter(np.full(len(nul), x) + np.random.default_rng(0).normal(0, 0.055, len(nul)),
-               nul, s=5, color=GREY, alpha=0.55, zorder=2)
-    ax.errorbar([x], [nul.mean()], yerr=[nul.std(ddof=0)], fmt="D", ms=5, lw=1.3,
+    rng = np.random.default_rng(0)
+    ax.scatter(np.full(len(nul), 0.0) + rng.normal(0, 0.055, len(nul)), nul,
+               s=6, color=GREY, alpha=0.55, zorder=2)
+    ax.errorbar([0.0], [nul.mean()], yerr=[nul.std(ddof=0)], fmt="D", ms=6, lw=1.4,
                 capsize=3, color=RED, zorder=4)
-    ax.annotate(f"permuted labels\nmean {nul.mean():.4f}, n={len(nul)}\n"
-                f"p = {pc['empirical_p']:.4f}",
-                (x, nul.mean()), textcoords="offset points", xytext=(12, -6),
-                fontsize=7.5, color=RED)
+    obs = float(pc["observed_auroc"])
+    ax.axhline(obs, color=INK, lw=1.4, ls="-", zorder=3)
     ax.axhline(0.5, color=GREY, lw=0.9, ls=":")
-    ax.set_xticks(list(range(len(present))) + [x])
-    ax.set_xticklabels([s for s in present] + ["permuted"], fontsize=7.5)
-    ax.set_xlim(-0.5, x + 1.3)
+    ax.annotate(f"observed {obs:.4f}", (0.62, obs), fontsize=7.6, color=INK,
+                va="bottom", ha="right")
+    ax.annotate(f"shuffled ligand labels, refitted end to end\n"
+                f"mean {nul.mean():.4f}, sd {nul.std(ddof=0):.4f}, n = {len(nul)}\n"
+                f"highest permuted {float(pc['permuted_max']):.4f}\n"
+                f"0 of {len(nul)} reach the observed, p = {float(pc['empirical_p']):.5f}",
+                (0.14, nul.mean()), textcoords="offset points", xytext=(6, -28),
+                fontsize=7.2, color=RED, ha="left")
+    ax.set_xticks([0.0])
+    ax.set_xticklabels(["permuted labels"], fontsize=7.5)
+    ax.set_xlim(-0.45, 0.72)
     ax.set_ylabel("within-ROBIN AUROC")
-    ax.set_title("D  Second split, and the ligand permutation", loc="left", fontsize=9.5)
+    ax.set_title("F  The ligand permutation control", loc="left", fontsize=9.5)
 
 
 if __name__ == "__main__":
-    fig, axes = plt.subplots(2, 2, figsize=(11.2, 8.2))
-    for fn, ax in zip([panel_a, panel_b, panel_c, panel_d], axes.ravel()):
+    fig, axes = plt.subplots(2, 3, figsize=(16.2, 8.4))
+    for fn, ax in zip([panel_a, panel_b, panel_c, panel_d, panel_e, panel_f], axes.ravel()):
         fn(ax)
         ax.spines[["top", "right"]].set_visible(False)
         ax.tick_params(labelsize=8)
-    fig.suptitle("T6 — the model on a chemical distribution it never saw", fontsize=11,
-                 x=0.012, ha="left", y=0.985)
-    fig.tight_layout(rect=(0, 0, 1, 0.965))
+    fig.suptitle("T6 \u2014 the model on a chemical distribution it never saw", fontsize=11,
+                 x=0.010, ha="left", y=0.985)
+    fig.tight_layout(rect=(0, 0, 1, 0.962))
     for ext in ("png", "svg"):
         fig.savefig(os.path.join(OUTDIR, f"t6_external_panel.{ext}"), dpi=200)
     print("wrote", os.path.join(OUTDIR, "t6_external_panel.png"))
