@@ -336,3 +336,44 @@ means the ranking's useful separation sits in the middle of the list and not at 
 phase must say that in those words beside the AUROC. The near-balanced base rate caps enrichment at
 about 1.6 by construction, so a modest figure is not by itself damning — but one below 1.0 is a
 result against the tool's intended use and is reported as one.
+
+---
+
+# Amendment 4 — separating block from model, and a shape baseline, 2026-12-24
+
+**Written after §4 and §4b of `results.md` were committed**, and declared as a post-hoc addition
+under the same standing practice as Amendments 2 and 3. Both controls were prompted by a
+cross-check of this folder's committed tables run from another thread of this project, and both
+were run here before any of the prose interpreting them was written. Approved by shawnwang on a
+decision card, 2026-12-24.
+
+**Why they are needed.** §4's table reads its fingerprint row against its descriptor row as though
+the pair were a comparison of feature blocks, but `s1_spine.py` line 117 fits the fingerprint with
+`HistGradientBoostingClassifier` and every other block with the EBM, so those two rows differ in
+model as well as in block. The project caught that same confound inside its own spine during the
+plan v5 re-run and split it out there; this phase copied the spine's dispatch and inherited the
+confound along with it. Separately, §4 measured heavy-atom count and molecular weight with AlogP as
+trivial explanations of the transfer, but it measured no shape baseline at all, and the one
+cross-phase narrative this project has is that a quadruplex presents a flat face rather than a
+pocket. A transfer that a single unfitted planarity number reproduces is a planarity result rather
+than a model result, and §4 as committed cannot tell the two apart.
+
+**What is computed.**
+- Every combination of the two feature blocks and the two learners on the 438-row cell, so that the
+  block contrast can be read with the model held fixed and the model contrast with the block held
+  fixed. Four fits, the same partitions and the same external stratum as §4.
+- Plane of best fit for each external compound, from a single ETKDG v3 conformer at seed
+  `0xC0FFEE` with MMFF optimisation, used directly as `-PBF` with nothing fitted, scored against
+  the same labels on the same 480 compounds, and compared with each fitted cell as a paired
+  bootstrap of the difference over 2,000 resamples.
+
+**Reading, fixed before the tables were written.**
+- If holding the model fixed moves the block contrast by more than its own size, §4's block claim is
+  withdrawn outright rather than hedged, and no block claim replaces it on this test.
+- If the unfitted PBF score is not distinguishable from a fitted cell, the transfer is reported as a
+  planarity effect and the fitted models are reported as adding nothing measurable on top of it on
+  this set. A fitted model should beat an unfitted one-number baseline to be worth fitting, and
+  whether it does is measured here rather than assumed.
+- PBF is used at a sign and a cutoff fixed inside ROBIN before these compounds were seen, so the
+  baseline is not tuned on the external labels. It is nonetheless a baseline this phase did not
+  pre-register, and it is reported as post-hoc wherever it appears.

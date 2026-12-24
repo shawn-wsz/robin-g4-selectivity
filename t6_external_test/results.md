@@ -24,10 +24,15 @@ On the 438-row primary cell, 16 of 50 shuffled models beat the observed value an
 
 So the honest verdict is that **this phase measures a transfer of about 0.76 whose uncertainty,
 correctly measured, still touches chance.** What it does establish firmly is narrower and still
-worth having: the ranking is not a size effect, not a crude physicochemical effect, and on the
-larger cell not reproducible by a fingerprint (§4); and the project's own declared primary cell is
-the better *screening* model even though it has the worse AUROC (§5). §4b explains why the bootstrap
-interval was the wrong instrument here, and the explanation generalises beyond this phase.
+worth having: the ranking is not a size effect and not a crude physicochemical effect (§4), and
+the project's own declared primary cell is the better *screening* model even though it has the
+worse AUROC (§5). Two post-hoc controls narrow it further. §4c withdraws §4's comparison between
+feature blocks, because that contrast varied the learner alongside the block. §4d shows that an
+**unfitted plane-of-best-fit score reaches AUROC 0.7241 and AUPRC 0.7859 on the same compounds**,
+matching the 19,032-row cell and beating the 438-row cell, so what this phase measures is a
+planarity effect and no part of it is demonstrably contributed by the fit. §4b explains why the
+bootstrap interval was the wrong instrument here, and the explanation generalises beyond this
+phase.
 
 ---
 
@@ -179,7 +184,7 @@ Two post-hoc controls were run after this section was committed, and their table
 [`scripts/t6h_shape_baseline.py`](scripts/t6h_shape_baseline.py). **Read those two tables before
 quoting anything in this section.** They show that holding the model fixed reverses which block
 wins in both directions, and that an unfitted plane-of-best-fit score beats both fitted cells on
-AUPRC. The prose that interprets them is not in this file yet.
+AUPRC. They are interpreted in §4c and §4d below, which were written under Amendment 4.
 
 ---
 
@@ -229,6 +234,105 @@ reported with a label-permutation null beside it or not reported as a transfer.*
 ran 30 of them for that reason, with the 438-row cell keeping all 50. Fewer permutations widens the
 p, so the shortfall makes this result look worse rather than better, and more permutations are the
 single cheapest way to sharpen this phase.
+
+## 4c. Separating block from model, which withdraws §4's block comparison
+
+From [`tables/t6h_block_model.csv`](tables/t6h_block_model.csv), produced post-hoc under
+Amendment 4 by [`scripts/t6h_shape_baseline.py`](scripts/t6h_shape_baseline.py). Both feature
+blocks crossed with both learners on the 438-row cell, same primary stratum, n = 480, base rate
+0.6271.
+
+| feature block | EBM | HistGradientBoosting |
+|---|---|---|
+| 207 named descriptors | **0.6482** | 0.5589 |
+| 2048-bit ECFP4 fingerprint | 0.5391 | **0.7442** |
+
+**Which feature block transfers better depends on which learner reads it, and the two answers
+point opposite ways.** Holding the EBM fixed, the named descriptors beat the fingerprint by
+**+0.1091**. Holding HistGradientBoosting fixed, the fingerprint beats the named descriptors by
+**+0.1853**. §4's table paired 0.6482 against 0.7442 and read the 0.0960 between them as a
+property of the feature block, although those two cells differ in both factors at once and the
+0.0960 is smaller than either single-factor effect measured here. **§4's block comparison on this
+cell is withdrawn.** This phase makes no claim about which feature block transfers better, because
+its own design cannot support one.
+
+Two consequences carry outward. The 19,032-row column of §4's table has the same structure, so the
++0.2193 it shows for the named descriptors there is equally a block-and-model difference and is
+withdrawn on the same grounds; the corresponding grid was never run on that cell, and running it
+costs four fits of about 150 s each. And the reading that representation flips with training size
+rests on exactly those two confounded contrasts, so what the data support is narrower:
+**the fingerprint transfers well on the 438-row cell when HistGradientBoosting reads it, which is
+the one combination `s1_spine.py` line 117 happens to fit.** Whether that belongs to the block, to
+the learner, or to the pairing is not separated here.
+
+The methodological point is worth stating plainly, because §4 made the error after naming it.
+§4's own paragraph says the contrast varies block and model together, and then quotes the contrast
+anyway. **Naming a confound does not discharge it**, and the only remedy is the grid.
+
+---
+
+## 4d. An unfitted planarity score reproduces the transfer
+
+From [`tables/t6h_shape_baseline.csv`](tables/t6h_shape_baseline.csv), same 480 compounds, same
+base rate 0.6271. Plane of best fit is computed from one ETKDG v3 conformer per compound at seed
+`0xC0FFEE` with MMFF optimisation and used directly as `-PBF`, with nothing fitted and no ROBIN
+data entering at scoring time.
+
+| score | AUROC | AUPRC | lift over base rate |
+|---|---|---|---|
+| plane of best fit, **nothing fitted** | 0.7241 | **0.7859** | **1.2533** |
+| 207 descriptors, 19,032-row cell | **0.7591** | 0.7396 | 1.1795 |
+| 207 descriptors, 438-row cell | 0.6482 | 0.7256 | 1.1571 |
+
+Paired over 2,000 bootstrap resamples of the difference: unfitted PBF minus the 19,032-row cell is
+**−0.0350 [−0.1108, +0.0396]**, above zero in 18.1 % of resamples, so the two are not
+distinguishable on this set; minus the 438-row cell it is **+0.0759 [+0.0022, +0.1502]**, above
+zero in 98.2 % of resamples, so the unfitted baseline wins.
+
+**One geometric number, computed from the molecule and fitted to nothing, transfers to this
+external set as well as a 207-term model trained on 19,032 ROBIN rows, and beats the 438-row cell
+this project ships.** On AUPRC, which plan v7 T1 makes the reported metric, the unfitted baseline
+is ahead of both cells at 0.7859 against 0.7396 and 0.7256. The reading of §3's headline is
+therefore that **the external transfer is a planarity effect**, and what ROBIN's labels add on top
+of planarity on this set is not measurable here.
+
+That is consistent with the rest of the project rather than at odds with it. The one cross-phase
+narrative the results support is that a quadruplex presents a flat face rather than a pocket, so
+flat aromatic surface drives binding; `pbf` ranks 5 of 224 in the spine's importance table and is
+monotone at Spearman −0.923 with a zero crossing at 0.758 Å. A phase that then finds planarity
+alone carrying the external transfer is recovering the narrative's own prediction, which is the
+outcome the narrative would have been judged on had anyone declared it in advance. What the result
+costs is the separate claim that the fitted model is what transferred.
+
+The same baseline was computed independently in this project's phase 8 work, from a different
+script against the same per-compound table, and the two agree to four decimal places: 0.7241 and
+0.7241 on AUROC, 0.7859 against 0.7860 on AUPRC, −0.0350 against −0.0356 and +0.0759 against
++0.0777 on the two paired differences. Agreement between two implementations is not evidence that
+the quantity means what it is taken to mean, although it does remove arithmetic error as an
+explanation.
+
+Four caveats belong with this, and none of them is small.
+
+- The baseline is **post-hoc**. It was not pre-registered, so it is reported as a control rather
+  than as a competitor this phase set out to beat, and a reader is entitled to ask how many other
+  single descriptors would have been tried had this one failed. The honest answer is that `pbf`
+  was chosen because it already ranked 5 of 224 inside ROBIN, which is a weak form of selection on
+  prior evidence rather than on these labels, and the project cannot prove it would have stopped
+  at one.
+- It uses **a single conformer**, so a compound whose plane of best fit depends on which conformer
+  the embedding returns is scored arbitrarily. The sensitivity to that choice was not measured, and
+  measuring it would take an ensemble per compound.
+- **No permutation null has been run against the 0.7241.** §4b's null applies to the fitted cells,
+  where shuffling ROBIN's labels changes the fitted function; an unfitted score has no labels to
+  shuffle, so the equivalent control is a different construction and does not exist yet. The
+  baseline therefore carries no p-value in this file.
+- A planarity score and an external label set **could agree for reasons that have nothing to do
+  with G-quadruplex binding**. Flat aromatic compounds are over-represented among the actives of
+  many assays, and this deposit's class rule is a single IC50 cutoff on one endpoint. Nothing
+  measured here separates a quadruplex-specific planarity effect from a general one, and §8 should
+  be read with that in mind.
+
+---
 
 ## 5. T6-E — the same models in user units, where the picture changes
 
@@ -343,6 +447,16 @@ and this phase has both numbers to prove it.**
 - **No claim that any external compound binds a quadruplex.** Their labels are reported as theirs.
 - **No comparison against the deposit's own ECFP4-MLP**, which was trained on this test set. The
   `ecfp4` row in §4 is this project's model on a fingerprint block, not their model.
+- **No claim that one feature block transfers better than another.** §4c withdraws that
+  comparison on both cells, because the spine fits the fingerprint with a different learner and
+  the two factors were never separated on the 19,032-row cell.
+- **No claim that fitting adds anything on top of planarity.** §4d's unfitted plane-of-best-fit
+  score matches the 19,032-row cell and beats the 438-row cell, and the paired interval against
+  the larger cell contains zero. Whether the 207 descriptors contribute beyond shape on this set
+  is unresolved, and this phase does not assert that they do.
+- **No null behind the planarity baseline.** §4d's 0.7241 carries no p-value, because shuffling
+  ROBIN's labels cannot perturb a score that is not fitted, so the equivalent control is a
+  different construction and has yet to be built.
 - **No claim that fold selectivity and G4 activity are the same quantity.** The transfer says a
   model trained on one ranks the other above chance; §4 says the ranking rests on physical
   descriptors rather than on size. Neither licenses treating the labels as interchangeable.

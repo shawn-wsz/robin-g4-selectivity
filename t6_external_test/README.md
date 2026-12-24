@@ -32,6 +32,7 @@ OMP_NUM_THREADS=1 python3 -I scripts/t6a_external_test.py "$ROBIN" "$CACHE" tabl
 OMP_NUM_THREADS=1 python3 -I scripts/t6d_transfer_controls.py "$ROBIN" "$CACHE" tables "$EXTERNAL_CSV" 4 50 10
                   python3 -I scripts/t6e_enrichment.py tables
 OMP_NUM_THREADS=1 python3 -I scripts/t6bc_splits_and_permutation.py "$ROBIN" "$CACHE" tables 4 30 200
+OMP_NUM_THREADS=1 python3 -I scripts/t6h_shape_baseline.py "$ROBIN" "$CACHE" tables "$EXTERNAL_CSV" 4
                   python3 -I scripts/t6f_figure.py tables figures
                   python3 -I scripts/t6g_verify.py tables results.md
 ```
@@ -56,12 +57,16 @@ Mendeley file API before use.
 | `t6d_transfer_controls.py` | T6-D: size, physicochemical and fingerprint blocks, plus a label permutation on the transfer |
 | `t6e_enrichment.py` | T6-E: enrichment at the top of the ranking and compounds-to-screen |
 | `t6bc_splits_and_permutation.py` | T6-B and T6-C: three splitting strategies, and the ligand permutation null |
-| `t6f_figure.py` | the four-panel poster figure |
+| `t6h_shape_baseline.py` | Amendment 4: the unfitted plane-of-best-fit baseline, and both feature blocks crossed with both learners |
+| `t6f_figure.py` | the six-panel poster figure |
 | `t6g_verify.py` | re-reads every number `results.md` reports and exits non-zero on a mismatch |
 
 `t6g_verify.py` exists because this repository's prose has drifted from its tables before. It
 caught four drifted figures in this phase's own first draft, three of them sample standard
-deviations where the project's convention is the population one.
+deviations where the project's convention is the population one. Its section 8 also checks that
+each paired difference in `t6h_shape_baseline.csv` equals the two AUROCs it is the difference of,
+and that the two spine combinations in `t6h_block_model.csv` match the same cells in
+`t6d_transfer_controls.csv`, so the two post-hoc tables cannot drift from the ones they extend.
 
 ## Questions this phase deliberately leaves to the next one
 
