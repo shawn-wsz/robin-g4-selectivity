@@ -4,7 +4,6 @@ CKIT,E3,4WO3,receptors/4WO3.pdb,receptors/4WO3_heavy.pdb,943,5,,"native X-ray, K
 CKIT,E3,2O3M,receptors/2O3M.pdb,receptors/2O3M_heavy.pdb,469,0,,"solution NMR, exact construct, model 1"
 TERRA,E2,2M18,receptors/2M18.pdb,receptors/2M18_heavy.pdb,868,0,,"solution NMR, exact 10-mer, model 1"
 TERRA,E2,3MIJ,receptors/3MIJ.pdb,receptors/3MIJ_heavy.pdb,261,2,R14:56,"X-ray, close variant, K+ modelled, ligand R14 bound; deposited file is HALF the bimolecular assembly, not redocked"
-TERRA,E2,3MIJ_asm1,receptors/3MIJ_asm1.pdb,receptors/3MIJ_asm1_heavy.pdb,522,4,R14:112,"X-ray biological assembly 1 of 3MIJ: both strands of the bimolecular quadruplex, K+ modelled, 2x ligand R14"
 TERRA,E2,3IBK,receptors/3IBK.pdb,receptors/3IBK_heavy.pdb,522,2,,"X-ray, close variant, cation modelled"
 NRAS,E2,7SXP,receptors/7SXP.pdb,receptors/7SXP_heavy.pdb,415,3,,"X-ray 2.90 A, G8U variant, K+ modelled, ligand CAD bound"
 VEGF,E2,2M27,receptors/2M27.pdb,receptors/2M27_heavy.pdb,460,0,,"solution NMR, 2-substitution variant, model 1"
@@ -20,3 +19,7 @@ BCL2,E2,6ZX6,receptors/6ZX6.pdb,receptors/6ZX6_heavy.pdb,532,0,,"solution NMR, d
 MYC_Pu22,E2,6YY4,receptors/6YY4.pdb,receptors/6YY4_heavy.pdb,364,0,,close variant by sequence; NOT a MYC construct
 MYB,E2,1MYQ,receptors/1MYQ.pdb,receptors/1MYQ_heavy.pdb,514,0,,(GGA)4 repeat quadruplex; NOT a MYB construct
 RRE2B_decoy,decoy,1CSL,receptors/1CSL.pdb,receptors/1CSL_heavy.pdb,595,0,,"RRE high-affinity site, a NON-quadruplex ROBIN RNA target: the control for whether the score is a ligand property"
+TPP_decoy,decoy,2GDI,receptors/2GDI.pdb,receptors/2GDI_heavy.pdb,1673,5,GTP:28|CCC:23|TPP:26,"TPP riboswitch, a NON-quadruplex ROBIN RNA target with a genuine metabolite pocket; benchmark decoy 2"
+SAM_ll_decoy,decoy,2QWY,receptors/2QWY.pdb,receptors/2QWY_heavy.pdb,1119,1,SAM:27,"SAM-II riboswitch, NON-quadruplex ROBIN RNA target; benchmark decoy 3"
+PreQ1_decoy,decoy,3Q50,receptors/3Q50.pdb,receptors/3Q50_heavy.pdb,702,0,PRF:13,"PreQ1 class I riboswitch, NON-quadruplex ROBIN RNA target; benchmark decoy 4"
+MALAT1_decoy,decoy,4PLX,receptors/4PLX.pdb,receptors/4PLX_heavy.pdb,1568,0,GTP:32|A23:25,"MALAT1 ENE triple helix, NON-quadruplex ROBIN RNA target and NON-pocket: the pre-registered within-decoy control for the enclosure confound, prereg_decoy_benchmark.md §3"

@@ -1,0 +1,4 @@
+task,block,labels,partition,pad,n,n_pos,auroc_flat,auroc_nested,selected_settings,seconds
+F-RNA-vs-silent,ecfp,permuted,0,,19032,604,0.483856,0.476471,"lr=0.03,ml=15,l2=1|lr=0.1,ml=63,l2=1|lr=0.03,ml=15,l2=1|lr=0.03,ml=31,l2=1|lr=0.1,ml=63,l2=1",11407.7
+F-RNA-vs-silent,ecfp,permuted,1,,19032,604,0.503466,0.499722,"lr=0.1,ml=63,l2=0|lr=0.1,ml=31,l2=0|lr=0.1,ml=63,l2=0|lr=0.03,ml=15,l2=1|lr=0.03,ml=63,l2=0",11231.7
+F-RNA-vs-silent,ecfp,permuted,2,,19032,604,0.522799,0.504606,"lr=0.1,ml=63,l2=0|lr=0.03,ml=15,l2=1|lr=0.1,ml=63,l2=1|lr=0.1,ml=63,l2=0|lr=0.1,ml=31,l2=0",11534.4
