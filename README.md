@@ -5,6 +5,13 @@ Working title. Target: SSEF 2027, then ISEF — Computational Biology and Bioinf
 **Question.** Small molecules that bind one G-quadruplex often bind others. Is there structural
 information in a ligand that says *which* quadruplex it binds, and can a model learn it?
 
+**The tool.** [`tool/`](tool/README.md) holds **QUADRANT** — QUADRuplex selectivity by Additive
+Named Terms — which takes a SMILES and returns where the compound ranks among the 24,570
+screened ones, whether it is inside the applicability domain at all, which named physical terms
+drove the answer, and the compound's own flatness drawn against the curve the model learned.
+`python3 -m quadrant app` runs the interface on a laptop with RDKit, NumPy and Matplotlib and
+nothing else. Plan v7 T2 and T3.
+
 **Data.** The ROBIN small-molecule microarray screen (public,
 [github.com/ky66/ROBIN](https://github.com/ky66/ROBIN)), 15 G-quadruplex targets — 9 DNA, 6 RNA.
 The raw data is cloned, never committed: see [`data/README.md`](data/README.md). From Phase A

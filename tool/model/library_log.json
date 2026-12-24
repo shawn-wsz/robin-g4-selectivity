@@ -1,0 +1,18 @@
+{
+  "n_library": 24572,
+  "n_parsed": 24570,
+  "n_scored": 24505,
+  "n_no_conformer": 65,
+  "n_unparseable": 2,
+  "n_terms": 224,
+  "score_quantiles": {
+    "0.01": -2.6380033186945497,
+    "0.25": -0.6542668367683087,
+    "0.5": -0.06716129459955741,
+    "0.75": 0.5391031707564948,
+    "0.99": 2.4223744710112496
+  },
+  "fingerprint": "ECFP4 (Morgan r=2, 2048 bits) on the largest fragment",
+  "conformer_seed": "0xc0ffee",
+  "seconds": 532.7
+}
