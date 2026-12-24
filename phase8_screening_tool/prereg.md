@@ -138,6 +138,42 @@ about where on a quadruplex anything binds — there is no site resolution anywh
 project. A high score is a ranking, and a top-ranked approved drug is a candidate for
 testing, not a repurposing result.
 
+## Amendment A1 — 2026-12-24, after the library was built and before it was scored
+
+Appended under the project's standing practice of dating a post-hoc amendment and saying what
+it adds and why (established in Phase 3, section C.2.4).
+
+**What happened.** P3 pre-stated that enrichment would be *measured* on Library A, on the
+assumption that compounds excluded from the complete-case set would still carry complete
+RNA-quadruplex calls. That assumption is wrong. The missingness in ROBIN is structured, not
+scattered `[VERIFIED]`: MYCN has no call for any of the 5,382 excluded compounds, NRAS, MTOR
+and TERRA have none for 3,462 of them, and Zika3PrimeUTR has none for the other 1,920. So
+**no excluded compound has all six RNA-quadruplex calls, and the silent rule is undeterminable
+for all 5,382**. P3 as written cannot be evaluated, and is reported as not evaluable rather
+than quietly dropped or rescued by a threshold moved after the fact.
+
+**What is added.** Three RNA quadruplexes — AKTIP, EWSR1 and Zika_NS5 — and ten quadruplex
+targets in total are called for every one of the 5,382, and for every complete-case compound
+too. That supports a **restricted task** which is determinable on both sides:
+
+- positive: binds at least one of AKTIP, EWSR1, Zika_NS5;
+- negative: binds none of the ten always-called quadruplex targets.
+
+**The shipped model is not refitted for it.** Library A is scored by the same model fitted on
+the six-target primary cell, and that score is then evaluated against the restricted label. So
+this measures the tool as shipped on compounds it has never seen, which is what P3 was for.
+
+**Threshold, stated before the check runs.** Top-decile lift over the restricted base rate
+**between 1.3× and 3.5×, with a bootstrap interval excluding 1.0**. A lift whose interval
+contains 1.0 is reported as no enrichment. The same restricted label is also fitted inside the
+complete-case set, as the within-data reference point the held-out lift sits against, and the
+held-out lift is expected to be **the lower of the two**.
+
+**What it does not fix.** The restricted label covers three of the six RNA quadruplexes, so a
+lift here is evidence about those three and is not a measurement of the six-target endpoint
+the tool reports. Scaffold overlap between Library A and the fitted cell is reported beside
+it, because a library outside the fitted rows can still share scaffolds with them.
+
 ## 7. Counts as they stood when this file was committed
 
 From the deterministic feature step, outcomes not yet computed `[VERIFIED]`:

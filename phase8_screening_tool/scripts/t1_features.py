@@ -194,6 +194,12 @@ def main_library():
             raise SystemExit(f"library CSV needs an `{c}` column; has {list(lib.columns)}")
     print(f"library `{TAG}`: {len(lib)} rows", flush=True)
     f = featurise(lib["smiles"].astype(str).tolist(), NJOBS, want_3d=True)
+    extra = {}
+    # A library drawn from ROBIN carries its own hit calls, which is what lets enrichment
+    # be measured rather than projected; they ride along so the scorer can find them.
+    for c in ("y", "has_label"):
+        if c in lib.columns:
+            extra[c] = lib[c].to_numpy()
     np.savez_compressed(
         os.path.join(CACHE, f"t1_library_{TAG}.npz"),
         id=lib["id"].astype(str).to_numpy(dtype=object),
@@ -203,7 +209,7 @@ def main_library():
         Xdesc_all=f["Xdesc_all"], Xint=f["Xint"],
         desc_names_all=np.array(DESC_NAMES_ALL, dtype=object),
         int_names=np.array(INT_NAMES, dtype=object),
-        parsed=f["parsed"], int_ok=f["int_ok"],
+        parsed=f["parsed"], int_ok=f["int_ok"], **extra,
     )
     log = {"tag": TAG, "rows": int(len(lib)), "parsed": int(f["parsed"].sum()),
            "intensive_ok": int(f["int_ok"].sum()), "seconds": round(time.time() - t0, 1)}
