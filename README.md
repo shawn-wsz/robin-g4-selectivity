@@ -14,6 +14,12 @@ quadruplexes — specified in
 
 ## Where the project stands
 
+**Two cross-phase summaries, written 2026-12-24 with every number checked against the committed
+tables**: [`RESULTS_SUMMARY.md`](RESULTS_SUMMARY.md) covers every phase, the plan v5 re-run, the
+decoy benchmark, the state-of-the-art comparison, the corrections and the lost bets, and lists six
+places where a committed table and an earlier write-up disagree. [`TEAMMATE_BRIEF.md`](TEAMMATE_BRIEF.md)
+is the one-page version.
+
 Phases 1, 1b and 2 are done. Four findings shape everything downstream, all `[VERIFIED]`:
 
 1. **The gate passed.** All 91 target pairs clear the floor of 50 discriminating compounds with
@@ -82,10 +88,10 @@ One directory per phase. A phase marked **gate** decides whether later phases ru
 | **2** | [`phase2_ligand_only_baselines`](phase2_ligand_only_baselines) | how far ligand structure alone gets you | **complete** |
 | A | [`phaseA_published_method_comparison`](phaseA_published_method_comparison) | published methods on the same splits, and on the external KRAS rG4s | not started |
 | **4x** | [`phase4x_binding_site_verification`](phase4x_binding_site_verification) | **gate** — does the evidence support "the ligand binds the quadruplex", per target | **partly run** |
-| 3 | [`phase3_structures_docking`](phase3_structures_docking) | **gate** — do structures and docking add signal | blocked on 4x |
-| 4 | [`phase4_mechanism`](phase4_mechanism) | which interactions distinguish the targets | blocked on 4x |
-| 4b | [`phase4b_physics_interaction_model`](phase4b_physics_interaction_model) | physics terms vs the learned model | not started |
-| 4c | [`phase4c_atom_attribution`](phase4c_atom_attribution) | which atoms carry the signal | not started |
+| **3** | [`phase3_structures_docking`](phase3_structures_docking) | **gate** — do structures and docking add signal | **complete — gate FAILED** |
+| **4** | [`phase4_mechanism`](phase4_mechanism) | which interactions distinguish the targets | **complete — negative** |
+| **4b** | [`phase4b_physics_interaction_model`](phase4b_physics_interaction_model) | physics terms vs the learned model | **complete — negative** |
+| 4c | [`phase4c_atom_attribution`](phase4c_atom_attribution) | which atoms carry the signal | barred by Phase 4b prereg §5 |
 | 5 | [`phase5_library_composition`](phase5_library_composition) | what the library contains, and the applicability domain | not started |
 | 5b | [`phase5b_external_validation`](phase5b_external_validation) | does it hold outside ROBIN — **external target set is specified here and used from Phase A onward** | **part 1 run**; the model-based half waits on 4b |
 | 6 | [`phase6_linker_series`](phase6_linker_series) | a designed linker series | not started |
