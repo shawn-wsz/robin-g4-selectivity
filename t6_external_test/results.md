@@ -167,14 +167,19 @@ outside its interval — a size model trained on ROBIN ranks the external labels
 weight with AlogP, the two physicochemical fields the deposit ships in its own table, gives 0.4071
 and 0.4780. Neither block comes near the 0.02 margin Amendment 2 set for declaring a size effect.
 
-**The representation comparison flips between cells, and both directions are reported.** On the
-19,032-row cell the named descriptors beat the fingerprint by **+0.2193** with non-overlapping
-intervals; on the 438-row cell the fingerprint beats the named descriptors by **+0.0960**, also with
-barely overlapping intervals. The reading this supports is narrow: **given enough training rows, a
-2048-bit fingerprint does not survive the move to a new chemical distribution and 207 physical
-descriptors do.** On 438 rows the fingerprint wins, so the claim is conditional on training size and
-must be stated that way. It does not license "named descriptors beat fingerprints", which plan v7 §4
-has already dropped for within-ROBIN work on the project's own 50-partition replication.
+**The block comparison in the table above is confounded, and no claim should be drawn from it.**
+These rows copy `s1_spine.py` line 117, which fits the fingerprint with HistGradientBoosting and
+every other block with the EBM, so the fingerprint-versus-descriptor contrast varies block and
+model together. That is the confound the project already caught once in its own spine, and this
+phase inherited it.
+
+Two post-hoc controls were run after this section was committed, and their tables are in
+[`tables/t6h_block_model.csv`](tables/t6h_block_model.csv) and
+[`tables/t6h_shape_baseline.csv`](tables/t6h_shape_baseline.csv), produced by
+[`scripts/t6h_shape_baseline.py`](scripts/t6h_shape_baseline.py). **Read those two tables before
+quoting anything in this section.** They show that holding the model fixed reverses which block
+wins in both directions, and that an unfitted plane-of-best-fit score beats both fitted cells on
+AUPRC. The prose that interprets them is not in this file yet.
 
 ---
 

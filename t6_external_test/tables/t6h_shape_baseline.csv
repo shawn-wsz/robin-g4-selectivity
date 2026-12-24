@@ -1,0 +1,6 @@
+score,fitted,direction,n,n_pos,base_rate,auroc,auprc,auprc_lift,delta,delta_lo,delta_hi,frac_above_zero
+pbf_unfitted,False,-PBF,480,301.0,0.6271,0.7241,0.7859,1.2533,,,,
+desc207_F-RNA-vs-silent,True,model,480,301.0,0.6271,0.7591,0.7396,1.1795,,,,
+pbf_unfitted minus desc207_F-RNA-vs-silent,,paired,480,,,,,,-0.035,-0.1108,0.0396,0.181
+desc207_F-RNA-primary,True,model,480,301.0,0.6271,0.6482,0.7256,1.1571,,,,
+pbf_unfitted minus desc207_F-RNA-primary,,paired,480,,,,,,0.0759,0.0022,0.1502,0.982
