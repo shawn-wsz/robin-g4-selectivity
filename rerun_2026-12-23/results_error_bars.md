@@ -92,22 +92,34 @@ the current standard in this specific field**, and that is a presentable claim r
 
 ## 5. Every headline number, restated under the convention
 
-Mean ± sd over scaffold partitions, *n* stated. EBM rows from
-[`tables/s1_spine_cells.csv`](tables/s1_spine_cells.csv), HistGB rows from
+Mean ± sd over scaffold partitions, *n* stated. Rows at *n* = 10 from
+[`tables/s1_spine_cells.csv`](tables/s1_spine_cells.csv), *n* = 30 from
+[`tables/j1_block_selection.csv`](tables/j1_block_selection.csv), *n* = 50 from
 [`tables/e1_replication_cells.csv`](tables/e1_replication_cells.csv).
+
+**The model column is not decoration.** [`scripts/s1_spine.py`](scripts/s1_spine.py) fits `ecfp`
+alone with `HistGradientBoosting` and every other block with the EBM, so two rows of this table were
+previously mislabelled as EBM when the spine had produced them with the other machine. They are
+corrected here, and the genuine EBM-on-`ecfp` row is the one at *n* = 30.
 
 | cell | block | model | AUROC | *n* |
 |---|---|---|---|---|
-| `F-RNA-primary` | `intensive` (17 terms) | EBM | **0.7014 ± 0.0081** | 10 |
+| `F-RNA-primary` | `intensive` (17 terms) | EBM | **0.7037 ± 0.0083** | **30** |
+| `F-RNA-primary` | `intensive` (17 terms) | EBM | 0.7014 ± 0.0081 | 10 |
+| `F-RNA-primary` | **block nested in CV** | EBM | **0.6969 ± 0.0105** | **30** |
+| `F-RNA-primary` | `desc+intensive` | EBM | 0.6923 ± 0.0123 | **30** |
 | `F-RNA-primary` | `desc+intensive` | EBM | 0.6890 ± 0.0127 | 10 |
+| `F-RNA-primary` | `desc207` | EBM | 0.6821 ± 0.0129 | **30** |
 | `F-RNA-primary` | `desc207` | EBM | 0.6782 ± 0.0129 | 10 |
-| `F-RNA-primary` | `ecfp` | EBM | 0.6558 ± 0.0122 | 10 |
+| `F-RNA-primary` | `ecfp` | **HistGB** *(was mislabelled EBM)* | 0.6558 ± 0.0122 | 10 |
 | `F-RNA-primary` | `ecfp` | HistGB | 0.6525 ± 0.0136 | 50 |
+| `F-RNA-primary` | `ecfp` | **EBM** | 0.6401 ± 0.0218 | **30** |
 | `F-RNA-primary` | `desc207` | HistGB | 0.6392 ± 0.0180 | 50 |
 | `F-RNA-primary` | `size_only` | EBM | 0.4161 ± 0.0315 | 10 |
+| `F-RNA-vs-silent` | **tuned HistGB** `ecfp` | HistGB | **0.7119 ± 0.0067** | 10 |
 | `F-RNA-vs-silent` | `desc+intensive` | EBM | **0.7073 ± 0.0054** | 10 |
 | `F-RNA-vs-silent` | `desc207` | EBM | 0.7062 ± 0.0060 | 10 |
-| `F-RNA-vs-silent` | `ecfp` | EBM | 0.6973 ± 0.0053 | 10 |
+| `F-RNA-vs-silent` | `ecfp` | **HistGB** *(was mislabelled EBM)* | 0.6973 ± 0.0053 | 10 |
 | `F-RNA-vs-silent` | `desc207` | HistGB | 0.6677 ± 0.0093 | 50 |
 | `F-RNA-vs-silent` | `intensive` (17 terms) | EBM | 0.6281 ± 0.0050 | 10 |
 | `F-RNA-vs-silent` | `size_only` | EBM | 0.5249 ± 0.0127 | 10 |

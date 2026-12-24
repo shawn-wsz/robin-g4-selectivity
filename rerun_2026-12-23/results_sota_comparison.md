@@ -123,11 +123,17 @@ Two rules this table follows, both adopted after the review of 2026-12-23 found 
 **This project enters its pre-specified primary representation, not its best one.**
 [`prereg_s0_deltaZ.md`](prereg_s0_deltaZ.md) names `desc` — the 207 RDKit 2D block — as primary and
 treats everything else as an addition to it. So the rows below are `desc207`, chosen before any of
-these numbers existed. The stronger blocks are in §4b, labelled as what they are.
+these numbers existed; the 438-row row then improves on it in the only way that costs the reader
+nothing, by **nesting the block choice inside the cross-validation loop** (§4b-ii) so that no block
+was picked after seeing the rows it is scored on. The 19,032-row cell has no 30-partition run, so it
+stays on the pre-specified block at its true *n* of 10. The hindsight-best configurations are in §4b,
+labelled as what they are.
 
 **The last column says how many configurations each row is a maximum over**, because a best-of-five
 is not a single draw and the reader should not have to work that out. It cuts against this project
-in the secondary table, and it cuts against RNAsmol here.
+in the secondary table, and it cuts against RNAsmol here. The 438-row row is the one case where the
+answer is neither "one" nor a maximum: four blocks were available and the choice was made **inside**
+the loop, so the figure already carries the cost of making it (§4b-ii).
 
 | | AUROC | *n* | selected from | trained on the test set? | split | error bar over |
 |---|---|---|---|---|---|---|
@@ -135,7 +141,7 @@ in the secondary table, and it cuts against RNAsmol here.
 | GerNA-Bind on ROBIN | 0.783 | ROBIN | 1 | **yes, by the authors' own statement** | n/a | 3 permutation seeds |
 | RNAsmol on ROBIN | 0.974 *best* / 0.651 *worst* | ROBIN | **3 released variants** | no | author's own | 3 permutation seeds |
 | RSAPred on ROBIN | 0.581 | riboswitches | 1 | no | n/a | none reported |
-| **this project, 438-row cell** | **0.6782 ± 0.0129** | 438 compounds, backbone-matched | **1, pre-specified** | **no** | **scaffold-grouped 5-fold** | **10 partitions** |
+| **this project, 438-row cell** | **0.6969 ± 0.0105** | 438 compounds, backbone-matched | **4 blocks, chosen inside the CV loop** | **no** | **scaffold-grouped 5-fold** | **30 partitions** |
 | **this project, 19,032-row cell** | **0.7062 ± 0.0060** | 19,032 compounds | **1, pre-specified** | **no** | **scaffold-grouped 5-fold** | **10 partitions** |
 
 Read honestly, that says:
@@ -151,12 +157,24 @@ Read honestly, that says:
    0.486 when ligands are permuted. Its honest number is the 0.651 of the Net-perturbation variant.
 3. **Against GerNA-Bind's 0.783 this project is behind, and that comparison is void.** The authors
    say so.
-4. **None of this makes the task solved.** 0.71 on a label with a 23.2 % single-replicate artefact
+4. **None of this makes the task solved.** 0.70 on a label with a 23.2 % single-replicate artefact
    rate ([`results_s0_deltaZ.md`](results_s0_deltaZ.md)) is a well-specified feature set meeting a
    noisy ceiling, which is what [`README.md`](README.md) already concluded. The field's own models
    hitting 0.53–0.65 on the same database is evidence that the ceiling is the data, not our method.
 
-**One methodological point is squarely in this project's favour and was previously unsaid.** The
+**Two methodological points are squarely in this project's favour.**
+
+The first is about selection, and it is what the two nesting experiments produce together rather than
+separately. **Whether selection overfits depends on whether the inner loop can see what the outer fold
+sees.** It can see the feature block — the inner folds rank the blocks the same way the held-out rows
+do, taking the two shape-bearing blocks in 147 of 150 folds — so nesting that choice costs only
+**0.0067**. It cannot see the learning rate — the inner folds' preferred hyperparameters do not
+transfer — so nesting *that* choice **lost 0.0085** on the same cell
+([`results_e_replication.md`](results_e_replication.md)). The same machinery, applied to two kinds of
+choice, gives opposite answers, and the reason is legible. That is a stronger methods claim than
+either result alone.
+
+The second was previously unsaid. The
 review's own convention is mean ± sd over **three** seeds, reported only on its permuted arm — its
 main benchmark table carries **no error bar at all**, and several of the models it compares report
 none either. This project reports mean ± sd over scaffold partitions with paired per-partition win
@@ -165,20 +183,34 @@ On error-bar practice this work is ahead of the standard it is being measured ag
 
 ### 4b. The stronger configurations, stated as selections
 
-These are the numbers an earlier draft put in the table above. They are better, and each is a maximum
-over a choice this project got and the competitors did not. Nothing is hidden; nothing is promoted.
+These are the configurations an earlier draft put in the table above, plus the two that now bracket
+the one which replaced them. Each is a maximum over a choice this project got and the competitors did
+not — except the nested row, which pays for that choice. Nothing is hidden; nothing is promoted.
+
+*(sd is the population sd over partitions throughout this run, matching
+[`results_s1_spine.md`](results_s1_spine.md); the sample sd would be about 2 % larger at n = 30.)*
 
 | configuration | AUROC | *n* | selected from | status |
 |---|---|---|---|---|
-| `F-RNA-primary`, EBM `intensive` (17 terms) | 0.7014 ± 0.0081 | 10 | **best of 5 blocks** | sound, but a best-of-five |
-| `F-RNA-vs-silent`, EBM `desc+intensive` | 0.7073 ± 0.0054 | 10 | **best of 5 blocks** | sound, but a best-of-five |
-| `F-RNA-vs-silent`, **tuned HistGB** `ecfp` | 0.7104 | 6 | best of 5 blocks **× a 12-point grid** | **permutation control was missing when first reported** |
+| `F-RNA-primary`, EBM `intensive` (17 terms) | **0.7037 ± 0.0083** | 30 | **best of 4 blocks, after the fact** | sound, but a hindsight best |
+| `F-RNA-primary`, **block nested in CV** | **0.6969 ± 0.0105** | 30 | 4 blocks, **inside the loop** | **the defensible one — in the table above** |
+| `F-RNA-primary`, EBM `desc207` | 0.6821 ± 0.0129 | 30 | **1, pre-specified** | the most conservative |
+| `F-RNA-vs-silent`, EBM `desc+intensive` | 0.7073 ± 0.0054 | 10 | **best of 5 blocks** | sound, but a hindsight best |
+| `F-RNA-vs-silent`, **tuned HistGB** `ecfp` | 0.7119 ± 0.0067 | 10 | best of 5 blocks **× a 12-point grid** | control now passes, see below |
 
-The third row is the one that should never have faced Boltz-2, for two reasons beyond the selection.
+**All three `F-RNA-primary` rows are on the same 30 partitions, so the distances between them are
+measured, not assumed:** hindsight-best beats nested by **0.0067**, and nested beats pre-specified by
+**0.0148 on 27 of 30 partitions**. The middle row is the one in the head-to-head table, because it is
+the only one of the three that is both better than the conservative choice and free of any claim the
+reader has to take on trust.
+
+The last row is the one that should never have faced Boltz-2, for two reasons beyond the selection.
 It is the **black-box fingerprint model**, so quoting it while the prose credits a 207-descriptor
 additive model misdescribes the method; and on that cell it beats the EBM by only 0.006, which is the
 trade [`results_s1_spine.md`](results_s1_spine.md) now states explicitly. Its shuffled-label control
-is reported in [`results_e_replication.md`](results_e_replication.md).
+was missing when it was first reported and **has since run and passed** — on shuffled labels the same
+tuning loop gives −0.0098, not +0.03 ([`results_e_replication.md`](results_e_replication.md)) — and
+its real arm completed all ten partitions at 0.7119.
 
 ### 4b-ii. The selection, paid for properly
 
@@ -227,10 +259,11 @@ methods line most posters in this field cannot write.
 
 > *On ROBIN, the leading co-folding model scores 0.530 zero-shot, the best-scoring published model is
 > disqualified by its own authors for training on the test set, and the highest remaining number
-> comes from a variant whose score survives neither of its own permutation controls. A
-> 207-descriptor additive model on scaffold-disjoint splits reaches 0.706.*
+> comes from a variant whose score survives neither of its own permutation controls. An
+> interpretable additive model on scaffold-disjoint splits reaches 0.697 — with its feature set chosen
+> inside the cross-validation loop, so that number is what you get running it fresh.*
 
-The interesting claim is not the 0.706. It is that **nothing structural has yet beaten it**, and that
+The interesting claim is not the 0.697. It is that **nothing structural has yet beaten it**, and that
 the two published numbers above it both fail a control this project passes. Say the zero-shot caveat
 out loud when you say the Boltz-2 number; it costs one clause and it is the first thing a careful
 judge will ask.

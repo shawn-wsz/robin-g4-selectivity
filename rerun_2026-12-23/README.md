@@ -23,7 +23,7 @@ Two follow-ups requested by shawnwang on 2026-12-23, after the run:
 | follow-up | result | where |
 |---|---|---|
 | **Error bars** | **The published bar measured a library setting** — turn off early stopping and it is exactly 0.0000. Convention fixed, poster figure drawn. | [`results_error_bars.md`](results_error_bars.md) |
-| **State of the art** | **The leading co-folding model scores 0.530 on ROBIN zero-shot; our pre-specified block reaches 0.7062.** The 2026 review also ran our decoy benchmark independently and agrees. | [`results_sota_comparison.md`](results_sota_comparison.md) |
+| **State of the art** | **The leading co-folding model scores 0.530 on ROBIN zero-shot; we reach 0.6969 with the feature set chosen inside the CV loop, and 0.7062 on the 19k cell with a pre-specified block.** The 2026 review also ran our decoy benchmark independently and agrees. | [`results_sota_comparison.md`](results_sota_comparison.md) |
 
 ## What changed about how this project should be read
 
