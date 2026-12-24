@@ -216,3 +216,67 @@ Per standing rule 4, scope stops here.
   number, not in place of it, and no published number is restated.
 - **No supplement from G4LDB.** Plan v7 T6 lists it as actives-only and assigns it to the chemotype
   comparison, which is not this phase.
+
+---
+
+# Amendment 1 — the label audit, 2026-12-24
+
+**Written after reading the external table and before any prediction was computed.** Nothing in
+this amendment was chosen with a score in view: the facts below are properties of the deposited
+labels alone, and the model had not yet been fitted to anything when they were established. It
+follows the project's standing practice of appending a dated amendment rather than editing the
+pre-registration in place.
+
+## What the labels are, exactly `[VERIFIED` from `chembl_curated_records.csv``]`
+
+954 records, 441 class-1 and 513 class-0, matching the deposit. **Every record is an IC50 in nM**,
+and the class rule is the numeric value alone: **below 1,000 nM is class 1, at or above 1,000 nM is
+class 0.** The deposit does not state the rule; it is recovered here from the data, where class-1
+runs 0.2 to 990 nM and class-0 runs 1,000 to 6,800,000 nM with no overlap.
+
+## Two problems the audit found, and how each is handled
+
+**1. The relation is ignored by the class rule, and 101 class-0 records contradict it.**
+Only 353 of 954 records are equalities. The rest are censored: 260 `<`, 206 `<=`, 135 `>`.
+
+| relation | class 0 | class 1 |
+|---|---|---|
+| `<` | 4 | 256 |
+| `<=` | 97 | 109 |
+| `=` | 277 | 76 |
+| `>` | 135 | 0 |
+
+The 101 class-0 records carrying `<` or `<=` **all sit at a value of exactly 1,000 nM**. Read as
+written, each says the IC50 is *at most* 1 µM, which is the class-1 condition; they are class 0
+only because the printed number is 1,000 rather than 999. That is a boundary convention, not a
+measurement difference, and it mislabels **19.7 % of the deposited negative class** against the set's
+own rule.
+
+**2. The set is not one row per compound.** 932 unique ChEMBL IDs and 932 unique SMILES across 954
+records: 15 compounds appear more than once, contributing 22 extra rows, and **one compound carries
+both classes**.
+
+## The strata this adds, declared now
+
+The strata in §1d stand. Two more are added, both constructed from labels alone:
+
+| stratum | construction |
+|---|---|
+| **unambiguous** | the 101 boundary-contradicting class-0 records dropped; class-1 untouched |
+| **deduplicated** | one row per ChEMBL ID, the compound carrying both classes dropped entirely |
+| **unambiguous + deduplicated** | both, and this is the **declared primary label stratum** |
+
+**The primary stratum is now "in domain, unambiguous, deduplicated, not in the ROBIN library".**
+The set as deposited is still reported in full beside it, because a reader comparing against the
+deposit's own model needs the deposited set, and because dropping rows to improve a number is the
+behaviour this project's rules exist to prevent — so both are reported whichever way they come out.
+
+**No expectation is revised.** §2d's predicted range of 0.55 to 0.65 stands as written, on the
+in-domain stratum of F-19k-variant, and it was set before the labels were read.
+
+## One convergence worth recording
+
+The deposit's own README states that its deduplication used **Butina clustering at Tanimoto 0.4** —
+the same construction and the same cutoff T6-B uses for its cluster split, and the same floor
+standing rule 6 derives from this library's internal similarity. The two were arrived at
+independently.
